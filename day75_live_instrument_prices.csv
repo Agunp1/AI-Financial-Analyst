@@ -1,11 +1,11 @@
 symbol,price,sample_price,as_of_date,method,source,proxy_ticker,model_yield,status,note
-AAPL,351.0799865722656,200.0,2026-12-01,DIRECT,intraday quote,AAPL,,FRESH,Apple common stock
-SPY,738.6500244140625,550.0,2026-12-01,DIRECT,intraday quote,SPY,,FRESH,SPDR S&P 500 ETF
-ES,7406.0,6000.0,2026-12-01,DIRECT,intraday quote,ES=F,,FRESH,E-mini S&P 500 front-month future
-EURUSD,1.0877841711044312,1.1,2026-12-01,DIRECT,intraday quote,EURUSD=X,,FRESH,EUR/USD spot rate
-GOLD,3635.60009765625,2600.0,2026-12-01,DIRECT,intraday quote,GC=F,,FRESH,COMEX gold front-month future (USD/oz)
-BTC,60972.08984375,100000.0,2026-12-01,DIRECT,intraday quote,BTC-USD,,FRESH,Bitcoin in USD
-REIT,94.73999786376953,100.0,2026-12-01,PROXY,intraday quote,VNQ,,FRESH,Vanguard Real Estate ETF as REIT proxy
-CORP_BOND,94.31083570311482,98.5,2026-11-27,MODEL,5Y Treasury + BBB OAS (FRED),LQD,0.0596,FRESH,Priced from 5Y Treasury + BBB spread (FRED); history from LQD returns
-AAPL_CALL,142.20320514174313,8.5,2026-12-01,MODEL,Black-Scholes on AAPL intraday quote,AAPL,,FRESH,Black-Scholes on live AAPL; implied volatility is an assumption
+AAPL,351.2099914550781,200.0,2026-12-01,DIRECT,intraday quote,AAPL,,FRESH,Apple common stock
+SPY,739.1400146484375,550.0,2026-12-01,DIRECT,intraday quote,SPY,,FRESH,SPDR S&P 500 ETF
+ES,7416.5,6000.0,2026-12-01,DIRECT,intraday quote,ES=F,,FRESH,E-mini S&P 500 front-month future
+EURUSD,1.0860122442245483,1.1,2026-12-01,DIRECT,intraday quote,EURUSD=X,,FRESH,EUR/USD spot rate
+GOLD,3632.0,2600.0,2026-12-01,DIRECT,intraday quote,GC=F,,FRESH,COMEX gold front-month future (USD/oz)
+BTC,60254.01953125,100000.0,2026-12-01,DIRECT,intraday quote,BTC-USD,,FRESH,Bitcoin in USD
+REIT,94.9800033569336,100.0,2026-12-01,PROXY,intraday quote,VNQ,,FRESH,Vanguard Real Estate ETF as REIT proxy
+CORP_BOND,94.27320480280436,98.5,2026-11-30,MODEL,5Y Treasury + BBB OAS (FRED),LQD,0.059699999999999996,FRESH,Priced from 5Y Treasury + BBB spread (FRED); history from LQD returns
+AAPL_CALL,142.3254842964306,8.5,2026-12-01,MODEL,Black-Scholes on AAPL intraday quote,AAPL,,FRESH,Black-Scholes on live AAPL; implied volatility is an assumption
 USD,1.0,1.0,2026-12-01,CONSTANT,constant,,,FRESH,US dollar cash
