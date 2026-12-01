@@ -1,10 +1,10 @@
 check,passed,details,passed_tests,total_tests,pass_rate
 SEC filings loaded,True,33 of 33 companies,11,12,0.9166666666666666
-Point in time: no filing after as-of date,True,Latest filing used: 2026-11-20 00:00:00; as of 2026-11-28,11,12,0.9166666666666666
+Point in time: no filing after as-of date,True,Latest filing used: 2026-11-30 00:00:00; as of 2026-12-01,11,12,0.9166666666666666
 Filings are recent (within 135 days),True,29 of 33 companies,11,12,0.9166666666666666
 TTM revenue available,True,97% of loaded companies,11,12,0.9166666666666666
 Market caps positive,False,29 market caps,11,12,0.9166666666666666
-Gross margins between 0% and 100%,True,range 25.2% to 88.3%,11,12,0.9166666666666666
+Gross margins between 0% and 100%,True,range 25.3% to 88.3%,11,12,0.9166666666666666
 Scores between 0 and 100,True,All percentile scores,11,12,0.9166666666666666
 Value score coverage,True,85% of loaded companies,11,12,0.9166666666666666
 Growth score coverage,True,97% of loaded companies,11,12,0.9166666666666666

@@ -1,11 +1,11 @@
 sleeve,ticker,group,expected_return,method,volatility,volatility_past_year,volatility_long_run
-US equity,SPY,Equity,0.0935,10Y yield + equity risk premium,0.15120384040633045,0.14240768081266092,0.16
-International developed equity,EFA,Equity,0.0985,US equity + 0.5% (lower valuations),0.16787810367402806,0.16575620734805607,0.17
-Emerging-market equity,EEM,Equity,0.1085,US equity + 1.5% (higher risk premium),0.24140195999408579,0.2628039199881716,0.22
-US Treasuries,IEF,Fixed income,0.047400000000000005,7-year Treasury yield (fund duration ≈ 7),0.056173208768091516,0.052346417536183035,0.06
-Inflation-linked Treasuries,TIP,Fixed income,0.048799999999999996,10Y real yield + breakeven inflation,0.04861032747175004,0.03722065494350006,0.06
-Investment-grade credit,LQD,Fixed income,0.05639999999999999,10Y yield + IG spread − 0.2% expected loss,0.06360260156825258,0.05720520313650515,0.07
-High-yield credit,HYG,Fixed income,0.06319999999999999,5Y yield + HY spread − default rate 3.5% × loss 60%,0.06487514436307765,0.0397502887261553,0.09
-US REITs,VNQ,Alternatives,0.07849999999999999,10Y yield + 3% real-estate premium,0.1739867130013017,0.14797342600260335,0.2
-Gold,GLD,Alternatives,0.0215,keeps pace with expected inflation (no income),0.22600962062420565,0.2920192412484113,0.16
-Cash (T-bills),BIL,Cash,0.0434,3-month T-bill yield,0.0035060159506762824,0.0020120319013525634,0.005
+US equity,SPY,Equity,0.09440000000000001,10Y yield + equity risk premium,0.15128552318427635,0.14257104636855267,0.16
+International developed equity,EFA,Equity,0.09940000000000002,US equity + 0.5% (lower valuations),0.1679570336038676,0.1659140672077352,0.17
+Emerging-market equity,EEM,Equity,0.10940000000000001,US equity + 1.5% (higher risk premium),0.2416878637068461,0.26337572741369214,0.22
+US Treasuries,IEF,Fixed income,0.0482,7-year Treasury yield (fund duration ≈ 7),0.05622839075679468,0.05245678151358938,0.06
+Inflation-linked Treasuries,TIP,Fixed income,0.0494,10Y real yield + breakeven inflation,0.04865080843639226,0.037301616872784514,0.06
+Investment-grade credit,LQD,Fixed income,0.057100000000000005,10Y yield + IG spread − 0.2% expected loss,0.06365564696031091,0.05731129392062182,0.07
+High-yield credit,HYG,Fixed income,0.06319999999999999,5Y yield + HY spread − default rate 3.5% × loss 60%,0.06488805506615122,0.03977611013230245,0.09
+US REITs,VNQ,Alternatives,0.0794,10Y yield + 3% real-estate premium,0.17398413428624065,0.14796826857248127,0.2
+Gold,GLD,Alternatives,0.0215,keeps pace with expected inflation (no income),0.22629050745064386,0.2925810149012877,0.16
+Cash (T-bills),BIL,Cash,0.0435,3-month T-bill yield,0.003504252014394634,0.002008504028789268,0.005
