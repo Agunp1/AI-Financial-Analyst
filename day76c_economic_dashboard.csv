@@ -9,10 +9,10 @@ GDPC1,Real GDP growth (q/q annualized %),Growth,4.281933367573587,2.220208320310
 INDPRO,Industrial production (y/y %),Growth,1.6593883857727532,1.67265244931889,-0.01326406354613674,1.2458776108464686,2026-10-01
 RSAFS,Retail sales (y/y %),Consumer,6.8234091489905335,6.568952376058723,0.25445677293181035,2.7308274470231986,2026-10-01
 UMCSENT,Consumer sentiment (University of Michigan),Consumer,48.0,48.1,-0.10000000000000142,53.6,2026-10-01
-FEDFUNDS,Effective fed funds rate (%),Monetary policy,3.88,3.75,0.1299999999999999,4.09,2026-10-01
+FEDFUNDS,Effective fed funds rate (%),Monetary policy,3.88,3.88,0.0,3.88,2026-11-01
 MORTGAGE30US,30-year fixed mortgage rate (%),Housing,7.21,7.28,-0.07000000000000028,6.26,2026-11-25
 HOUST,"Housing starts (thousands, annualized)",Housing,1309.0,1191.0,118.0,1273.0,2026-10-01
 CUSR0000SEHB,Hotel & lodging prices — CPI lodging away from home (y/y %),Commercial real estate,4.380801874875706,3.176350043641607,1.204451831234099,0.0010750549621851846,2026-09-01
-DRCRELEXFACBS,Delinquency rate on commercial real estate loans at banks (%),Commercial real estate,1.53,1.56,-0.030000000000000027,1.57,2026-04-01
-TLCOMCONS,Commercial construction spending (y/y %),Commercial real estate,-4.019798424557541,-5.18364518364518,1.1638467590876393,-4.006385035634796,2026-09-01
-VIXCLS,VIX equity volatility index,Markets,23.81,26.8,-2.990000000000002,17.21,2026-11-27
+DRCRELEXFACBS,Delinquency rate on commercial real estate loans at banks (%),Commercial real estate,1.48,1.52,-0.040000000000000036,1.57,2026-07-01
+TLCOMCONS,Commercial construction spending (y/y %),Commercial real estate,-3.562832905898594,-4.086938192378852,0.5241052864802582,-3.812581595166531,2026-10-01
+VIXCLS,VIX equity volatility index,Markets,19.26,21.96,-2.6999999999999993,17.24,2026-12-01
