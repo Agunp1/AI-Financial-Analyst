@@ -1,19 +1,19 @@
 factor,label,window,move,unit
-equity_market,Equity market,1 week,0.014776,return
-interest_rates,"Interest rates (10Y yield, pp)",1 week,0.01,percentage points
-inflation_expectations,"Inflation expectations (10Y breakeven, pp)",1 week,0.02,percentage points
-credit_spreads,"Credit spreads (high yield, pp)",1 week,-0.03,percentage points
-us_dollar,US dollar,1 week,0.000696,return
-oil,Oil,1 week,0.027961,return
-equity_market,Equity market,1 month,-0.026739,return
-interest_rates,"Interest rates (10Y yield, pp)",1 month,-0.01,percentage points
-inflation_expectations,"Inflation expectations (10Y breakeven, pp)",1 month,-0.19,percentage points
-credit_spreads,"Credit spreads (high yield, pp)",1 month,0.16,percentage points
-us_dollar,US dollar,1 month,0.024483,return
-oil,Oil,1 month,-0.223038,return
-equity_market,Equity market,3 months,-0.035698,return
-interest_rates,"Interest rates (10Y yield, pp)",3 months,0.14,percentage points
-inflation_expectations,"Inflation expectations (10Y breakeven, pp)",3 months,-0.19,percentage points
-credit_spreads,"Credit spreads (high yield, pp)",3 months,0.94,percentage points
-us_dollar,US dollar,3 months,0.047696,return
-oil,Oil,3 months,-0.074738,return
+equity_market,Equity market,1 week,0.027999,return
+interest_rates,"Interest rates (10Y yield, pp)",1 week,0.02,percentage points
+inflation_expectations,"Inflation expectations (10Y breakeven, pp)",1 week,0.03,percentage points
+credit_spreads,"Credit spreads (high yield, pp)",1 week,-0.21,percentage points
+us_dollar,US dollar,1 week,0.008746,return
+oil,Oil,1 week,0.053176,return
+equity_market,Equity market,1 month,-0.013585,return
+interest_rates,"Interest rates (10Y yield, pp)",1 month,0.02,percentage points
+inflation_expectations,"Inflation expectations (10Y breakeven, pp)",1 month,-0.14,percentage points
+credit_spreads,"Credit spreads (high yield, pp)",1 month,0.08,percentage points
+us_dollar,US dollar,1 month,0.02892,return
+oil,Oil,1 month,-0.100803,return
+equity_market,Equity market,3 months,-0.037802,return
+interest_rates,"Interest rates (10Y yield, pp)",3 months,0.16,percentage points
+inflation_expectations,"Inflation expectations (10Y breakeven, pp)",3 months,-0.2,percentage points
+credit_spreads,"Credit spreads (high yield, pp)",3 months,0.86,percentage points
+us_dollar,US dollar,3 months,0.056482,return
+oil,Oil,3 months,-0.029259,return
