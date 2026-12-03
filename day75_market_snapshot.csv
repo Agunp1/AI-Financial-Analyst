@@ -1,10 +1,10 @@
 ticker,price,previous_close,change_pct,as_of,price_source,status,data_source
 AAPL,346.7650146484375,350.95001220703125,-0.011924768237719707,2026-12-03 20:55,intraday quote,FRESH,"Yahoo Finance (free, may be delayed)"
 SPY,739.030029296875,738.8599853515625,0.00023014366548967935,2026-12-03 20:55,intraday quote,FRESH,"Yahoo Finance (free, may be delayed)"
-ES=F,7420.75,7414.75,0.0008091978825988111,2026-12-03 21:20,intraday quote,FRESH,"Yahoo Finance (free, may be delayed)"
+ES=F,7419.75,7414.75,0.0006743315688324536,2026-12-03 21:20,intraday quote,FRESH,"Yahoo Finance (free, may be delayed)"
 EURUSD=X,1.0821340084075928,1.0858471393585205,-0.0034195705973137924,2026-12-03 21:30,intraday quote,FRESH,"Yahoo Finance (free, may be delayed)"
-GC=F,3762.300048828125,3679.5,0.02250307075095126,2026-12-03 21:20,intraday quote,FRESH,"Yahoo Finance (free, may be delayed)"
-BTC-USD,53839.0390625,58867.9921875,-0.08542763118168395,2026-12-03 21:30,intraday quote,FRESH,"Yahoo Finance (free, may be delayed)"
+GC=F,3763.199951171875,3679.5,0.02274764266119722,2026-12-03 21:20,intraday quote,FRESH,"Yahoo Finance (free, may be delayed)"
+BTC-USD,53754.66015625,58867.9921875,-0.08686098915967044,2026-12-03 21:30,intraday quote,FRESH,"Yahoo Finance (free, may be delayed)"
 VNQ,95.70999908447266,95.41999816894531,0.003039204790319605,2026-12-03 20:55,intraday quote,FRESH,"Yahoo Finance (free, may be delayed)"
 LQD,102.98999786376953,102.91000366210938,0.0007773219202558135,2026-12-03 20:55,intraday quote,FRESH,"Yahoo Finance (free, may be delayed)"
 MSFT,467.07000732421875,476.5400085449219,-0.019872415853642633,2026-12-03 20:55,intraday quote,FRESH,"Yahoo Finance (free, may be delayed)"
