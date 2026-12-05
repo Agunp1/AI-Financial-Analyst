@@ -1,4 +1,4 @@
 run_id,job,started_at_utc,finished_at_utc,status,rows,detail
-fc0f953ebb13,macro,2026-12-03T21:34:16Z,2026-12-03T21:34:17Z,OK,69568,failed: none
-fc0f953ebb13,latest_quotes,2026-12-03T21:34:15Z,2026-12-03T21:34:16Z,OK,40,
-fc0f953ebb13,price_history,2026-12-03T21:34:13Z,2026-12-03T21:34:15Z,OK,50013,from 2022-01-01; missing: none
+5d677076f599,macro,2026-12-05T03:40:28Z,2026-12-05T03:40:30Z,OK,69574,failed: none
+5d677076f599,latest_quotes,2026-12-05T03:40:27Z,2026-12-05T03:40:28Z,OK,40,
+5d677076f599,price_history,2026-12-05T03:40:24Z,2026-12-05T03:40:27Z,OK,50053,from 2022-01-01; missing: none

@@ -2,8 +2,8 @@ series_id,indicator,category,latest,previous,change,year_ago,release_period
 CPIAUCSL,"CPI inflation (headline, y/y %)",Inflation,3.7172508442689933,3.353016322755642,0.36423452151335134,3.0225715847133294,2026-09-01
 CPILFESL,Core CPI inflation (y/y %),Inflation,2.565840844021827,2.4461631786472537,0.11967766537457347,3.0199668258857892,2026-09-01
 PCEPILFE,Core PCE inflation — the Fed's target measure (y/y %),Inflation,3.26111744583808,3.1424294942492548,0.11868795158882506,2.704820055566337,2026-10-01
-UNRATE,Unemployment rate (%),Labor market,4.1,4.2,-0.10000000000000053,4.4,2026-10-01
-PAYEMS,"Nonfarm payrolls (monthly change, thousands)",Labor market,165.0,60.0,105.0,-140.0,2026-10-01
+UNRATE,Unemployment rate (%),Labor market,4.0,4.1,-0.09999999999999964,4.5,2026-11-01
+PAYEMS,"Nonfarm payrolls (monthly change, thousands)",Labor market,-6.0,144.0,-150.0,41.0,2026-11-01
 ICSA,Initial jobless claims (weekly),Labor market,181000.0,191000.0,-10000.0,218000.0,2026-11-28
 GDPC1,Real GDP growth (q/q annualized %),Growth,4.281933367573587,2.2202083203100687,2.0617250472635185,3.880333765437727,2026-07-01
 INDPRO,Industrial production (y/y %),Growth,1.6593883857727532,1.67265244931889,-0.01326406354613674,1.2458776108464686,2026-10-01
@@ -15,4 +15,4 @@ HOUST,"Housing starts (thousands, annualized)",Housing,1309.0,1191.0,118.0,1273.
 CUSR0000SEHB,Hotel & lodging prices — CPI lodging away from home (y/y %),Commercial real estate,4.380801874875706,3.176350043641607,1.204451831234099,0.0010750549621851846,2026-09-01
 DRCRELEXFACBS,Delinquency rate on commercial real estate loans at banks (%),Commercial real estate,1.48,1.52,-0.040000000000000036,1.57,2026-07-01
 TLCOMCONS,Commercial construction spending (y/y %),Commercial real estate,-3.562832905898594,-4.086938192378852,0.5241052864802582,-3.812581595166531,2026-10-01
-VIXCLS,VIX equity volatility index,Markets,18.38,19.26,-0.8800000000000026,16.59,2026-12-02
+VIXCLS,VIX equity volatility index,Markets,18.46,18.38,0.08000000000000185,16.08,2026-12-03
