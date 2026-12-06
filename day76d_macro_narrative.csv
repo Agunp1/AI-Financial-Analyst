@@ -11,7 +11,7 @@ FX,EURUSD=X,"Euro / US dollar -3.8% over 1 month: inflation expectations -0.5%, 
 FX,USDJPY=X,"US dollar / Japanese yen +1.6% over 1 month: inflation expectations +0.6%, oil -0.2%, interest rates +0.1%; unexplained +1.0% (macro factors explain 3% of daily moves)."
 Commodity,GC=F,"Gold -7.9% over 1 month: us dollar -5.5%, inflation expectations +0.4%, interest rates -0.2%; unexplained -2.4% (macro factors explain 22% of daily moves)."
 Commodity,CL=F,"WTI crude oil -7.9% over 1 month: inflation expectations -11.3%, us dollar +2.9%, interest rates +2.0%; unexplained -1.7% (macro factors explain 46% of daily moves)."
-Commodity,HG=F,"Copper -10.9% over 1 month: us dollar -3.1%, inflation expectations -0.6%, equity market -0.3%; unexplained -6.9% (macro factors explain 27% of daily moves)."
+Commodity,HG=F,"Copper -9.5% over 1 month: us dollar -3.2%, inflation expectations -0.5%, equity market -0.3%; unexplained -5.5% (macro factors explain 27% of daily moves)."
 Commodity,DBC,"Broad Commodity ETF -5.5% over 1 month: oil -2.1%, us dollar -1.9%, inflation expectations -1.6%; unexplained -0.4% (macro factors explain 68% of daily moves)."
 Digital Asset,BTC-USD,"Bitcoin -49.2% over 1 month: inflation expectations -3.7%, us dollar -2.1%, interest rates -1.0%; unexplained -42.0% (macro factors explain 26% of daily moves)."
 Digital Asset,ETH-USD,"Ether -44.0% over 1 month: us dollar -5.0%, inflation expectations -3.4%, interest rates -0.9%; unexplained -33.8% (macro factors explain 26% of daily moves)."
