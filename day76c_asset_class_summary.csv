@@ -1,40 +1,40 @@
 asset_class,sub_class,instruments,median_return_1m,median_return_12m,median_volatility,median_beta_to_spx
 Alternative,Hedge-fund style,3,-0.003765,0.149701,0.126441,0.201034
 Alternative,Infrastructure & MLPs,3,0.004823,0.120864,0.136631,0.352681
-Alternative,Private credit (BDCs),5,0.012067,-0.069636,0.237462,0.548122
+Alternative,Private credit (BDCs),5,0.012067,-0.069636,0.237462,0.548121
 Alternative,Private equity (listed),6,-0.033794,-0.141023,0.384375,1.212852
 Alternative,Real assets,4,-0.0468,-0.033206,0.314532,0.551131
-Alternative,Volatility,2,0.25134,0.011562,1.086402,-6.441418
-Commodity,Commodity ETF,5,-0.068673,0.001937,0.333788,-0.283692
-Commodity,Energy,5,-0.0564,0.393498,0.573513,-1.431568
-Commodity,Grains,5,0.036016,0.123716,0.217585,-0.095169
-Commodity,Industrial metals,1,-0.116742,0.06879,0.284536,0.95712
-Commodity,Livestock,3,0.014564,-0.037659,0.162573,0.138216
-Commodity,Precious metals,4,-0.086026,-0.186441,0.556508,1.295514
-Commodity,Softs,4,-0.02013,0.094313,0.348669,0.223375
-Digital Asset,Crypto ETF,3,-0.391667,-0.475338,0.460903,1.611457
-Digital Asset,Cryptocurrency,20,-0.317413,-0.555661,0.677368,1.599856
-Digital Asset,Stablecoin,2,0.000323,-0.000694,0.003659,0.004084
+Alternative,Volatility,2,0.25134,0.011562,1.086402,-6.441417
+Commodity,Commodity ETF,5,-0.068673,0.001937,0.333788,-0.283691
+Commodity,Energy,5,-0.073434,0.400799,0.573583,-1.435154
+Commodity,Grains,5,0.045866,0.137752,0.217093,-0.073771
+Commodity,Industrial metals,1,-0.097861,0.042271,0.284121,0.967133
+Commodity,Livestock,3,0.014564,-0.037659,0.162573,0.138215
+Commodity,Precious metals,4,-0.087094,-0.189186,0.556651,1.299224
+Commodity,Softs,4,-0.02013,0.094313,0.348669,0.223376
+Digital Asset,Crypto ETF,3,-0.391667,-0.475338,0.460903,1.611458
+Digital Asset,Cryptocurrency,20,-0.309848,-0.549967,0.679098,1.599856
+Digital Asset,Stablecoin,2,0.000356,-0.000703,0.003657,0.004084
 Equity,International,9,-0.039349,0.085561,0.188768,0.942379
 Equity,US broad,5,-0.046866,0.075315,0.150624,1.0
-FX,Cross,4,-0.008861,-0.025871,0.053349,-0.005844
-FX,Dollar index,1,0.033396,0.059703,0.052298,-0.10834
-FX,Emerging,10,0.014985,0.03024,0.077945,0.001063
-FX,G10,9,0.014611,-0.002517,0.076175,-0.003439
-Fixed Income,Aggregate ETF,2,-0.008276,-0.009338,0.042658,0.069079
+FX,Cross,4,-0.007556,-0.024637,0.053344,-0.005844
+FX,Dollar index,1,0.026628,0.060956,0.052306,-0.108335
+FX,Emerging,10,0.015585,0.027285,0.077963,0.000863
+FX,G10,9,0.015467,-0.003633,0.076175,-0.003439
+Fixed Income,Aggregate ETF,2,-0.008276,-0.009338,0.042658,0.06908
 Fixed Income,High yield ETF,3,-0.015093,-0.000216,0.039539,0.195255
 Fixed Income,Inflation-linked ETF,1,-0.017813,-0.021317,0.038978,0.018227
-Fixed Income,Investment grade ETF,3,-0.009788,-0.017624,0.046666,0.106375
-Fixed Income,Other bond ETF,5,-0.007762,-0.001888,0.040515,0.086474
+Fixed Income,Investment grade ETF,3,-0.009788,-0.017624,0.046666,0.106377
+Fixed Income,Other bond ETF,5,-0.007762,-0.001888,0.040515,0.086476
 Fixed Income,Treasury ETF,4,-0.00585,-0.005573,0.034432,0.03269
 Real Estate,Apartments & single-family rental,4,-0.012167,-0.002608,0.20377,0.091619
-Real Estate,"CRE debt (mortgage REITs, CMBS)",4,-0.032271,-0.15999,0.211174,0.406775
-Real Estate,Data centers & towers,4,-0.05218,0.087535,0.289119,0.497057
+Real Estate,"CRE debt (mortgage REITs, CMBS)",4,-0.032271,-0.15999,0.211174,0.406774
+Real Estate,Data centers & towers,4,-0.05218,0.087535,0.289119,0.497056
 Real Estate,Healthcare & senior housing,3,0.017265,0.155694,0.22919,-0.11405
 Real Estate,Hotels & lodging,6,0.021383,0.795229,0.241956,0.719574
 Real Estate,Industrial & logistics,3,-0.022762,0.032924,0.208929,0.443507
 Real Estate,Motels & economy hotel brands,2,0.004426,0.270663,0.337948,0.523066
-Real Estate,Net lease,2,0.004164,0.080438,0.171494,-0.087563
+Real Estate,Net lease,2,0.004164,0.080438,0.171494,-0.087562
 Real Estate,Office,5,-0.098335,-0.069735,0.319769,0.860027
 Real Estate,REIT ETF,4,-0.015512,0.117384,0.143426,0.315736
 Real Estate,Retail (malls & shopping centers),4,-0.008229,0.267889,0.173864,0.11921
