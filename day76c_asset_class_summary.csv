@@ -1,41 +1,41 @@
 asset_class,sub_class,instruments,median_return_1m,median_return_12m,median_volatility,median_beta_to_spx
-Alternative,Hedge-fund style,3,0.0,0.143602,0.12661,0.201134
-Alternative,Infrastructure & MLPs,3,0.022574,0.112414,0.136713,0.352574
-Alternative,Private credit (BDCs),5,-0.034594,-0.098613,0.238551,0.548832
-Alternative,Private equity (listed),6,-0.005393,-0.170512,0.384722,1.211701
-Alternative,Real assets,4,-0.065066,-0.033252,0.316387,0.550249
-Alternative,Volatility,2,-0.082874,0.007683,1.087488,-6.442923
-Commodity,Commodity ETF,5,-0.078701,-0.002057,0.333696,-0.284296
-Commodity,Energy,5,-0.100848,0.387058,0.573448,-1.434336
-Commodity,Grains,5,0.032843,0.136935,0.216914,-0.070114
-Commodity,Industrial metals,1,-0.101962,0.040917,0.285499,0.969676
-Commodity,Livestock,3,0.014479,-0.039591,0.16235,0.144666
-Commodity,Precious metals,4,-0.097226,-0.201174,0.556272,1.298835
-Commodity,Softs,4,0.000779,0.065913,0.349288,0.22849
-Digital Asset,Crypto ETF,3,-0.382463,-0.486025,0.460047,1.614081
-Digital Asset,Cryptocurrency,20,-0.292662,-0.568962,0.676242,1.594526
-Digital Asset,Stablecoin,2,0.000189,-0.000502,0.003658,0.00408
-Equity,International,9,-0.013478,0.078251,0.188847,0.940928
-Equity,US broad,5,-0.014068,0.071307,0.150908,1.0
-FX,Cross,4,-0.00605,-0.022104,0.05353,-0.005331
-FX,Dollar index,1,0.025093,0.058301,0.052398,-0.108067
-FX,Emerging,10,0.015071,0.02969,0.078036,0.001235
-FX,G10,9,0.018413,-0.009876,0.076179,-0.00304
-Fixed Income,Aggregate ETF,2,-0.008497,-0.005382,0.042628,0.069364
-Fixed Income,High yield ETF,3,-0.012948,0.000524,0.039551,0.195381
-Fixed Income,Inflation-linked ETF,1,-0.017503,-0.01588,0.038933,0.018516
-Fixed Income,Investment grade ETF,3,-0.009715,-0.01422,0.046648,0.106634
-Fixed Income,Other bond ETF,5,-0.011185,-0.001784,0.040592,0.086552
-Fixed Income,Treasury ETF,4,-0.006757,-0.002282,0.034399,0.032916
-Real Estate,Apartments & single-family rental,4,-0.00866,4.3e-05,0.2036,0.091793
-Real Estate,"CRE debt (mortgage REITs, CMBS)",4,-0.036905,-0.344703,0.172601,0.404581
-Real Estate,Data centers & towers,4,-0.026973,0.05392,0.288726,0.494571
-Real Estate,Healthcare & senior housing,3,0.010254,0.134185,0.229404,-0.114591
-Real Estate,Hotels & lodging,6,0.071875,0.811504,0.24167,0.719409
-Real Estate,Industrial & logistics,3,0.001654,0.035466,0.208783,0.443333
-Real Estate,Motels & economy hotel brands,2,0.028964,0.300273,0.337493,0.525713
-Real Estate,Net lease,2,-0.004056,0.083845,0.170888,-0.088014
-Real Estate,Office,5,-0.032764,-0.039582,0.319335,0.863644
-Real Estate,REIT ETF,4,0.000495,0.116867,0.143442,0.315334
-Real Estate,Retail (malls & shopping centers),4,-0.002098,0.270739,0.173276,0.118759
-Real Estate,Self-storage,3,-0.002578,0.30039,0.221872,0.318338
+Alternative,Hedge-fund style,3,0.000142,0.144785,0.12664,0.20168
+Alternative,Infrastructure & MLPs,3,0.02457,0.114585,0.137134,0.3515
+Alternative,Private credit (BDCs),5,-0.039812,-0.104028,0.238825,0.546636
+Alternative,Private equity (listed),6,0.001138,-0.164855,0.384707,1.212168
+Alternative,Real assets,4,-0.068391,-0.046065,0.319297,0.544287
+Alternative,Volatility,2,-0.104255,-0.016433,1.088408,-6.447753
+Commodity,Commodity ETF,5,-0.075736,0.000207,0.333713,-0.283331
+Commodity,Energy,5,-0.094132,0.397418,0.573484,-1.431311
+Commodity,Grains,5,0.02718,0.138114,0.217369,-0.066915
+Commodity,Industrial metals,1,-0.102445,0.040358,0.28546,0.972062
+Commodity,Livestock,3,0.026746,-0.033212,0.162403,0.145861
+Commodity,Precious metals,4,-0.101848,-0.207003,0.556329,1.295544
+Commodity,Softs,4,0.007674,0.073165,0.348926,0.228859
+Digital Asset,Crypto ETF,3,-0.373834,-0.478843,0.459785,1.613877
+Digital Asset,Cryptocurrency,20,-0.291856,-0.56629,0.67627,1.58415
+Digital Asset,Stablecoin,2,9.4e-05,-0.000597,0.00366,0.004044
+Equity,International,9,-0.010479,0.081529,0.188791,0.940738
+Equity,US broad,5,-0.009709,0.076802,0.150959,1.0
+FX,Cross,4,-0.006523,-0.021589,0.053586,-0.004498
+FX,Dollar index,1,0.023832,0.056999,0.052367,-0.107989
+FX,Emerging,10,0.014817,0.029118,0.078071,0.001299
+FX,G10,9,0.016465,-0.008116,0.07618,-0.002194
+Fixed Income,Aggregate ETF,2,-0.010086,-0.006976,0.042622,0.068968
+Fixed Income,High yield ETF,3,-0.013207,-0.000352,0.039545,0.195253
+Fixed Income,Inflation-linked ETF,1,-0.018161,-0.01654,0.038929,0.018381
+Fixed Income,Investment grade ETF,3,-0.010781,-0.01528,0.046638,0.10636
+Fixed Income,Other bond ETF,5,-0.012925,-0.003541,0.040664,0.085976
+Fixed Income,Treasury ETF,4,-0.007777,-0.003295,0.034401,0.032639
+Real Estate,Apartments & single-family rental,4,-0.000685,0.008017,0.203424,0.092615
+Real Estate,"CRE debt (mortgage REITs, CMBS)",4,-0.034918,-0.333961,0.172598,0.405063
+Real Estate,Data centers & towers,4,-0.02641,0.053661,0.288575,0.491013
+Real Estate,Healthcare & senior housing,3,0.009915,0.133805,0.229408,-0.115072
+Real Estate,Hotels & lodging,6,0.07163,0.82519,0.241739,0.719165
+Real Estate,Industrial & logistics,3,0.008822,0.042876,0.208784,0.444336
+Real Estate,Motels & economy hotel brands,2,0.032852,0.305936,0.337584,0.526842
+Real Estate,Net lease,2,-0.005703,0.082061,0.170969,-0.089639
+Real Estate,Office,5,-0.048916,-0.055619,0.319901,0.869251
+Real Estate,REIT ETF,4,0.001434,0.118079,0.143399,0.314491
+Real Estate,Retail (malls & shopping centers),4,0.004691,0.280483,0.173133,0.118668
+Real Estate,Self-storage,3,-0.000444,0.303171,0.221854,0.317601
