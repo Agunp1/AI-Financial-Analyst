@@ -1,11 +1,11 @@
 symbol,price,sample_price,as_of_date,method,source,proxy_ticker,model_yield,status,note
-AAPL,342.510009765625,200.0,2026-12-10,DIRECT,intraday quote,AAPL,,FRESH,Apple common stock
-SPY,705.6300048828125,550.0,2026-12-10,DIRECT,intraday quote,SPY,,FRESH,SPDR S&P 500 ETF
-ES,7077.25,6000.0,2026-12-10,DIRECT,intraday quote,ES=F,,FRESH,E-mini S&P 500 front-month future
-EURUSD,1.0780508518218994,1.1,2026-12-10,DIRECT,intraday quote,EURUSD=X,,FRESH,EUR/USD spot rate
-GOLD,3732.699951171875,2600.0,2026-12-10,DIRECT,intraday quote,GC=F,,FRESH,COMEX gold front-month future (USD/oz)
-BTC,47420.8984375,100000.0,2026-12-10,DIRECT,intraday quote,BTC-USD,,FRESH,Bitcoin in USD
-REIT,95.03250122070312,100.0,2026-12-10,PROXY,intraday quote,VNQ,,FRESH,Vanguard Real Estate ETF as REIT proxy
-CORP_BOND,93.97279428279217,98.5,2026-12-08,MODEL,5Y Treasury + BBB OAS (FRED),LQD,0.0605,FRESH,Priced from 5Y Treasury + BBB spread (FRED); history from LQD returns
-AAPL_CALL,133.41319075726503,8.5,2026-12-10,MODEL,Black-Scholes on AAPL intraday quote,AAPL,,FRESH,Black-Scholes on live AAPL; implied volatility is an assumption
-USD,1.0,1.0,2026-12-10,CONSTANT,constant,,,FRESH,US dollar cash
+AAPL,341.3900146484375,200.0,2026-12-10,DIRECT,intraday quote,AAPL,,FRESH,Apple common stock
+SPY,703.4199829101562,550.0,2026-12-10,DIRECT,intraday quote,SPY,,FRESH,SPDR S&P 500 ETF
+ES,7025.0,6000.0,2026-12-11,DIRECT,intraday quote,ES=F,,FRESH,E-mini S&P 500 front-month future
+EURUSD,1.0781670808792114,1.1,2026-12-11,DIRECT,intraday quote,EURUSD=X,,FRESH,EUR/USD spot rate
+GOLD,3677.0,2600.0,2026-12-11,DIRECT,intraday quote,GC=F,,FRESH,COMEX gold front-month future (USD/oz)
+BTC,46570.55078125,100000.0,2026-12-11,DIRECT,intraday quote,BTC-USD,,FRESH,Bitcoin in USD
+REIT,94.44999694824219,100.0,2026-12-10,PROXY,intraday quote,VNQ,,FRESH,Vanguard Real Estate ETF as REIT proxy
+CORP_BOND,94.2355916098178,98.5,2026-12-09,MODEL,5Y Treasury + BBB OAS (FRED),LQD,0.059800000000000006,FRESH,Priced from 5Y Treasury + BBB spread (FRED); history from LQD returns
+AAPL_CALL,132.2701650693722,8.5,2026-12-10,MODEL,Black-Scholes on AAPL intraday quote,AAPL,,FRESH,Black-Scholes on live AAPL; implied volatility is an assumption
+USD,1.0,1.0,2026-12-11,CONSTANT,constant,,,FRESH,US dollar cash
