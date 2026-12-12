@@ -1,6 +1,6 @@
 check,passed,details,passed_tests,total_tests,pass_rate
 News feeds reachable,True,8 of 9 feeds; failed: Yahoo Finance,4,5,0.8
-Recent headlines collected,True,57 headlines in the last 7 days,4,5,0.8
-Headlines tagged to themes,True,39% tagged,4,5,0.8
+Recent headlines collected,True,58 headlines in the last 7 days,4,5,0.8
+Headlines tagged to themes,True,34% tagged,4,5,0.8
 Every theme has a data move,True,9 of 9 themes,4,5,0.8
 Calendar built,False,0 events; FRED calendar unavailable (400 Client Error: Bad Request for url: https://api.stlouisfed.org/fred/releases/),4,5,0.8
