@@ -1,2 +1,2 @@
 portfolio_remediation_status,instrument_count,critical_count,high_count,medium_count,low_count,requires_review_count,incremental_risk_block_count,risk_reduction_action_count,immediate_priority_count,current_total_modeled_risk,target_total_modeled_risk,required_total_modeled_risk_reduction,portfolio_modeled_risk_reduction_fraction,maximum_current_risk_budget_utilization,maximum_estimated_post_remediation_utilization
-REVIEW,10,0,0,1,9,1,0,0,0,1.0,1.0,0.0,0.0,0.8332501920162333,0.8332501920162333
+HIGH,10,0,2,0,8,2,2,2,0,1.0000000000000002,0.9524796146965407,0.04752038530345935,0.04752038530345934,1.1231836476933588,1.0
