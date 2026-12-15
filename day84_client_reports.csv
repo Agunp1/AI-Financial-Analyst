@@ -10,23 +10,23 @@ Willingness to take risk 4/5, capacity 5/5. You told us a loss of about 30% in a
 ## Recommended mix
 | Holding | Weight | Example fund |
 |---|---:|---|
-| US equity | 49% | SPY |
+| US equity | 50% | SPY |
 | International developed equity | 30% | EFA |
 | US REITs | 10% | VNQ |
-| Investment-grade credit | 9% | LQD |
+| Investment-grade credit | 8% | LQD |
 | Cash (T-bills) | 2% | BIL |
 
 Expected return about **9.0% a year** (before inflation of about 2.1%), with typical swings (volatility) of 13%. In a bad year (about 1 in 20) the portfolio could fall about **12%**.
 
 ## Your goal
-Chance of reaching 600,000 (today's money) in 30 years: **47%**. Median outcome 577,367; poor case (10th percentile) 321,186.
-Saving about **9,787 a year** would raise the chance to 80%.
+Chance of reaching 600,000 (today's money) in 30 years: **47%**. Median outcome 576,565; poor case (10th percentile) 320,673.
+Saving about **9,801 a year** would raise the chance to 80%.
 
 ## Suitability checks
 - ✓ Volatility within the risk profile: 13.0% vs limit 13.0% *(CFA Standard III(C) Suitability)*
 - ✓ A 1-in-20 bad year within loss tolerance: possible loss 12% vs tolerance 30% *(CFA Standard III(C) Suitability)*
-- ✓ Equity share suits the horizon and profile: equity 79% vs cap 85% (30-year horizon) *(CFA Standard III(C) Suitability)*
-- ✓ No single sleeve above 60%: largest US equity 49% *(CFA Standard III(C) Suitability)*
+- ✓ Equity share suits the horizon and profile: equity 80% vs cap 85% (30-year horizon) *(CFA Standard III(C) Suitability)*
+- ✓ No single sleeve above 60%: largest US equity 50% *(CFA Standard III(C) Suitability)*
 - ✓ Complex or speculative holdings only for experienced investors: complex holdings 0%; experience Some *(CFA Standard III(C) Suitability)*
 - ✓ Cash covers the next 12 months' needs: cash 2.0% vs need 0.0% *(CFA Standard III(C) Suitability)*
 
@@ -46,16 +46,16 @@ Willingness to take risk 3/5, capacity 4/5. You told us a loss of about 20% in a
 | Holding | Weight | Example fund |
 |---|---:|---|
 | US equity | 36% | SPY |
-| Investment-grade credit | 30% | LQD |
+| Investment-grade credit | 28% | LQD |
 | International developed equity | 20% | EFA |
-| US REITs | 8% | VNQ |
-| Cash (T-bills) | 6% | BIL |
+| US REITs | 9% | VNQ |
+| Cash (T-bills) | 7% | BIL |
 
 Expected return about **8.0% a year** (before inflation of about 2.1%), with typical swings (volatility) of 10%. In a bad year (about 1 in 20) the portfolio could fall about **8%**.
 
 ## Your goal
-Chance of reaching 220,000 (today's money) in 12 years: **65%**. Median outcome 240,148; poor case (10th percentile) 179,100.
-Saving about **10,692 a year** would raise the chance to 80%.
+Chance of reaching 220,000 (today's money) in 12 years: **65%**. Median outcome 239,878; poor case (10th percentile) 178,900.
+Saving about **10,708 a year** would raise the chance to 80%.
 
 ## Suitability checks
 - ✓ Volatility within the risk profile: 10.0% vs limit 10.0% *(CFA Standard III(C) Suitability)*
@@ -63,7 +63,7 @@ Saving about **10,692 a year** would raise the chance to 80%.
 - ✓ Equity share suits the horizon and profile: equity 56% vs cap 65% (12-year horizon) *(CFA Standard III(C) Suitability)*
 - ✓ No single sleeve above 60%: largest US equity 36% *(CFA Standard III(C) Suitability)*
 - ✓ Complex or speculative holdings only for experienced investors: complex holdings 0%; experience Some *(CFA Standard III(C) Suitability)*
-- ✓ Cash covers the next 12 months' needs: cash 6.0% vs need 4.0% *(CFA Standard III(C) Suitability)*
+- ✓ Cash covers the next 12 months' needs: cash 7.3% vs need 4.0% *(CFA Standard III(C) Suitability)*
 
 ## Important
 - Projections use assumptions (below) and 10,000 simulated market paths. They are estimates, not guarantees; real returns can be worse.
@@ -80,12 +80,12 @@ Willingness to take risk 2/5, capacity 4/5. You told us a loss of about 10% in a
 ## Recommended mix
 | Holding | Weight | Example fund |
 |---|---:|---|
-| US equity | 24% | SPY |
-| Cash (T-bills) | 24% | BIL |
-| Investment-grade credit | 18% | LQD |
+| Cash (T-bills) | 26% | BIL |
+| US equity | 25% | SPY |
 | High-yield credit | 15% | HYG |
+| Investment-grade credit | 14% | LQD |
 | International developed equity | 14% | EFA |
-| US REITs | 5% | VNQ |
+| US REITs | 6% | VNQ |
 
 Expected return about **7.1% a year** (before inflation of about 2.1%), with typical swings (volatility) of 8%. In a bad year (about 1 in 20) the portfolio could fall about **5%**.
 
@@ -95,10 +95,10 @@ Chance the money lasts 25 years while withdrawing 30,000 a year (rising with inf
 ## Suitability checks
 - ✓ Volatility within the risk profile: 7.5% vs limit 7.5% *(CFA Standard III(C) Suitability)*
 - ✓ A 1-in-20 bad year within loss tolerance: possible loss 5% vs tolerance 10% *(CFA Standard III(C) Suitability)*
-- ✓ Equity share suits the horizon and profile: equity 38% vs cap 45% (25-year horizon) *(CFA Standard III(C) Suitability)*
-- ✓ No single sleeve above 60%: largest US equity 24% *(CFA Standard III(C) Suitability)*
+- ✓ Equity share suits the horizon and profile: equity 39% vs cap 45% (25-year horizon) *(CFA Standard III(C) Suitability)*
+- ✓ No single sleeve above 60%: largest Cash (T-bills) 26% *(CFA Standard III(C) Suitability)*
 - ✓ Complex or speculative holdings only for experienced investors: complex holdings 15%; experience Extensive *(CFA Standard III(C) Suitability)*
-- ✓ Cash covers the next 12 months' needs: cash 24.0% vs need 4.6% *(CFA Standard III(C) Suitability)*
+- ✓ Cash covers the next 12 months' needs: cash 26.4% vs need 4.6% *(CFA Standard III(C) Suitability)*
 
 ## Important
 - Projections use assumptions (below) and 10,000 simulated market paths. They are estimates, not guarantees; real returns can be worse.
@@ -109,16 +109,16 @@ I1,"# Investment proposal — Sample foundation (perpetual endowment)
 *Goal: Fund 4.5% annual spending in real terms · Horizon: 30 years · Profile: **Growth** · Suitability: **SUITABLE***
 
 ## Your risk profile
-Set by the IPS: volatility at most 13%; required return 7.09% (spending/liabilities + inflation + costs).
+Set by the IPS: volatility at most 13%; required return 7.08% (spending/liabilities + inflation + costs).
 
 ## Recommended mix
 | Holding | Weight | Example fund |
 |---|---:|---|
-| US equity | 42% | SPY |
+| US equity | 41% | SPY |
 | International developed equity | 30% | EFA |
-| High-yield credit | 10% | HYG |
+| High-yield credit | 11% | HYG |
 | US REITs | 8% | VNQ |
-| Emerging-market equity | 5% | EEM |
+| Emerging-market equity | 6% | EEM |
 | Cash (T-bills) | 5% | BIL |
 
 Expected return about **9.0% a year** (before inflation of about 2.1%), with typical swings (volatility) of 13%. In a bad year (about 1 in 20) the portfolio could fall about **12%**.
@@ -130,13 +130,13 @@ Chance the money lasts 30 years while withdrawing 1,125,000 a year (rising with 
 - ✓ Volatility within the risk profile: 13.0% vs limit 13.0% *(CFA Standard III(C) Suitability)*
 - ✓ A 1-in-20 bad year within loss tolerance: possible loss 12% vs tolerance 20% *(CFA Standard III(C) Suitability)*
 - ✓ Equity share suits the horizon and profile: equity 77% vs cap 85% (30-year horizon) *(CFA Standard III(C) Suitability)*
-- ✓ No single sleeve above 60%: largest US equity 42% *(CFA Standard III(C) Suitability)*
-- ✓ Complex or speculative holdings only for experienced investors: complex holdings 10%; experience institutional *(CFA Standard III(C) Suitability)*
+- ✓ No single sleeve above 60%: largest US equity 41% *(CFA Standard III(C) Suitability)*
+- ✓ Complex or speculative holdings only for experienced investors: complex holdings 11%; experience institutional *(CFA Standard III(C) Suitability)*
 - ✓ Cash covers the next 12 months' needs: cash 4.5% vs need 4.5% *(CFA Standard III(C) Suitability)*
 - ✓ IPS exclusions respected: none held *(Investment policy statement)*
 - ✓ IPS minimum fixed income: 15% vs minimum 15% *(Investment policy statement)*
 - ✓ IPS maximum alternatives: 8% vs maximum 25% *(Investment policy statement)*
-- ✓ Expected return meets the return objective: expected 8.99% vs required 7.09% *(Investment policy statement)*
+- ✓ Expected return meets the return objective: expected 8.97% vs required 7.08% *(Investment policy statement)*
 
 ## Important
 - Projections use assumptions (below) and 10,000 simulated market paths. They are estimates, not guarantees; real returns can be worse.
@@ -152,12 +152,12 @@ Set by the IPS: volatility at most 9%; required return 5.00% (spending/liabiliti
 ## Recommended mix
 | Holding | Weight | Example fund |
 |---|---:|---|
-| US equity | 24% | SPY |
-| Cash (T-bills) | 24% | BIL |
-| Investment-grade credit | 18% | LQD |
+| Cash (T-bills) | 26% | BIL |
+| US equity | 25% | SPY |
 | High-yield credit | 15% | HYG |
+| Investment-grade credit | 14% | LQD |
 | International developed equity | 14% | EFA |
-| US REITs | 5% | VNQ |
+| US REITs | 6% | VNQ |
 
 Expected return about **7.1% a year** (before inflation of about 2.1%), with typical swings (volatility) of 8%. In a bad year (about 1 in 20) the portfolio could fall about **5%**.
 
@@ -167,14 +167,14 @@ Chance the money lasts 15 years while withdrawing 4,000,000 a year (rising with 
 ## Suitability checks
 - ✓ Volatility within the risk profile: 7.5% vs limit 9.0% *(CFA Standard III(C) Suitability)*
 - ✓ A 1-in-20 bad year within loss tolerance: possible loss 5% vs tolerance 12% *(CFA Standard III(C) Suitability)*
-- ✓ Equity share suits the horizon and profile: equity 38% vs cap 45% (15-year horizon) *(CFA Standard III(C) Suitability)*
-- ✓ No single sleeve above 60%: largest US equity 24% *(CFA Standard III(C) Suitability)*
+- ✓ Equity share suits the horizon and profile: equity 39% vs cap 45% (15-year horizon) *(CFA Standard III(C) Suitability)*
+- ✓ No single sleeve above 60%: largest Cash (T-bills) 26% *(CFA Standard III(C) Suitability)*
 - ✓ Complex or speculative holdings only for experienced investors: complex holdings 15%; experience institutional *(CFA Standard III(C) Suitability)*
-- ✓ Cash covers the next 12 months' needs: cash 24.0% vs need 5.0% *(CFA Standard III(C) Suitability)*
+- ✓ Cash covers the next 12 months' needs: cash 26.4% vs need 5.0% *(CFA Standard III(C) Suitability)*
 - ✓ IPS exclusions respected: none held *(Investment policy statement)*
-- ✓ IPS minimum fixed income: 57% vs minimum 45% *(Investment policy statement)*
-- ✓ IPS maximum alternatives: 5% vs maximum 10% *(Investment policy statement)*
-- ✓ Expected return meets the return objective: expected 7.09% vs required 5.00% *(Investment policy statement)*
+- ✓ IPS minimum fixed income: 55% vs minimum 45% *(Investment policy statement)*
+- ✓ IPS maximum alternatives: 6% vs maximum 10% *(Investment policy statement)*
+- ✓ Expected return meets the return objective: expected 7.08% vs required 5.00% *(Investment policy statement)*
 
 ## Important
 - Projections use assumptions (below) and 10,000 simulated market paths. They are estimates, not guarantees; real returns can be worse.
