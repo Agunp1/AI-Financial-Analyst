@@ -1,9 +1,9 @@
 check,passed,value,limit,details
 Fully funded capital concentration,True,0.25,0.25,Largest applicable target capital weight: 25.0000%; limit: 25.0000%
-Single instrument gross exposure,True,0.20259671987298927,1.0,Largest instrument gross exposure weight: 20.2597%
-Single instrument risk concentration,True,0.23964633112191158,0.35,Largest instrument target risk weight: 23.9646%
-Portfolio gross exposure,True,0.9675210175629589,2.0,Target portfolio gross exposure: 0.9675x capital
-Portfolio absolute notional exposure,True,0.9675210175629589,2.0,Absolute target signed notional: 0.9675x capital
-One-way turnover,True,0.02003918329563939,0.35,One-way turnover: 2.0039%; limit: 35.0000%
+Single instrument gross exposure,True,0.2024762224940475,1.0,Largest instrument gross exposure weight: 20.2476%
+Single instrument risk concentration,True,0.2415706854688768,0.35,Largest instrument target risk weight: 24.1571%
+Portfolio gross exposure,True,0.9658056083978809,2.0,Target portfolio gross exposure: 0.9658x capital
+Portfolio absolute notional exposure,True,0.9658056083978809,2.0,Absolute target signed notional: 0.9658x capital
+One-way turnover,True,0.021110127883734814,0.35,One-way turnover: 2.1110%; limit: 35.0000%
 Valid rebalance actions,True,1.0,1.0,"Allowed actions: BUY, SELL, HOLD"
 Finite exposure-aware outputs,True,1.0,1.0,Target exposure and rebalance fields must contain finite values.
