@@ -1,4 +1,4 @@
 scope,identifier,governance_status,governance_action,requires_review,block_incremental_risk,reason
 PORTFOLIO,TOTAL_PORTFOLIO,WATCH,MONITOR,True,False,"Day 67 portfolio status is WATCH. | Maximum risk-budget utilization is 85.39%, inside the watch zone. | 2 instrument(s) are in watch status."
 INSTRUMENT,ES,WATCH,MONITOR,True,False,Risk-budget utilization 85.39% is elevated. | Day 66 action: UNCHANGED.
-INSTRUMENT,SPY,WATCH,MONITOR,True,False,Risk-budget utilization 80.52% is elevated. | Day 66 action: UNCHANGED.
+INSTRUMENT,SPY,WATCH,MONITOR,True,False,Risk-budget utilization 80.37% is elevated. | Day 66 action: UNCHANGED.
