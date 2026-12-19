@@ -2,5 +2,5 @@ check,passed,details,passed_tests,total_tests
 Nifty 50 index priced,True,benchmark for betas and the regime,4,5
 Most instruments priced,True,85 of 85,4,5
 Most Nifty 50 stocks priced,True,50 of 50,4,5
-Indian economic data available,False,0 of 6 series,4,5
+Indian economic data available,False,1 of 6 series,4,5
 Kept separate from US data,True,day93_* files only,4,5
