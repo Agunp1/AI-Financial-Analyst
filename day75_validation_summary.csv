@@ -1,10 +1,10 @@
 check,passed,details,passed_tests,total_tests,pass_rate
-Market prices loaded,True,40 of 40 tickers priced,9,9,1.0
-No non-positive prices,True,All loaded prices are positive,9,9,1.0
-No future-dated prices,True,Latest as-of: 2026-12-18 01:40:00,9,9,1.0
-Market data freshness,True,100% of tickers updated within 4 days,9,9,1.0
-Every risk instrument has a live price,True,Missing: none,9,9,1.0
-Model prices are positive and finite,True,CORP_BOND=94.08531572503375; AAPL_CALL=119.40603368428194,9,9,1.0
-Aligned price history long enough for VaR,True,320 aligned observations (need 250),9,9,1.0
-Price history has no gaps,True,No missing values after alignment,9,9,1.0
-Macro series loaded,True,10 of 10 FRED series,9,9,1.0
+Market prices loaded,True,40 of 40 tickers priced,6,9,0.6666666666666666
+No non-positive prices,True,All loaded prices are positive,6,9,0.6666666666666666
+No future-dated prices,True,Latest as-of: 2026-12-19 01:25:00,6,9,0.6666666666666666
+Market data freshness,True,100% of tickers updated within 4 days,6,9,0.6666666666666666
+Every risk instrument has a live price,False,Missing: CORP_BOND,6,9,0.6666666666666666
+Model prices are positive and finite,False,CORP_BOND=nan; AAPL_CALL=128.71239449774274,6,9,0.6666666666666666
+Aligned price history long enough for VaR,True,320 aligned observations (need 250),6,9,0.6666666666666666
+Price history has no gaps,True,No missing values after alignment,6,9,0.6666666666666666
+Macro series loaded,False,4 of 10 FRED series,6,9,0.6666666666666666

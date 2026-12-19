@@ -1,5 +1,5 @@
 metric,value,status
-portfolio_value,144764.9488993714,Calculated
+portfolio_value,146761.61383769763,Calculated
 instrument_count,10,Calculated
 asset_class_count,10,Calculated
 total_routed_metrics,107,Calculated
@@ -8,8 +8,8 @@ unavailable_metrics,28,Calculated
 overall_metric_coverage,0.7383177570093458,Calculated
 required_metric_coverage,0.8115942028985508,Calculated
 largest_asset_class,ETF/Fund,Calculated
-largest_asset_class_weight,0.2483646878345257,Calculated
+largest_asset_class_weight,0.24778618146122305,Calculated
 existing_var_engine_available,True,Calculated
-existing_portfolio_var_result,"{'summary': [{'Confidence': '95%', 'Historical VaR ($)': 1653.936576292449, 'Expected Shortfall ($)': 2352.0978395925413, 'Observations': 319}, {'Confidence': '99%', 'Historical VaR ($)': 2951.783477266965, 'Expected Shortfall ($)': 3314.2398547648327, 'Observations': 319}], 'loss_observations': 319}",Calculated
+existing_portfolio_var_result,"{'summary': [{'Confidence': '95%', 'Historical VaR ($)': 1710.1950205710987, 'Expected Shortfall ($)': 2397.0024707003467, 'Observations': 319}, {'Confidence': '99%', 'Historical VaR ($)': 3024.495513100423, 'Expected Shortfall ($)': 3376.203811463318, 'Observations': 319}], 'loss_observations': 319}",Calculated
 existing_portfolio_var_message,Calculated using existing var_engine.calculate_historical_var().,Diagnostic
 data_mode,LIVE,Diagnostic
