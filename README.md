@@ -346,3 +346,9 @@ Vittantra is a research and education project. Nothing in it is investment
 advice. Backtests are historical research results, not promises of future
 returns; sample clients are fictional. Market data from free sources may be
 delayed or incomplete. No trades are submitted or executed.
+
+## Copyright
+
+© 2026 Arjun (GitHub: Agunp1). All rights reserved. You may view this repository
+and use the live app, but copying, reusing or redistributing any part of it
+requires the owner's written permission. See [LICENSE](LICENSE).
