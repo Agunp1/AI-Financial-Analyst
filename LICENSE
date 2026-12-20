@@ -1,0 +1,23 @@
+Copyright (c) 2026 Arjun (GitHub: Agunp1). All rights reserved.
+
+Vittantra — the source code, data pipelines, analyst agents, training content,
+design and documentation in this repository — is the work of its owner.
+
+You may view this repository and use the live app at
+https://vittantra.streamlit.app for personal, non-commercial evaluation.
+
+You may NOT, without the owner's prior written permission:
+  - copy, reproduce or redistribute any part of this repository;
+  - modify it or create derivative works from it;
+  - use it, in whole or in part, in any other product, service or publication;
+  - present it, or any part of it, as your own work.
+
+Market and economic data shown by Vittantra come from free public sources
+(SEC EDGAR, FRED, Yahoo Finance, public RSS feeds) and remain subject to those
+providers' own terms. Third-party open-source libraries listed in
+requirements.txt keep their own licences.
+
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. It is a research
+and education project and is not investment advice.
+
+For permission requests, contact the owner through GitHub: https://github.com/Agunp1
