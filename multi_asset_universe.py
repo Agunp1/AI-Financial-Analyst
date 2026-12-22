@@ -587,12 +587,17 @@ def run_multi_asset(as_of: Optional[pd.Timestamp] = None, source: Optional[Marke
     if analytics["price"].notna().any():
         master.to_csv(out_dir / OUTPUT_UNIVERSE, index=False)
         analytics.round(6).to_csv(out_dir / OUTPUT_ANALYTICS, index=False)
-        curve.to_csv(out_dir / OUTPUT_CURVE, index=False)
-        credit.to_csv(out_dir / OUTPUT_CREDIT, index=False)
-        fx_carry.to_csv(out_dir / OUTPUT_FX_CARRY, index=False)
+        # FRED sometimes times out while Yahoo works: keep the last saved FRED tables
+        # rather than overwrite them with an empty file (an empty CSV has no columns to read).
+        for table, name in ((curve, OUTPUT_CURVE), (credit, OUTPUT_CREDIT), (fx_carry, OUTPUT_FX_CARRY)):
+            if len(table) or not (out_dir / name).exists():
+                table.to_csv(out_dir / name, index=False)
+            elif verbose:
+                print(f"No FRED data for {name}; previous file kept unchanged.")
         summary.round(6).to_csv(out_dir / OUTPUT_CLASS_SUMMARY, index=False)
         validation.to_csv(out_dir / OUTPUT_VALIDATION, index=False)
-        economy.to_csv(out_dir / OUTPUT_ECONOMY, index=False)
+        if len(economy) or not (out_dir / OUTPUT_ECONOMY).exists():
+            economy.to_csv(out_dir / OUTPUT_ECONOMY, index=False)
         recent.round(6).to_csv(out_dir / OUTPUT_PRICE_HISTORY, index_label="date")
         if len(daily_fred):
             daily_fred.to_csv(out_dir / OUTPUT_FRED_HISTORY, index_label="date")

@@ -29,7 +29,10 @@ class NoAutomaticExecution(unittest.TestCase):
     def test_every_output_reports_zero_automatic_execution(self):
         checked = 0
         for path in glob.glob(str(BASE / "day*.csv")):
-            df = pd.read_csv(path, nrows=5000)
+            try:
+                df = pd.read_csv(path, nrows=5000)
+            except pd.errors.EmptyDataError:
+                continue  # an empty file has no rows, so it cannot authorize a trade
             for column in [c for c in df.columns if "automatic_execution" in c.lower()]:
                 values = pd.to_numeric(df[column], errors="coerce").fillna(0)
                 self.assertTrue((values == 0).all(), f"{Path(path).name}:{column}")
