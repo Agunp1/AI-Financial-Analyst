@@ -1,11 +1,11 @@
 symbol,asset_class,instrument_type,capital_weight,capital_limit,capital_policy_applicable,capital_limit_passed,capital_policy_details,notional_weight,notional_limit,notional_limit_passed,risk_weight,risk_limit,risk_limit_passed,overall_passed
-AAPL,Equity,Equity,0.17925785017100374,0.25,True,True,Capital weight 17.9258%; limit 25.0000%.,0.14472507848690064,0.75,True,0.21451706536281898,0.35,True,True
-SPY,ETF/Fund,ETF/Fund,0.29953065503805504,0.25,True,False,Capital weight 29.9531%; limit 25.0000%.,0.24182816829646103,0.75,True,0.28283119342134416,0.35,True,False
-CORP_BOND,Fixed Income,Fixed Income,0.07698438207165596,0.25,True,True,Capital weight 7.6984%; limit 25.0000%.,0.0621538790460636,0.75,True,0.009838223886058055,0.35,True,True
-AAPL_CALL,Option,Option,0.023171140798561175,0.25,False,True,Derivative: capital concentration is reported separately from notional exposure.,0.04826643681514725,0.75,True,0.071542364940175,0.35,True,True
-ES,Future,Future,0.022444147560901916,0.25,False,True,Derivative: capital concentration is reported separately from notional exposure.,0.18120439435285243,0.75,True,0.21367266926410527,0.35,True,True
-EURUSD,FX,FX,0.08755407263225014,0.25,True,True,Capital weight 8.7554%; limit 25.0000%.,0.07068739261049038,0.75,True,0.0011702978553657303,0.35,True,True
-GOLD,Commodity,Commodity,0.1266651599380069,0.25,True,True,Capital weight 12.6665%; limit 25.0000%.,0.1022640023636139,0.75,True,0.13175763791753542,0.35,True,True
-USD,Cash/Money Market,Cash/Money Market,0.08188931994701182,0.25,True,True,Capital weight 8.1889%; limit 25.0000%.,0.06611391492905042,0.75,True,0.0,0.35,True,True
-BTC,Crypto,Crypto,0.02435629356721355,0.25,True,True,Capital weight 2.4356%; limit 25.0000%.,0.019664223880863904,0.75,True,0.039976394313378016,0.35,True,True
-REIT,Real Estate/REIT,Real Estate/REIT,0.07814697827533976,0.25,True,True,Capital weight 7.8147%; limit 25.0000%.,0.06309250921855647,0.75,True,0.03469415303921939,0.35,True,True
+AAPL,Equity,Equity,0.1792446381383743,0.25,True,True,Capital weight 17.9245%; limit 25.0000%.,0.14487941725888634,0.75,True,0.2149413956720294,0.35,True,True
+SPY,ETF/Fund,ETF/Fund,0.2986042890966285,0.25,True,False,Capital weight 29.8604%; limit 25.0000%.,0.24135514369989813,0.75,True,0.28232107343103363,0.35,True,False
+CORP_BOND,Fixed Income,Fixed Income,0.07695643205236735,0.25,True,True,Capital weight 7.6956%; limit 25.0000%.,0.0622021564821531,0.75,True,0.009863300122593772,0.35,True,True
+AAPL_CALL,Option,Option,0.02313246564528296,0.25,False,True,Derivative: capital concentration is reported separately from notional exposure.,0.048317909460234856,0.75,True,0.07168388092547097,0.35,True,True
+ES,Future,Future,0.02228359845332232,0.25,False,True,Derivative: capital concentration is reported separately from notional exposure.,0.18011332399555813,0.75,True,0.21211369385415013,0.35,True,True
+EURUSD,FX,FX,0.08768331436836317,0.25,True,True,Capital weight 8.7683%; limit 25.0000%.,0.07087245465724484,0.75,True,0.0011945286092772836,0.35,True,True
+GOLD,Commodity,Commodity,0.12630668044397217,0.25,True,True,Capital weight 12.6307%; limit 25.0000%.,0.10209085442489116,0.75,True,0.13165477597430686,0.35,True,True
+USD,Cash/Money Market,Cash/Money Market,0.08195759238568513,0.25,True,True,Capital weight 8.1958%; limit 25.0000%.,0.06624448211172079,0.75,True,0.0,0.35,True,True
+BTC,Crypto,Crypto,0.02509023503260434,0.25,True,True,Capital weight 2.5090%; limit 25.0000%.,0.02027987374219807,0.75,True,0.04114036265461189,0.35,True,True
+REIT,Real Estate/REIT,Real Estate/REIT,0.07874075438339975,0.25,True,True,Capital weight 7.8741%; limit 25.0000%.,0.06364438416721459,0.75,True,0.035086988756526126,0.35,True,True
