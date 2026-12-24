@@ -2,9 +2,9 @@ symbol,price,sample_price,as_of_date,method,source,proxy_ticker,model_yield,stat
 AAPL,342.3399963378906,200.0,2026-12-23,DIRECT,intraday quote,AAPL,,FRESH,Apple common stock
 SPY,734.4600219726562,550.0,2026-12-23,DIRECT,intraday quote,SPY,,FRESH,SPDR S&P 500 ETF
 ES,7454.75,6000.0,2026-12-24,DIRECT,intraday quote,ES=F,,FRESH,E-mini S&P 500 front-month future
-EURUSD,1.0684902667999268,1.1,2026-12-24,DIRECT,intraday quote,EURUSD=X,,FRESH,EUR/USD spot rate
+EURUSD,1.0686043500900269,1.1,2026-12-24,DIRECT,intraday quote,EURUSD=X,,FRESH,EUR/USD spot rate
 GOLD,3657.5,2600.0,2026-12-24,DIRECT,intraday quote,GC=F,,FRESH,COMEX gold front-month future (USD/oz)
-BTC,48244.5703125,100000.0,2026-12-24,DIRECT,intraday quote,BTC-USD,,FRESH,Bitcoin in USD
+BTC,48194.98046875,100000.0,2026-12-24,DIRECT,intraday quote,BTC-USD,,FRESH,Bitcoin in USD
 REIT,96.93499755859375,100.0,2026-12-23,PROXY,intraday quote,VNQ,,FRESH,Vanguard Real Estate ETF as REIT proxy
 CORP_BOND,93.86043153767564,98.5,2026-12-22,MODEL,5Y Treasury + BBB OAS (FRED),LQD,0.0608,FRESH,Priced from 5Y Treasury + BBB spread (FRED); history from LQD returns
 AAPL_CALL,132.90250190073644,8.5,2026-12-23,MODEL,Black-Scholes on AAPL intraday quote,AAPL,,FRESH,Black-Scholes on live AAPL; implied volatility is an assumption
