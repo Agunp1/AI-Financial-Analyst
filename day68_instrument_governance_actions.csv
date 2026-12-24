@@ -1,11 +1,11 @@
 symbol,asset_class,instrument_type,risk_budget,modeled_risk_contribution,risk_budget_utilization,risk_budget_excess,day66_risk_budget_status,governance_status,governance_action,governance_reason,requires_review,block_incremental_risk
-ES,Future,Future,0.25,0.22044426698988945,0.8817770679595578,0.0,WITHIN_BUDGET,WATCH,MONITOR,Risk-budget utilization 88.18% is elevated. | Day 66 action: UNCHANGED.,True,False
-SPY,ETF/Fund,ETF/Fund,0.3,0.24377433024835524,0.8125811008278508,0.0,WITHIN_BUDGET,WATCH,MONITOR,Risk-budget utilization 81.26% is elevated. | Day 66 action: UNCHANGED.,True,False
-AAPL_CALL,Option,Option,0.1,0.0757932003826923,0.7579320038269229,0.0,WITHIN_BUDGET,NORMAL,HOLD,Risk-budget utilization 75.79% is within policy. | Day 66 action: UNCHANGED.,False,False
-AAPL,Equity,Equity,0.3,0.22726303406514564,0.7575434468838188,0.0,WITHIN_BUDGET,NORMAL,HOLD,Risk-budget utilization 75.75% is within policy. | Day 66 action: UNCHANGED.,False,False
-GOLD,Commodity,Commodity,0.2,0.13845693350079724,0.6922846675039862,0.0,WITHIN_BUDGET,NORMAL,HOLD,Risk-budget utilization 69.23% is within policy. | Day 66 action: UNCHANGED.,False,False
-BTC,Crypto,Crypto,0.1,0.045350451245995585,0.4535045124599558,0.0,WITHIN_BUDGET,NORMAL,HOLD,Risk-budget utilization 45.35% is within policy. | Day 66 action: UNCHANGED.,False,False
-REIT,Real Estate/REIT,Real Estate/REIT,0.15,0.03739252419614169,0.2492834946409446,0.0,WITHIN_BUDGET,NORMAL,HOLD,Risk-budget utilization 24.93% is within policy. | Day 66 action: UNCHANGED.,False,False
-CORP_BOND,Fixed Income,Fixed Income,0.2,0.010187777350507335,0.050938886752536675,0.0,WITHIN_BUDGET,NORMAL,HOLD,Risk-budget utilization 5.09% is within policy. | Day 66 action: UNCHANGED.,False,False
-EURUSD,FX,FX,0.15,0.0013374820204755124,0.008916546803170083,0.0,WITHIN_BUDGET,NORMAL,HOLD,Risk-budget utilization 0.89% is within policy. | Day 66 action: UNCHANGED.,False,False
+ES,Future,Future,0.25,0.22046022144920047,0.8818408857968019,0.0,WITHIN_BUDGET,WATCH,MONITOR,Risk-budget utilization 88.18% is elevated. | Day 66 action: UNCHANGED.,True,False
+SPY,ETF/Fund,ETF/Fund,0.3,0.24378520323788597,0.8126173441262866,0.0,WITHIN_BUDGET,WATCH,MONITOR,Risk-budget utilization 81.26% is elevated. | Day 66 action: UNCHANGED.,True,False
+AAPL_CALL,Option,Option,0.1,0.07620280204282562,0.7620280204282561,0.0,WITHIN_BUDGET,NORMAL,HOLD,Risk-budget utilization 76.20% is within policy. | Day 66 action: UNCHANGED.,False,False
+AAPL,Equity,Equity,0.3,0.2284912090936326,0.761637363645442,0.0,WITHIN_BUDGET,NORMAL,HOLD,Risk-budget utilization 76.16% is within policy. | Day 66 action: UNCHANGED.,False,False
+GOLD,Commodity,Commodity,0.2,0.13832813761958607,0.6916406880979303,0.0,WITHIN_BUDGET,NORMAL,HOLD,Risk-budget utilization 69.16% is within policy. | Day 66 action: UNCHANGED.,False,False
+BTC,Crypto,Crypto,0.1,0.0437104947540915,0.437104947540915,0.0,WITHIN_BUDGET,NORMAL,HOLD,Risk-budget utilization 43.71% is within policy. | Day 66 action: UNCHANGED.,False,False
+REIT,Real Estate/REIT,Real Estate/REIT,0.15,0.03751498493737077,0.2500998995824718,0.0,WITHIN_BUDGET,NORMAL,HOLD,Risk-budget utilization 25.01% is within policy. | Day 66 action: UNCHANGED.,False,False
+CORP_BOND,Fixed Income,Fixed Income,0.2,0.010181494889645159,0.05090747444822579,0.0,WITHIN_BUDGET,NORMAL,HOLD,Risk-budget utilization 5.09% is within policy. | Day 66 action: UNCHANGED.,False,False
+EURUSD,FX,FX,0.15,0.0013254519757619511,0.008836346505079674,0.0,WITHIN_BUDGET,NORMAL,HOLD,Risk-budget utilization 0.88% is within policy. | Day 66 action: UNCHANGED.,False,False
 USD,Cash/Money Market,Cash/Money Market,0.0,0.0,0.0,0.0,WITHIN_BUDGET,NORMAL,HOLD,Risk-budget utilization 0.00% is within policy. | Day 66 action: UNCHANGED.,False,False

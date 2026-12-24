@@ -1,11 +1,11 @@
 symbol,price,sample_price,as_of_date,method,source,proxy_ticker,model_yield,status,note
-AAPL,344.5899963378906,200.0,2026-12-24,DIRECT,intraday quote,AAPL,,FRESH,Apple common stock
-SPY,739.0150146484375,550.0,2026-12-24,DIRECT,intraday quote,SPY,,FRESH,SPDR S&P 500 ETF
-ES,7491.25,6000.0,2026-12-24,DIRECT,intraday quote,ES=F,,FRESH,E-mini S&P 500 front-month future
-EURUSD,1.0714668035507202,1.1,2026-12-24,DIRECT,intraday quote,EURUSD=X,,FRESH,EUR/USD spot rate
-GOLD,3644.89990234375,2600.0,2026-12-24,DIRECT,intraday quote,GC=F,,FRESH,COMEX gold front-month future (USD/oz)
-BTC,49754.6484375,100000.0,2026-12-24,DIRECT,intraday quote,BTC-USD,,FRESH,Bitcoin in USD
-REIT,97.83416748046875,100.0,2026-12-24,PROXY,intraday quote,VNQ,,FRESH,Vanguard Real Estate ETF as REIT proxy
+AAPL,345.739990234375,200.0,2026-12-24,DIRECT,intraday quote,AAPL,,FRESH,Apple common stock
+SPY,739.2990112304688,550.0,2026-12-24,DIRECT,intraday quote,SPY,,FRESH,SPDR S&P 500 ETF
+ES,7496.75,6000.0,2026-12-24,DIRECT,intraday quote,ES=F,,FRESH,E-mini S&P 500 front-month future
+EURUSD,1.071237325668335,1.1,2026-12-24,DIRECT,intraday quote,EURUSD=X,,FRESH,EUR/USD spot rate
+GOLD,3644.800048828125,2600.0,2026-12-24,DIRECT,intraday quote,GC=F,,FRESH,COMEX gold front-month future (USD/oz)
+BTC,48421.5703125,100000.0,2026-12-24,DIRECT,intraday quote,BTC-USD,,FRESH,Bitcoin in USD
+REIT,97.95999908447266,100.0,2026-12-24,PROXY,intraday quote,VNQ,,FRESH,Vanguard Real Estate ETF as REIT proxy
 CORP_BOND,93.89786816847575,98.5,2026-12-22,MODEL,5Y Treasury + BBB OAS (FRED),LQD,0.060700000000000004,FRESH,Priced from 5Y Treasury + BBB spread (FRED); history from LQD returns
-AAPL_CALL,135.15250190073593,8.5,2026-12-24,MODEL,Black-Scholes on AAPL intraday quote,AAPL,,FRESH,Black-Scholes on live AAPL; implied volatility is an assumption
+AAPL_CALL,136.30249579722008,8.5,2026-12-24,MODEL,Black-Scholes on AAPL intraday quote,AAPL,,FRESH,Black-Scholes on live AAPL; implied volatility is an assumption
 USD,1.0,1.0,2026-12-24,CONSTANT,constant,,,FRESH,US dollar cash
