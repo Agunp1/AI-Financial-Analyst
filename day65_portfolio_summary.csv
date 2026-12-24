@@ -1,2 +1,2 @@
 capital_base,instrument_count,current_gross_exposure,target_gross_exposure,current_net_notional,target_net_notional,current_absolute_notional,target_absolute_notional,current_total_risk_weight,target_total_risk_weight,current_max_capital_weight,target_max_capital_weight,current_max_risk_weight,target_max_risk_weight,one_way_turnover,buy_count,sell_count,hold_count
-122014.32117406391,10,1.0,0.9607142442098278,1.0,0.9607142442098278,1.0,0.9607142442098278,1.0,1.0000000000000002,0.2986042890966285,0.25,0.28232107343103363,0.24400499155337577,0.024302144548314253,0,1,9
+122575.14550640293,10,1.0,0.9599471444240959,1.0,0.9599471444240959,1.0,0.9599471444240959,1.0,0.9999999999999997,0.29959581893145315,0.25,0.28316384605076617,0.24411485185608753,0.024797909465726575,0,1,9

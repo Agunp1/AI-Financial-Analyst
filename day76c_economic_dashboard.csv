@@ -1,11 +1,11 @@
 series_id,indicator,category,latest,previous,change,year_ago,release_period
 CPIAUCSL,"CPI inflation (headline, y/y %)",Inflation,3.7325072370586687,3.7172508442689933,0.015256392789675388,2.6964439164939513,2026-11-01
 CPILFESL,Core CPI inflation (y/y %),Inflation,2.926810112281486,2.565840844021827,0.3609692682596588,2.5990448060944082,2026-11-01
-PCEPILFE,Core PCE inflation — the Fed's target measure (y/y %),Inflation,3.26111744583808,3.1424294942492548,0.11868795158882506,2.704820055566337,2026-10-01
+PCEPILFE,Core PCE inflation — the Fed's target measure (y/y %),Inflation,3.4130791517159587,3.3200959383478112,0.09298321336814741,2.7212091395204308,2026-11-01
 UNRATE,Unemployment rate (%),Labor market,4.0,4.1,-0.09999999999999964,4.5,2026-11-01
 PAYEMS,"Nonfarm payrolls (monthly change, thousands)",Labor market,-6.0,144.0,-150.0,41.0,2026-11-01
 ICSA,Initial jobless claims (weekly),Labor market,181000.0,195000.0,-14000.0,235000.0,2026-12-12
-GDPC1,Real GDP growth (q/q annualized %),Growth,4.281933367573587,2.2202083203100687,2.0617250472635185,3.880333765437727,2026-07-01
+GDPC1,Real GDP growth (q/q annualized %),Growth,4.250802618450233,2.2202083203100687,2.030594298140165,3.880333765437727,2026-07-01
 INDPRO,Industrial production (y/y %),Growth,1.8409794396915036,1.831501831501825,0.009477608189678577,1.1058711024989343,2026-11-01
 RSAFS,Retail sales (y/y %),Consumer,6.248279424327308,6.893839019542902,-0.6455595952155946,2.77041718863249,2026-11-01
 UMCSENT,Consumer sentiment (University of Michigan),Consumer,51.5,48.0,3.5,51.0,2026-11-01
@@ -15,4 +15,4 @@ HOUST,"Housing starts (thousands, annualized)",Housing,1191.0,1282.0,-91.0,1319.
 CUSR0000SEHB,Hotel & lodging prices — CPI lodging away from home (y/y %),Commercial real estate,10.642849386469756,4.380801874875706,6.26204751159405,-4.152789342214813,2026-11-01
 DRCRELEXFACBS,Delinquency rate on commercial real estate loans at banks (%),Commercial real estate,1.48,1.52,-0.040000000000000036,1.57,2026-07-01
 TLCOMCONS,Commercial construction spending (y/y %),Commercial real estate,-3.562832905898594,-4.086938192378852,0.5241052864802582,-3.812581595166531,2026-10-01
-VIXCLS,VIX equity volatility index,Markets,17.0,17.39,-0.39000000000000057,14.91,2026-12-21
+VIXCLS,VIX equity volatility index,Markets,17.35,17.0,0.3500000000000014,14.08,2026-12-22
