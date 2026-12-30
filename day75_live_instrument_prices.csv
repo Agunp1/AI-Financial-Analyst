@@ -1,11 +1,11 @@
 symbol,price,sample_price,as_of_date,method,source,proxy_ticker,model_yield,status,note
-AAPL,343.260009765625,200.0,2026-12-29,DIRECT,intraday quote,AAPL,,FRESH,Apple common stock
-SPY,736.5850219726562,550.0,2026-12-29,DIRECT,intraday quote,SPY,,FRESH,SPDR S&P 500 ETF
-ES,7455.0,6000.0,2026-12-29,DIRECT,intraday quote,ES=F,,FRESH,E-mini S&P 500 front-month future
-EURUSD,1.062699317932129,1.1,2026-12-29,DIRECT,intraday quote,EURUSD=X,,FRESH,EUR/USD spot rate
-GOLD,3556.5,2600.0,2026-12-29,DIRECT,intraday quote,GC=F,,FRESH,COMEX gold front-month future (USD/oz)
-BTC,47867.08984375,100000.0,2026-12-29,DIRECT,intraday quote,BTC-USD,,FRESH,Bitcoin in USD
+AAPL,343.4100036621094,200.0,2026-12-29,DIRECT,intraday quote,AAPL,,FRESH,Apple common stock
+SPY,736.25,550.0,2026-12-29,DIRECT,intraday quote,SPY,,FRESH,SPDR S&P 500 ETF
+ES,7452.0,6000.0,2026-12-30,DIRECT,intraday quote,ES=F,,FRESH,E-mini S&P 500 front-month future
+EURUSD,1.062699317932129,1.1,2026-12-30,DIRECT,intraday quote,EURUSD=X,,FRESH,EUR/USD spot rate
+GOLD,3548.60009765625,2600.0,2026-12-30,DIRECT,intraday quote,GC=F,,FRESH,COMEX gold front-month future (USD/oz)
+BTC,48185.37109375,100000.0,2026-12-30,DIRECT,intraday quote,BTC-USD,,FRESH,Bitcoin in USD
 REIT,97.44000244140625,100.0,2026-12-29,PROXY,intraday quote,VNQ,,FRESH,Vanguard Real Estate ETF as REIT proxy
-CORP_BOND,93.89786816847575,98.5,2026-12-24,MODEL,5Y Treasury + BBB OAS (FRED),LQD,0.060700000000000004,STALE,Priced from 5Y Treasury + BBB spread (FRED); history from LQD returns
-AAPL_CALL,133.69578166063957,8.5,2026-12-29,MODEL,Black-Scholes on AAPL intraday quote,AAPL,,FRESH,Black-Scholes on live AAPL; implied volatility is an assumption
-USD,1.0,1.0,2026-12-29,CONSTANT,constant,,,FRESH,US dollar cash
+CORP_BOND,93.86043153767564,98.5,2026-12-28,MODEL,5Y Treasury + BBB OAS (FRED),LQD,0.0608,FRESH,Priced from 5Y Treasury + BBB spread (FRED); history from LQD returns
+AAPL_CALL,133.82384193400475,8.5,2026-12-29,MODEL,Black-Scholes on AAPL intraday quote,AAPL,,FRESH,Black-Scholes on live AAPL; implied volatility is an assumption
+USD,1.0,1.0,2026-12-30,CONSTANT,constant,,,FRESH,US dollar cash
