@@ -1,7 +1,7 @@
 asset_class,symbol,story
-Equity,SPY,"S&P 500 ETF +0.0% over 1 month: credit spreads +1.1%, us dollar -0.9%; unexplained +0.6% (macro factors explain 55% of daily moves)."
-Equity,EFA,"Developed ex-US ETF -0.2% over 1 month: us dollar -2.7%, interest rates -0.2%, credit spreads +0.1%; unexplained +2.6% (macro factors explain 80% of daily moves)."
-Equity,EEM,"Emerging Markets ETF -4.2% over 1 month: us dollar -1.1%, credit spreads -0.1%, oil +0.1%; unexplained -3.0% (macro factors explain 69% of daily moves)."
+Equity,SPY,"S&P 500 ETF +0.0% over 1 month: credit spreads +1.1%, us dollar -0.9%; unexplained +0.5% (macro factors explain 55% of daily moves)."
+Equity,EFA,"Developed ex-US ETF -0.2% over 1 month: us dollar -2.6%, interest rates -0.2%, credit spreads +0.1%; unexplained +2.5% (macro factors explain 80% of daily moves)."
+Equity,EEM,"Emerging Markets ETF -4.2% over 1 month: us dollar -1.1%, credit spreads -0.1%, oil +0.1%; unexplained -3.1% (macro factors explain 69% of daily moves)."
 Fixed Income,TLT,"20+Y Treasury ETF -2.1% over 1 month: interest rates -1.8%, us dollar +0.4%; unexplained -0.8% (macro factors explain 84% of daily moves)."
 Fixed Income,IEF,7-10Y Treasury ETF -0.5% over 1 month: interest rates -1.0%; unexplained +0.5% (macro factors explain 95% of daily moves).
 Fixed Income,TIP,TIPS ETF -0.9% over 1 month: interest rates -0.8%; unexplained -0.1% (macro factors explain 89% of daily moves).
@@ -14,7 +14,7 @@ Commodity,CL=F,"WTI crude oil -4.2% over 1 month: credit spreads -1.8%, us dolla
 Commodity,HG=F,"Copper +1.4% over 1 month: us dollar -2.5%, credit spreads +0.2%, interest rates -0.1%; unexplained +3.7% (macro factors explain 30% of daily moves)."
 Commodity,DBC,"Broad Commodity ETF -6.4% over 1 month: us dollar -1.4%, oil -1.1%, interest rates +0.2%; unexplained -4.4% (macro factors explain 68% of daily moves)."
 Digital Asset,BTC-USD,"Bitcoin -18.7% over 1 month: us dollar -2.5%, interest rates -0.4%, credit spreads +0.4%; unexplained -16.5% (macro factors explain 26% of daily moves)."
-Digital Asset,ETH-USD,"Ether -6.2% over 1 month: us dollar -4.5%, interest rates -0.6%, credit spreads +0.5%; unexplained -1.9% (macro factors explain 27% of daily moves)."
+Digital Asset,ETH-USD,"Ether -6.2% over 1 month: us dollar -4.5%, interest rates -0.6%, credit spreads +0.5%; unexplained -2.0% (macro factors explain 27% of daily moves)."
 Real Estate,VNQ,"US REIT ETF +1.9% over 1 month: us dollar -1.0%, interest rates -0.7%; unexplained +3.5% (macro factors explain 27% of daily moves)."
 Real Estate,HST,"Host Hotels & Resorts (upscale hotels) -3.0% over 1 month: us dollar -0.7%, interest rates -0.4%, credit spreads +0.3%; unexplained -2.4% (macro factors explain 26% of daily moves)."
 Real Estate,WH,"Wyndham Hotels (Super 8, Days Inn, Microtel) -5.6% over 1 month: us dollar +1.0%, interest rates -0.7%, oil +0.5%; unexplained -6.5% (macro factors explain 22% of daily moves)."
