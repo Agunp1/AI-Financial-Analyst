@@ -1,10 +1,10 @@
 symbol,price,sample_price,as_of_date,method,source,proxy_ticker,model_yield,status,note
 AAPL,339.80999755859375,200.0,2026-12-30,DIRECT,intraday quote,AAPL,,FRESH,Apple common stock
 SPY,729.5800170898438,550.0,2026-12-30,DIRECT,intraday quote,SPY,,FRESH,SPDR S&P 500 ETF
-ES,7381.25,6000.0,2026-12-30,DIRECT,daily close,ES=F,,FRESH,E-mini S&P 500 front-month future
-EURUSD,1.0596587657928467,1.1,2026-12-31,DIRECT,intraday quote,EURUSD=X,,FRESH,EUR/USD spot rate
-GOLD,3541.699951171875,2600.0,2026-12-30,DIRECT,daily close,GC=F,,FRESH,COMEX gold front-month future (USD/oz)
-BTC,50857.12109375,100000.0,2026-12-31,DIRECT,intraday quote,BTC-USD,,FRESH,Bitcoin in USD
+ES,7367.25,6000.0,2026-12-31,DIRECT,daily close,ES=F,,FRESH,E-mini S&P 500 front-month future
+EURUSD,1.06022047996521,1.1,2026-12-31,DIRECT,intraday quote,EURUSD=X,,FRESH,EUR/USD spot rate
+GOLD,3574.89990234375,2600.0,2026-12-31,DIRECT,daily close,GC=F,,FRESH,COMEX gold front-month future (USD/oz)
+BTC,50918.21875,100000.0,2026-12-31,DIRECT,intraday quote,BTC-USD,,FRESH,Bitcoin in USD
 REIT,96.11000061035156,100.0,2026-12-30,PROXY,intraday quote,VNQ,,FRESH,Vanguard Real Estate ETF as REIT proxy
 CORP_BOND,93.78561108251893,98.5,2026-12-29,MODEL,5Y Treasury + BBB OAS (FRED),LQD,0.061,FRESH,Priced from 5Y Treasury + BBB spread (FRED); history from LQD returns
 AAPL_CALL,130.19541057428438,8.5,2026-12-30,MODEL,Black-Scholes on AAPL intraday quote,AAPL,,FRESH,Black-Scholes on live AAPL; implied volatility is an assumption
