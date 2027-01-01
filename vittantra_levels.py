@@ -235,6 +235,8 @@ PAGE_EXPLAINERS: Dict[str, Callable[[Path], List[str]]] = {
                         "answer, like a teacher marking homework."),
     "Job Tracker": _generic("Your daily to-do list: one task, one practice question set and one lesson. Small steps "
                             "every day build real skill."),
+    "Tools Lab": _generic("Practise the everyday tools of finance jobs — databases (SQL), Python, Excel and "
+                          "valuation models — with real numbers. Each answer is checked for you."),
     "Money Basics": _generic("Short lessons on saving, prices, interest, loans and investing — each one uses today's "
                              "real numbers, in plain words."),
 }

@@ -12,7 +12,7 @@ import streamlit as st
 
 
 MARKETS = ["US", "India"]
-INDIA_PAGES: List[str] = ["Home", "Markets", "Economy", "Trading Desk", "Guide", "Money Basics", "Job Tracker", "Academy",
+INDIA_PAGES: List[str] = ["Home", "Markets", "Economy", "Trading Desk", "Guide", "Money Basics", "Tools Lab", "Job Tracker", "Academy",
                           "System"]
 
 
