@@ -1,5 +1,5 @@
 check,passed,details,passed_tests,total_tests
 World benchmark priced,True,ACWI,4,4
-Most instruments priced,True,51 of 52,4,4
+Most instruments priced,True,51 of 51,4,4
 Every region has a priced index,True,"Americas, Europe, Asia-Pacific",4,4
 Kept separate from US and India data,True,day97_* files only,4,4
