@@ -18,6 +18,17 @@ from streamlit.delta_generator import DeltaGenerator
 
 # label (lower case) → "What it is. Why professionals use it."
 TIPS: Dict[str, str] = {
+    # --- thesis monitor (What Changed) ------------------------------------------
+    "need review": "Theses with a newly broken condition, a material move or a new SEC filing since your last review. PMs spend "
+                      "their morning on these, not on everything.",
+    "broken conditions": "Conditions in your theses that no longer hold today — the facts behind your reason to "
+                         "own the position have changed.",
+    "near the line": "Conditions that still hold but are within half a material move of the threshold — watch "
+                     "them before they break.",
+    "conditions holding": "How many of the thesis's conditions hold today. A thesis is a set of testable claims, "
+                          "not a story.",
+    "source (file · field · value)": "Where each number comes from: the saved Vittantra file, the column and "
+                                     "the value — so you can verify it.",
     # --- risk ---------------------------------------------------------------
     "var": "Value at Risk: a loss that should be exceeded only on 1 day in 20 (95%) or 1 in 100 (99%). Risk "
            "managers use it to size positions and set daily loss limits.",

@@ -17,7 +17,7 @@ import vittantra_theme as vt
 BASE_DIR = Path(__file__).resolve().parent
 
 NAV_GROUPS: List[Tuple[str, List[str]]] = [
-    ("Overview", ["Home", "My Portfolio"]),
+    ("Overview", ["Home", "My Portfolio", "What Changed"]),
     ("Assistants", ["Agent Desk", "Copilot"]),
     ("Markets & Research", ["Markets", "Economy", "Research", "Trading Desk"]),
     ("Portfolio & Risk", ["Portfolio Manager", "Command Center", "Risk Intelligence", "Portfolio", "Governance",

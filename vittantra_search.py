@@ -103,6 +103,11 @@ TOPICS: List[Target] = [
     _t("Remediation proposal: reduce risk, approve or reject — Remediation", "Remediation"),
     _t("Risk brief: AI analyst summary of risk — Risk Brief", "AI Analyst", "Risk Drivers"),
     _t("My portfolio: build your own, risk, watchlist, alerts — My Portfolio", "My Portfolio"),
+    _t("What changed: investment thesis monitor, sell discipline, kill criteria — What Changed", "What Changed",
+       "Needs review"),
+    _t("Add an investment thesis: why I own it, what would make me sell — What Changed", "What Changed",
+       "Add a thesis"),
+    _t("Decision log: dated keep / trim / exit decisions — What Changed", "What Changed", "Decision log"),
     # Clients
     _t("Client questionnaire, risk profile, IPS — Advisory", "Advisory", "New client questionnaire"),
     _t("Model allocations, capital market assumptions — Advisory", "Advisory", "Model allocations"),
@@ -155,14 +160,14 @@ TOPICS = [Target(t.label, t.page, t.tabs, t.state, t.market or ("US" if t.page i
 # The role "Focus" slims the menu to the pages that job uses (Home is always shown).
 FOCUS: Dict[str, List[str]] = {
     "All pages": [],
-    "Investment analyst": ["Agent Desk", "Markets", "Economy", "Research", "Tools Lab", "Job Tracker", "Academy"],
-    "Equity research": ["Agent Desk", "Research", "Markets", "Economy", "Tools Lab", "Job Tracker", "Academy"],
-    "Portfolio manager": ["My Portfolio", "Agent Desk", "Portfolio Manager", "Command Center", "Risk Intelligence",
+    "Investment analyst": ["What Changed", "Agent Desk", "Markets", "Economy", "Research", "Tools Lab", "Job Tracker", "Academy"],
+    "Equity research": ["What Changed", "Agent Desk", "Research", "Markets", "Economy", "Tools Lab", "Job Tracker", "Academy"],
+    "Portfolio manager": ["My Portfolio", "What Changed", "Agent Desk", "Portfolio Manager", "Command Center", "Risk Intelligence",
                           "Markets", "Economy", "Job Tracker", "Academy"],
     "Risk analyst": ["Agent Desk", "Command Center", "Risk Intelligence", "Portfolio", "Governance", "Remediation",
                      "AI Analyst", "Job Tracker", "Academy"],
     "Trader": ["Agent Desk", "Trading Desk", "Markets", "Economy", "Job Tracker", "Academy"],
-    "PE / VC analyst": ["Academy", "Research", "Markets", "Tools Lab", "Job Tracker"],
+    "PE / VC analyst": ["What Changed", "Academy", "Research", "Markets", "Tools Lab", "Job Tracker"],
     "New to finance": ["Money Basics", "Markets", "Economy", "My Portfolio", "Tools Lab", "Guide"],
 }
 FOCUS_KEY = "vt-focus"

@@ -227,6 +227,9 @@ PAGE_EXPLAINERS: Dict[str, Callable[[Path], List[str]]] = {
     "Portfolio Manager": _portfolio_lines,
     "Research": _research_lines,
     "Agent Desk": _agents_lines,
+    "What Changed": _generic("Write down why you bought something and what would make you sell. Vittantra checks "
+                             "those reasons every day and tells you when one stops being true. Nothing is sold for "
+                             "you; you decide."),
     "My Portfolio": _generic("Build your own basket of investments and see how bumpy the ride could be, whether "
                              "it is spread out enough, and how it might do in a crisis. Nothing is bought for real."),
     "Advisory": _generic("This page shows how an adviser matches investments to a person's goals and how much risk "

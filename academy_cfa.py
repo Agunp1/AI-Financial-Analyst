@@ -48,7 +48,7 @@ LESSON_CFA_TOPIC = {
     "AD6": "Economics", "AD7": "Ethical and Professional Standards", "AD8": "Quantitative Methods",
     "PV1": "Alternative Investments", "PV2": "Alternative Investments", "PV3": "Alternative Investments",
     "PV4": "Alternative Investments", "PV5": "Alternative Investments", "PV6": "Alternative Investments",
-    "PM9": "Portfolio Management", "RA7": "Portfolio Management", "RA8": "Portfolio Management",
+    "PM9": "Portfolio Management", "PM10": "Portfolio Management", "RA7": "Portfolio Management", "RA8": "Portfolio Management",
     "ER8": "Quantitative Methods", "IA7": "Portfolio Management",
     "TR1": "Portfolio Management", "TR2": "Portfolio Management", "TR3": "Portfolio Management",
     "TR4": "Economics", "TR5": "Quantitative Methods", "IA8": "Economics", "IA9": "Ethical and Professional Standards", "IA10": "Economics",

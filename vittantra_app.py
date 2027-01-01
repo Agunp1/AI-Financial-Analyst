@@ -88,6 +88,7 @@ from vittantra_guide import PAGE_HELP
 from vittantra_guide_page import page_help, render_guide
 from vittantra_approval_page import render_pending_fix, sidebar_note
 from vittantra_my_portfolio_page import render_my_portfolio, sidebar_markets
+from vittantra_changes_page import render_what_changed
 import vittantra_tooltips
 vittantra_tooltips.install()
 
@@ -165,11 +166,11 @@ APP_VERSION = "1.0"
 # Navigation: workflow order (research → portfolio → advisory → risk → learn)
 DEMO_BOOK_PAGES = {"Command Center", "Risk Intelligence", "Portfolio", "Governance", "Remediation", "AI Analyst"}
 NAV_PAGES = [
-    "Home", "Guide", "My Portfolio", "Agent Desk", "Command Center", "Research", "Markets", "Economy", "Trading Desk", "Portfolio Manager", "Advisory", "Copilot",
+    "Home", "Guide", "My Portfolio", "What Changed", "Agent Desk", "Command Center", "Research", "Markets", "Economy", "Trading Desk", "Portfolio Manager", "Advisory", "Copilot",
     "Risk Intelligence", "Portfolio", "Governance", "Remediation", "AI Analyst", "Money Basics", "Tools Lab", "Job Tracker", "Academy", "System",
 ]
 NAV_LABELS = {
-    "Home": "Home", "Guide": "Guide", "My Portfolio": "My Portfolio", "Command Center": "Risk Overview",
+    "Home": "Home", "Guide": "Guide", "My Portfolio": "My Portfolio", "What Changed": "What Changed", "Command Center": "Risk Overview",
     "Research": "Equity Research", "Markets": "Markets", "Portfolio Manager": "Portfolio Construction",
     "Advisory": "Advisory", "Copilot": "Copilot", "Risk Intelligence": "Risk Analytics", "Portfolio": "Risk Budgets",
     "Governance": "Governance", "Remediation": "Remediation", "AI Analyst": "Risk Brief", "Economy": "Economy", "Trading Desk": "Trading Desk", "Agent Desk": "Agent Desk", "Money Basics": "Money Basics", "Tools Lab": "Tools Lab", "Job Tracker": "Job Tracker", "Academy": "Academy",
@@ -2003,6 +2004,10 @@ elif page == "Guide":
     render_guide(NAV_LABELS)
 elif page == "My Portfolio":
     render_my_portfolio()
+
+
+elif page == "What Changed":
+    render_what_changed()
 
 
 elif page == "Command Center":
