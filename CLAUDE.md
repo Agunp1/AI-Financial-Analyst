@@ -135,6 +135,10 @@ outputs plus a `dayNN_validation_summary.csv`. Key chain:
   clearance, wrapped top bar, metrics two per row, scrollable tabs, no chart toolbar; sidebar starts collapsed
   on phones and closes after a page is picked). Speed: the web app never downloads research prices on page
   load (`VITTANTRA_NO_DOWNLOAD=1` set in `vittantra_app.py`); the pipeline saves `day77_price_history.csv`.
+  Round 2: `vittantra_tooltips.install()` also gives raw column names readable headers (`pretty_label`: snake_case or
+  lowercase → 'Modeled risk contribution', 'VaR 99% 1-day (parametric)'; page labels and hidden columns win), shows
+  '—' for empty text cells, and tidies Plotly axis/legend/hover titles. Prefer proper labels in new tables anyway.
+  Visitor Home: no username hint in the sign-in box; eight equal-height Workspaces cards.
 
 ## Working with the owner
 
