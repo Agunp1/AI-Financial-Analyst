@@ -168,6 +168,15 @@ PAGE_HELP: Dict[str, dict] = {
                   "Rule history: see which setups made money after costs in the saved history."],
         "tip": "Practise the Trader desk in Academy for sizing and execution-cost tasks.",
     },
+    "Money Basics": {
+        "what": "Ten short lessons for anyone new to money — budgeting, inflation, interest, loans, stocks, risk, "
+                "diversification, bonds, the economy and common mistakes — each with today's real numbers.",
+        "steps": ["Read the idea in plain words.",
+                  "See it with today's numbers (for example what inflation does to $1,000).",
+                  "Do the 'Try it' on your own money.",
+                  "Answer the two-question check; the lesson is saved as done."],
+        "tip": "Pick 'New to money' as your level (sidebar) and Home gives you one lesson a day.",
+    },
     "Job Tracker": {
         "what": "Your daily plan across your target desks and CFA Level II: one desk duty, one item set and one "
                 "lesson a day (about 45 minutes), a readiness scorecard and an evidence pack for interviews.",

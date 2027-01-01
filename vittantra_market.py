@@ -12,7 +12,8 @@ import streamlit as st
 
 
 MARKETS = ["US", "India"]
-INDIA_PAGES: List[str] = ["Home", "Markets", "Trading Desk", "Guide", "Job Tracker", "Academy", "System"]
+INDIA_PAGES: List[str] = ["Home", "Markets", "Trading Desk", "Guide", "Money Basics", "Job Tracker", "Academy",
+                          "System"]
 
 
 def current() -> str:

@@ -157,13 +157,13 @@ APP_VERSION = "1.0"
 DEMO_BOOK_PAGES = {"Command Center", "Risk Intelligence", "Portfolio", "Governance", "Remediation", "AI Analyst"}
 NAV_PAGES = [
     "Home", "Guide", "My Portfolio", "Agent Desk", "Command Center", "Research", "Markets", "Trading Desk", "Portfolio Manager", "Advisory", "Copilot",
-    "Risk Intelligence", "Portfolio", "Governance", "Remediation", "AI Analyst", "Job Tracker", "Academy", "System",
+    "Risk Intelligence", "Portfolio", "Governance", "Remediation", "AI Analyst", "Money Basics", "Job Tracker", "Academy", "System",
 ]
 NAV_LABELS = {
     "Home": "Home", "Guide": "Guide", "My Portfolio": "My Portfolio", "Command Center": "Risk Overview",
     "Research": "Equity Research", "Markets": "Markets", "Portfolio Manager": "Portfolio Construction",
     "Advisory": "Advisory", "Copilot": "Copilot", "Risk Intelligence": "Risk Analytics", "Portfolio": "Risk Budgets",
-    "Governance": "Governance", "Remediation": "Remediation", "AI Analyst": "Risk Brief", "Trading Desk": "Trading Desk", "Agent Desk": "Agent Desk", "Job Tracker": "Job Tracker", "Academy": "Academy",
+    "Governance": "Governance", "Remediation": "Remediation", "AI Analyst": "Risk Brief", "Trading Desk": "Trading Desk", "Agent Desk": "Agent Desk", "Money Basics": "Money Basics", "Job Tracker": "Job Tracker", "Academy": "Academy",
     "System": "Data & System",
 }
 
@@ -1747,6 +1747,8 @@ with st.sidebar:
 
     st.markdown(vittantra_chrome.css(), unsafe_allow_html=True)
     page = vittantra_chrome.render_nav(NAV_LABELS)
+    import vittantra_levels
+    vittantra_levels.sidebar_controls()
 
 
 
@@ -1934,6 +1936,8 @@ if page != "Home":
     vittantra_coach.page_banner(page, NAV_LABELS)
 if page != "Home":
     page_help(page, NAV_LABELS)
+    import vittantra_levels
+    vittantra_levels.page_box(page, vittantra_market.current())
     if page in DEMO_BOOK_PAGES and not cloud.is_owner():
         st.caption("Model risk book · 10 fictional positions used to demonstrate limit monitoring, remediation and "
                    "approval. Your own holdings are in My Portfolio.")
@@ -4771,6 +4775,12 @@ elif page == "Trading Desk":
 
     from vittantra_trading_page import render_trading
     render_trading(vittantra_market.current())
+
+
+elif page == "Money Basics":
+
+    from vittantra_basics_page import render_basics
+    render_basics()
 
 
 elif page == "Job Tracker":
