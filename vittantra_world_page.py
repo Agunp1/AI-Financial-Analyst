@@ -69,7 +69,8 @@ def sidebar_snapshot() -> None:
 
 
 def _index_table(data: pd.DataFrame, region: str) -> pd.DataFrame:
-    idx = data[(data["region"] == region) & (data["kind"] == "Index")].copy()
+    standalone = data["name"].str.endswith("(ETF)")          # markets without a free local index (USD fund)
+    idx = data[(data["region"] == region) & ((data["kind"] == "Index") | standalone)].copy()
     usd = data.set_index("symbol")["return_12m"]
     idx["usd_return"] = idx["usd_etf"].map(lambda e: usd.get(e) if isinstance(e, str) and e else None)
     return idx
@@ -112,7 +113,7 @@ def render_world_markets() -> None:
                 "volatility_1y": "Volatility (1y)", "max_drawdown_1y": "Max drawdown (1y)"}),
                 hide_index=True, width="stretch", column_config=PCT)
             st.caption("12 months (USD) is the US-listed country fund — what a dollar investor earned after the "
-                       "currency move.")
+                       "currency move. Markets marked (ETF) have no free local index feed; their fund is shown in USD.")
     with tabs[len(REGIONS)]:
         fx = priced[priced["kind"] == "Currency"]
         st.dataframe(fx[["name", "symbol", "price", "return_1d", "return_1m", "return_12m"]].rename(columns={
