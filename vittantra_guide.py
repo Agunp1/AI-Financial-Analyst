@@ -168,6 +168,18 @@ PAGE_HELP: Dict[str, dict] = {
                   "Rule history: see which setups made money after costs in the saved history."],
         "tip": "Practise the Trader desk in Academy for sizing and execution-cost tasks.",
     },
+    "Economy": {
+        "what": "The US or Indian economy (follows the Market switch): growth, inflation, jobs, interest rates, "
+                "the currency and financial conditions, with warning signals and a plain-English line for every "
+                "indicator.",
+        "steps": ["Read the Signals first: recession watch, inflation and financial conditions (✓ clear, ! watch, "
+                  "✗ warning).",
+                  "Check the charts: inflation against the central bank's target, jobs and rates, the yield curve.",
+                  "Scan the indicator tables; 'In plain English' explains each number.",
+                  "Switch Market to India for MOSPI inflation, RBI rates and World Bank growth data."],
+        "tip": "Look at the As of and Status columns: some official series lag or have stopped — they are "
+               "flagged, not hidden.",
+    },
     "Money Basics": {
         "what": "Ten short lessons for anyone new to money — budgeting, inflation, interest, loans, stocks, risk, "
                 "diversification, bonds, the economy and common mistakes — each with today's real numbers.",

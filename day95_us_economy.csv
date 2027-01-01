@@ -1,0 +1,16 @@
+category,indicator,latest,previous,change,unit,as_of,source,status,plain
+Growth,Real GDP growth (q/q annualized),4.25,2.22,2.03,%,2026-07-01,FRED GDPC1,Current,The US economy grew at a 4.3% yearly pace last quarter (faster than the quarter before).
+Growth,Industrial production (y/y),1.84,1.83,0.01,%,2026-11-01,FRED INDPRO,Current,"Factories, mines and utilities produced +1.8% versus a year ago."
+Growth,Retail sales (y/y),6.25,6.89,-0.65,%,2026-11-01,FRED RSAFS,Current,Shoppers spent +6.2% more than a year ago (before inflation).
+Inflation,CPI inflation (y/y),3.73,4.08,-0.35,%,2026-11-01,FRED CPIAUCSL,Current,Prices are 3.7% higher than a year ago (rising slower than last month's reading).
+Inflation,CPI inflation (3-month annualized),3.72,5.72,-2.0,%,2026-11-01,FRED CPIAUCSL,Current,Over the last 3 months prices rose at a 3.7% yearly pace — the most recent trend.
+Inflation,Core PCE inflation (y/y),3.41,3.32,0.09,%,2026-11-01,FRED PCEPILFE,Current,The Fed's preferred inflation measure is 3.4% (goal: 2%).
+Jobs,Unemployment rate,4.0,4.1,-0.1,%,2026-11-01,FRED UNRATE,Current,4.0% of people looking for work do not have a job (down from last month).
+Jobs,"Payrolls (monthly change, thousands)",-6.0,144.0,-150.0,k,2026-11-01,FRED PAYEMS,Current,Employers cut 6 thousand jobs last month.
+Jobs,Jobless claims (4-week average),186250.0,184500.0,1750.0,people,2026-12-26,FRED ICSA,Current,"About 186,250 people a week are filing new unemployment claims."
+Rates,Fed funds rate,3.88,3.88,0.0,%,2026-11-01,FRED FEDFUNDS,Current,The Federal Reserve's policy rate is 3.88% — the base cost of borrowing.
+Rates,10-year Treasury yield,5.06,5.07,-0.01,%,2026-12-30,FRED DGS10,Current,Lending to the US government for 10 years pays 5.06% a year.
+Rates,Yield curve: 10-year minus 3-month,0.75,0.6,0.15,pp,2026-12-31,FRED T10Y3M,Current,Long-term rates are 0.75 points above short-term rates (normal).
+Conditions,High-yield credit spread,3.56,3.51,0.05,pp,2026-12-30,FRED BAMLH0A0HYM2,Current,Riskier companies pay 3.56 percentage points more than the government to borrow.
+Conditions,Financial conditions (NFCI),-0.458,-0.445,-0.013,index,2026-12-25,FRED NFCI,Current,Credit and markets are easier than average (below zero).
+Conditions,Consumer sentiment (Michigan),51.5,48.0,3.5,index,2026-11-01,FRED UMCSENT,Current,Consumer confidence reads 51.5 (better than last month).

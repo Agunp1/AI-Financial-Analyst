@@ -206,7 +206,19 @@ def _generic(text: str) -> Callable[[Path], List[str]]:
     return lambda base: [text]
 
 
+def _economy_lines(base: Path, market: str = "US") -> List[str]:
+    sig = _csv("day95_india_signals.csv" if market == "India" else "day95_us_signals.csv", base)
+    if sig is None or sig.empty:
+        return []
+    flagged = sig[sig["flag"] != "OK"]
+    country = "India's" if market == "India" else "The US"
+    lines = [f"{country} economy today: {len(flagged)} of {len(sig)} warning signals are raised."]
+    lines += [str(m) for m in sig["meaning"].head(4)]
+    return lines
+
+
 PAGE_EXPLAINERS: Dict[str, Callable[[Path], List[str]]] = {
+    "Economy": _economy_lines,
     "Markets": market_lines,
     "Trading Desk": _trading_lines,
     "Command Center": _risk_lines,
@@ -232,6 +244,8 @@ def explain_page(page: str, market: str = "US", base: Path = BASE_DIR) -> List[s
     """Plain-English lines for a page; empty when there is nothing reliable to say."""
     if market == "India" and page in ("Markets", "Home"):
         return india_lines(base)
+    if page == "Economy":
+        return _economy_lines(base, market)
     fn = PAGE_EXPLAINERS.get(page)
     if fn is None:
         return []
