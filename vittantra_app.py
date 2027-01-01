@@ -156,14 +156,14 @@ APP_VERSION = "1.0"
 # Navigation: workflow order (research → portfolio → advisory → risk → learn)
 DEMO_BOOK_PAGES = {"Command Center", "Risk Intelligence", "Portfolio", "Governance", "Remediation", "AI Analyst"}
 NAV_PAGES = [
-    "Home", "Guide", "My Portfolio", "Agent Desk", "Command Center", "Research", "Markets", "Trading Desk", "Portfolio Manager", "Advisory", "Copilot",
+    "Home", "Guide", "My Portfolio", "Agent Desk", "Command Center", "Research", "Markets", "Economy", "Trading Desk", "Portfolio Manager", "Advisory", "Copilot",
     "Risk Intelligence", "Portfolio", "Governance", "Remediation", "AI Analyst", "Money Basics", "Job Tracker", "Academy", "System",
 ]
 NAV_LABELS = {
     "Home": "Home", "Guide": "Guide", "My Portfolio": "My Portfolio", "Command Center": "Risk Overview",
     "Research": "Equity Research", "Markets": "Markets", "Portfolio Manager": "Portfolio Construction",
     "Advisory": "Advisory", "Copilot": "Copilot", "Risk Intelligence": "Risk Analytics", "Portfolio": "Risk Budgets",
-    "Governance": "Governance", "Remediation": "Remediation", "AI Analyst": "Risk Brief", "Trading Desk": "Trading Desk", "Agent Desk": "Agent Desk", "Money Basics": "Money Basics", "Job Tracker": "Job Tracker", "Academy": "Academy",
+    "Governance": "Governance", "Remediation": "Remediation", "AI Analyst": "Risk Brief", "Economy": "Economy", "Trading Desk": "Trading Desk", "Agent Desk": "Agent Desk", "Money Basics": "Money Basics", "Job Tracker": "Job Tracker", "Academy": "Academy",
     "System": "Data & System",
 }
 
@@ -4775,6 +4775,12 @@ elif page == "Trading Desk":
 
     from vittantra_trading_page import render_trading
     render_trading(vittantra_market.current())
+
+
+elif page == "Economy":
+
+    from vittantra_economy_page import render_economy
+    render_economy(vittantra_market.current())
 
 
 elif page == "Money Basics":

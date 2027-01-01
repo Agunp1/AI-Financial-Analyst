@@ -222,6 +222,18 @@ def investment_analyst(base: Path = BASE_DIR) -> AgentRun:
                                                               "in the middle of their history") + since + ".",
                 K, "US high yield.percentile_in_history", p)
 
+    S = "day95_us_signals.csv"
+    signals = _read(base, S)
+    if signals is not None and len(signals):
+        recession = signals[signals["group"] == "Recession watch"]
+        raised = int((recession["flag"] != "OK").sum())
+        run.add("What it means", f"Recession watch: {raised} of {len(recession)} warning signs raised "
+                                 "(yield curve, Sahm rule, recession-probability model, jobless claims).",
+                S, "flag", raised)
+        for r in signals[signals["flag"] != "OK"].itertuples():
+            run.add("What it means", f"{r.signal}: {r.meaning}", S, r.signal, r.value)
+        run.step("Check recession, inflation and conditions signals", S, f"{raised} recession signs raised")
+
     L = "day78b_calendar.csv"
     cal = _read(base, L)
     if cal is not None and len(cal):

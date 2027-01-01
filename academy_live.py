@@ -762,3 +762,14 @@ def ia_agent_evidence() -> str:
             f"{len(cited)} of {len(numeric)} numeric findings cite a source file and field "
             f"(coverage {len(cited) / len(numeric):.0%}), drawn from {len(sources)} files. Example to verify: "
             f"“{sample['text']}” → `{sample['source']}` · `{sample['field']}` = {sample['value']}.")
+
+
+def ia_economy_signals() -> str:
+    us = _csv("day95_us_signals.csv", "economy_monitor.py")
+    lines = [f"- US · {r.signal}: {r.meaning} ({r.flag})" for r in us.itertuples()]
+    try:
+        india = _csv("day95_india_signals.csv", "economy_monitor.py")
+        lines += [f"- India · {r.signal}: {r.meaning} ({r.flag})" for r in india.itertuples()]
+    except MissingData:
+        pass
+    return "Today's signal dashboard from Vittantra's economy monitor:\n\n" + "\n".join(lines)

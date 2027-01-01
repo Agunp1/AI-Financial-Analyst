@@ -1,0 +1,8 @@
+group,signal,value,flag,meaning,source
+Recession watch,Yield curve inverted (10y < 3m),0.75,OK,The curve is positively sloped.,FRED T10Y3M
+Recession watch,Sahm rule (unemployment rise),-0.03,OK,Unemployment has not risen enough to trigger the Sahm rule (0.5).,FRED SAHMREALTIME
+Recession watch,Recession probability (model),1.2,OK,A research model puts the chance the US is in recession at 1%.,FRED RECPROUSM156N
+Recession watch,Jobless claims vs 1-year low,0.9,OK,New claims are 1% above their low of the past year.,FRED ICSA
+Inflation,CPI vs the 2% goal,3.73,Warning,Inflation is 3.7%; the recent 3-month pace is 3.7% — steady.,FRED CPIAUCSL
+Financial conditions,Chicago Fed NFCI,-0.458,OK,Easier than average: credit is flowing.,FRED NFCI
+Financial conditions,High-yield spread percentile (5y),93.0,Watch,Credit spreads are wider than on 93% of days in the last 5 years — lenders want more reward for risk.,FRED BAMLH0A0HYM2

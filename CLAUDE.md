@@ -47,6 +47,7 @@ outputs plus a `dayNN_validation_summary.csv`. Key chain:
 | 92 | `trader_agent.py`, `vittantra_trading_page.py` | Trader agent on live prices (history + 15-min snapshot overlay): regime (SPX vs 200-day, VIX), setups (trend, pullback, breakout, downtrend), plans with 2-ATR stop / 3-ATR target / 0.5%-of-book sizing, honest setup backtest with costs; paper blotter in the work record (`paper_trades`, never executed); Academy Trader desk (trade plan, execution report / implementation shortfall), lessons TR1–TR5, item set `trading` |
 | 93 | `india_markets.py`, `vittantra_india_page.py`, `vittantra_market.py` | India, kept separate from the US: US \| India switch in the sidebar (India shows only pages with India data, `INDIA_PAGES`; India top-bar ticker and sidebar snapshot); NSE/BSE indices and sectors, India VIX, Nifty 50 stocks, equity/gold/silver/gilt/liquid ETFs, REITs/InvITs, rupee pairs (Yahoo, INR) and Indian macro (FRED OECD/IMF, monthly) → `day93_*`; trader agent runs a separate India book (`trader_agent.MARKETS`, ₹1 crore, Nifty 50 + India VIX regime, lakh/crore formatting); refreshed every 15 min in NSE hours; lesson IA8. Next India phases: equity research, portfolio/risk, advisory (SEBI) |
 | 94 | `analyst_agents.py`, `vittantra_agents_page.py` | Agent Desk (US): seven analyst agents (investment analyst morning note, equity research note for any US ticker, portfolio construction review, PM decision memo, portfolio analyst attribution, risk analyst report, trader plan) that read only saved outputs, log their steps, cite file · field · value for every number (`Finding`), and end with 'needs your judgment' and limits; morning pack; reviews saved to the work record as `Agent review: <agent>` and counted by the Job Tracker; lesson IA9 (Standard V(A)). New agents: add to `AGENTS` and a review responsibility in `job_tracker.RESPONSIBILITIES` |
+| 95 | `economy_monitor.py`, `vittantra_economy_page.py` | Economy page (US and India, follows the market switch): US from FRED (growth, CPI y/y and 3-month annualized, core PCE, jobs, claims, rates, curve, HY spread, NFCI, sentiment) with recession watch (curve inversion, Sahm rule, recession-probability model, claims vs 1-year low), inflation vs 2% and conditions signals; India from MOSPI API (CPI/food, base 2012 to Dec 2025; IIP), RBI home-page rates card (repo, SDF, MSF, CRR, SLR), World Bank (GDP growth, unemployment, current account, reserves), FRED (10y, INR) with inflation-vs-4%-target, real repo rate, growth and rupee signals; every row has source, as-of and Current/Stale status; runs daily in the full refresh; feeds the Investment Analyst agent and lesson IA10 |
 | My Portfolio | `my_portfolio.py`, `vittantra_my_portfolio_page.py` | Anyone builds their own portfolio (templates or holdings from 4,000+ US stocks and 200+ instruments; history for stocks without saved prices is fetched on demand and cached a day); daily Day 81 risk model built per portfolio; judged against the chosen advisory risk level, diversification checks, stress tests; performance since the last save vs the S&P 500; watchlist with daily-move and price alerts (also in the Home briefing); signed-in users save to `portfolios/<user>.json`. Visitors see a market snapshot in the sidebar; the demo risk book (Days 59–70) status is shown to the owner only |
 | Cloud | `vittantra_cloud.py`, `vittantra_accounts.py` | Online sign-in (`sign_in_form`, Home welcome card and sidebar): owner signs in with a username — their name from `owner_name` (default `arjun`), optional `owner_username`, or `owner` — plus `owner_password`, and saves everything; anyone can create an account (PBKDF2-hashed passwords in `users.json`) and keeps their own Academy progress in `academy_progress/<user>.json`; saves are committed to GitHub via a token in Streamlit secrets |
 | Coach | `vittantra_coach.py` | 4-week guided training (28 days, each ≤ 60 min; every step has page, task, minutes and a "why"); Home card + coach strip on every page ("Take me there" / "Done"); one training day per calendar day — missed days shift the programme, never pile up (`completed_on`); progress in the work record under `training` |
@@ -89,7 +90,8 @@ outputs plus a `dayNN_validation_summary.csv`. Key chain:
 ## Data
 
 - Free sources only (Yahoo Finance via yfinance, FRED public CSV, public RSS
-  feeds; the FRED release calendar uses the free `FRED_API_KEY`). The owner
+  feeds, MOSPI API, RBI website, World Bank API; the FRED release calendar uses the free `FRED_API_KEY`).
+  FRED rejects custom User-Agent headers: use the default client header. The owner
   cannot pay for data; do not add paid providers.
 - Data modes: LIVE when `day75_live_instrument_prices.csv` exists, SAMPLE
   otherwise or with `VITTANTRA_DATA_MODE=sample`. Without live data the
@@ -102,8 +104,8 @@ outputs plus a `dayNN_validation_summary.csv`. Key chain:
   only began hours later and arrive irregularly (gaps of 3–4 h seen). Manual dispatch always works.
   Fallback if it stays unreliable (owner has not approved it yet): a Claude routine that dispatches
   `refresh-prices.yml` hourly (costs Claude usage; hourly at best).
-- The cloud sandbox cannot reach Yahoo/FRED/SEC; test with the fake fetchers in
-  `test_data_hub.py`. Live downloads run on the owner's machine.
+- Cloud sessions on the personal environment 'AI-Financial-Analyst' can reach FRED, World Bank, MOSPI and RBI
+  (not Yahoo/SEC); test Yahoo/SEC code with the fake fetchers in `test_data_hub.py`.
 
 ## Academy
 

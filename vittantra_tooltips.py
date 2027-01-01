@@ -243,6 +243,14 @@ TIPS: Dict[str, str] = {
     "beta to nifty 50": "How much the instrument moves when the Nifty 50 moves 1%. Indian PMs use it to see market "
                         "exposure and to hedge with Nifty futures.",
     "price (inr)": "Latest price in Indian rupees from Yahoo Finance (NSE/BSE), about 15 minutes delayed.",
+    "in plain english": "The number explained in one everyday sentence, so anyone can follow what it means.",
+    "as of": "The date of the latest reading. Official data is published with a lag; compare it with today.",
+    "status": "Current if the source published recently; Stale if the source has not updated for a while — shown, "
+              "not hidden, so you know to check the official site.",
+    "sahm rule (unemployment rise)": "Rise in the 3-month average unemployment rate above its low of the past year. "
+                                     "0.5 points or more has marked the start of every US recession since 1970.",
+    "real repo rate (repo − cpi)": "The RBI's policy rate minus inflation. Positive means borrowing is expensive "
+                                   "after inflation (tight policy); negative means money is cheap.",
     "role level": "Your level in this role (Junior → Analyst → Senior → Lead) from XP earned on graded desk tasks.",
 }
 

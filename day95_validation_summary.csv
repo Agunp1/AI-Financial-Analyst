@@ -1,0 +1,6 @@
+check,passed,details,passed_tests,total_tests
+US indicators available,True,15 indicators,5,5
+India indicators available,True,14 indicators,5,5
+Every row names its source and as-of date,True,provenance,5,5
+Recession and inflation signals computed,True,"US 7, India 4",5,5
+"Stale series are flagged, not hidden",True,status column,5,5

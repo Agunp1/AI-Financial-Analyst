@@ -1098,6 +1098,25 @@ LESSONS = [
                    _q("What is the biggest risk of relying on an AI agent?",
                       "Confident output without evidence — invented or stale numbers. Insist on citations, check "
                       "them, and know the data's limits.")]},
+    {"id": "IA10", "role": "investment_analyst", "title": "Reading recession and inflation signals (US and India)",
+     "concept": "Economists watch a few dependable warning lights. In the US: an inverted yield curve (10-year below "
+                "3-month), the Sahm rule (unemployment up 0.5 points from its low), rising jobless claims and "
+                "financial conditions. For inflation: the latest level against the central bank's target and the "
+                "3-month trend. In India: CPI against the RBI's 4% target (2–6% band) and the real repo rate "
+                "(repo minus inflation) show how tight policy is.",
+     "formulas": [("Sahm rule", r"\overline{u}_{3m} - \min_{12m}(\overline{u}_{3m}) \ge 0.5"),
+                  ("Real policy rate", r"r_{real} = r_{policy} - \pi")],
+     "live": "ia_economy_signals", "code": ["economy_monitor.py", "vittantra_economy_page.py"],
+     "on_the_job": "Strategists open every outlook with the signal dashboard: how many recession lights are on, and "
+                   "whether inflation is moving towards or away from target.",
+     "exercise": "The curve is positive, the Sahm rule reads 0.1 and inflation is 3.7% with a 3-month pace of 3.7%. "
+                 "What would you tell a PM about recession risk and rate cuts?",
+     "interview": [_q("What is the Sahm rule?",
+                      "A recession indicator: when the 3-month average unemployment rate rises 0.5 points above its "
+                      "low of the past 12 months, the economy has historically already been in recession."),
+                   _q("Why does the RBI care about the real repo rate?",
+                      "Policy works through real rates: a high positive real rate slows borrowing and inflation, a "
+                      "negative one stimulates. It tells you how restrictive policy really is.")]},
 ]
 
 

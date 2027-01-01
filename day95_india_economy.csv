@@ -1,0 +1,15 @@
+category,indicator,latest,previous,change,unit,as_of,source,status,plain
+Inflation,"CPI inflation (y/y, base 2012)",1.33,0.71,0.62,%,2025-12-01,MOSPI CPI API,Stale — last published Dec 2025,Consumer prices in India were 1.3% higher than a year earlier (RBI's target is 4%).
+Inflation,Food inflation (y/y),-2.71,-3.91,1.2,%,2025-12-01,MOSPI CPI API,Stale — last published Dec 2025,Food prices changed -2.7% versus a year earlier — food is a big share of family budgets.
+Growth,"Industrial production growth (IIP, y/y)",4.1,5.1,-1.0,%,2026-03-01,MOSPI IIP API,Stale — last published Mar 2026,"Indian factories, mines and power plants produced +4.1% versus a year earlier."
+Growth,GDP growth (annual),7.8,7.2,0.6,%,2025-12-31,World Bank,Current,India's economy grew 7.8% in its latest full year (faster than the year before).
+Jobs,"Unemployment rate (annual, ILO)",4.2,4.2,0.0,%,2025-12-31,World Bank,Current,"About 4.2% of India's workforce was unemployed (ILO estimate, yearly)."
+External,Current account (% of GDP),-0.5,-0.9,0.3,%,2025-12-31,World Bank,Current,India spent 0.5% of GDP more abroad than it earned (a deficit).
+External,Forex reserves (US$ bn),700.0,643.0,57.0,US$ bn,2025-12-31,World Bank,Current,RBI held about $700 billion of foreign reserves at the end of the year.
+Rates,Policy repo rate,6.0,,,%,2027-01-01,RBI website (current rates),Current,"The RBI's policy repo rate is 6.00% — the rate banks pay to borrow from the RBI, which drives loan and deposit rates."
+Rates,Standing deposit facility rate,5.75,,,%,2027-01-01,RBI website (current rates),Current,Standing deposit facility rate: 5.75%.
+Rates,Marginal standing facility rate,6.25,,,%,2027-01-01,RBI website (current rates),Current,Marginal standing facility rate: 6.25%.
+Rates,Cash reserve ratio (CRR),3.0,,,%,2027-01-01,RBI website (current rates),Current,Cash reserve ratio (CRR): 3.00%.
+Rates,Statutory liquidity ratio (SLR),18.0,,,%,2027-01-01,RBI website (current rates),Current,Statutory liquidity ratio (SLR): 18.00%.
+Rates,10-year government bond yield,7.28,7.39,-0.11,%,2026-11-01,FRED (OECD) INDIRLTLT01STM,Current,Lending to the Indian government for 10 years pays about 7.28% a year.
+External,Rupees per US dollar,92.84,92.85,-0.01,INR,2026-12-24,FRED (Federal Reserve) DEXINUS,Current,One US dollar costs about ₹92.84.
