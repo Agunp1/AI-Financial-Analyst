@@ -90,6 +90,10 @@ from vittantra_approval_page import render_pending_fix, sidebar_note
 from vittantra_my_portfolio_page import render_my_portfolio, sidebar_markets
 import vittantra_tooltips
 vittantra_tooltips.install()
+
+import vittantra_search
+
+vittantra_search.install()
 import vittantra_welcome
 import vittantra_chrome
 BASE_DIR_STAMP = Path(__file__).resolve().parent

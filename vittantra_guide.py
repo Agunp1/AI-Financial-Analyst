@@ -235,8 +235,15 @@ PAGE_HELP: Dict[str, dict] = {
 # ==============================================================
 
 NAVIGATION = [
-    ("Sidebar (left)", "Pages are grouped by function (Overview, Research & Markets, Portfolio & Risk...). On a phone, tap the » arrow at the "
-                       "top left to show the sidebar."),
+    ("Search (top of the sidebar)", "Type a topic, tool, concept or company — e.g. DCF, VaR, LBO, SQL, India inflation, "
+                                    "Apple or NVDA — and pick a result: it opens the right page and tab (a company "
+                                    "opens its research note)."),
+    ("Sidebar (left)", "Six areas: Overview, Assistants, Markets & Research, Portfolio & Risk, Learn and System; only "
+                       "the area you are in is unfolded (click an area to open it). On a phone, tap the » arrow at the "
+                       "top left to show the sidebar; it closes after you pick a page."),
+    ("Focus", "Below the market switch: pick a role (investment analyst, equity research, portfolio manager, risk "
+              "analyst, trader, PE / VC, new to finance) to show only the pages that job uses. 'All pages' shows "
+              "everything; search always finds everything."),
     ("Sign in", "At the bottom of the sidebar: 'Sign in / create account'. Signed in, your Academy work is saved. "
                 "Visitors can still see everything."),
     ("Tabs", "Most pages have tabs across the top (e.g. Markets → World Brief, Overview...). Click a tab to switch."),
