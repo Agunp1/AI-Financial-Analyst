@@ -38,6 +38,7 @@ Research only. No trades are submitted or executed.
 from __future__ import annotations
 
 import math
+import os
 import sqlite3
 from pathlib import Path
 from typing import Dict, Optional, Tuple
@@ -108,10 +109,29 @@ def load_prices() -> Tuple[pd.DataFrame, str]:
         long["date"] = pd.to_datetime(long["date"])
         wide = long.drop_duplicates(["date", "ticker"], keep="last").pivot(
             index="date", columns="ticker", values="close").sort_index()
+        if any(src != "Yahoo Finance daily (free)" for src in sources):
+            _save_price_cache(wide, universe | {"SPY"})
         return wide, " + ".join(sources)
     ranks = pd.read_csv(RANKINGS_FILE, parse_dates=["date"])
     wide = ranks.pivot(index="date", columns="ticker", values="close").sort_index()
     return wide, "Day 55 closes (20-day sampling; coarse — Yahoo download failed and no daily database)"
+
+
+def downloads_allowed() -> bool:
+    """The web app never downloads on page load (slow); it reads the copy the daily refresh commits."""
+    return os.environ.get("VITTANTRA_NO_DOWNLOAD") != "1"
+
+
+def _save_price_cache(wide: pd.DataFrame, tickers) -> None:
+    """Save the research universe's daily closes so the web app can read them without a database or download."""
+    try:
+        keep = [t for t in wide.columns if t in set(tickers)]
+        first = pd.read_csv(RANKINGS_FILE, usecols=["date"], parse_dates=["date"])["date"].min()
+        out = wide.loc[wide.index >= first - pd.DateOffset(months=13), keep].dropna(how="all")
+        if len(out) and len(keep):
+            out.round(6).to_csv(PRICE_CACHE, index_label="date")
+    except Exception as error:
+        print(f"Could not save {PRICE_CACHE.name} ({error}).")
 
 
 def _fresh(path: Path) -> bool:
@@ -126,7 +146,7 @@ def load_yahoo_prices(tickers, fetch=None) -> Optional[pd.DataFrame]:
     momentum and one-year volatility exist at every backtest date. A failed
     download falls back to the saved copy; an empty one never overwrites it.
     """
-    if not _fresh(PRICE_CACHE):
+    if downloads_allowed() and not _fresh(PRICE_CACHE):
         try:
             if fetch is None:
                 from vittantra_data_hub import fetch_price_history_yfinance as fetch
@@ -157,7 +177,7 @@ def load_macro(fetch=None) -> Dict[str, pd.Series]:
             series = {s: g.set_index("date")["value"].sort_index() for s, g in df.groupby("series_id")}
         except Exception:
             pass
-    if not _fresh(MACRO_CACHE):
+    if downloads_allowed() and not _fresh(MACRO_CACHE):
         try:
             if fetch is None:
                 from vittantra_data_hub import fetch_fred_series as fetch

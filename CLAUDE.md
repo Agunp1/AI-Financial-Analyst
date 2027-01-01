@@ -131,7 +131,10 @@ outputs plus a `dayNN_validation_summary.csv`. Key chain:
   every page has the top bar with the market ticker (`vittantra_chrome.py`).
 - The finished Vittantra must look impressive and professional (owner's goal):
   consistent design, clear navigation, no raw/debug output in the UI, labelled
-  sources and assumptions. A dedicated polish phase is on the roadmap.
+  sources and assumptions. Polish pass (round 1): phone layout in `vittantra_chrome.py` (@media ≤640px: header
+  clearance, wrapped top bar, metrics two per row, scrollable tabs, no chart toolbar; sidebar starts collapsed
+  on phones and closes after a page is picked). Speed: the web app never downloads research prices on page
+  load (`VITTANTRA_NO_DOWNLOAD=1` set in `vittantra_app.py`); the pipeline saves `day77_price_history.csv`.
 
 ## Working with the owner
 
