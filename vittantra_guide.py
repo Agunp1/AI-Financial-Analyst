@@ -180,6 +180,16 @@ PAGE_HELP: Dict[str, dict] = {
         "tip": "Look at the As of and Status columns: some official series lag or have stopped — they are "
                "flagged, not hidden.",
     },
+    "Tools Lab": {
+        "what": "Practise the tools finance professionals use — SQL, Python, Excel and financial modelling — on "
+                "Vittantra's real data, with automatic grading.",
+        "steps": ["SQL: pick an exercise, write a query, click Run, then Check answer (read-only practice database).",
+                  "Python: download the practice CSV, run the exercise in Google Colab or VS Code, enter the answer.",
+                  "Excel: download the workbook, use the formula the task names, enter the answer.",
+                  "Modelling: build the DCF, loan schedule or portfolio-risk calculation and enter the result.",
+                  "Stuck? 'Show the method' explains the steps; 'Reveal the answer' shows the reference."],
+        "tip": "Suggested order: Excel → SQL → Python → Modelling, 20–30 minutes a day.",
+    },
     "Money Basics": {
         "what": "Ten short lessons for anyone new to money — budgeting, inflation, interest, loans, stocks, risk, "
                 "diversification, bonds, the economy and common mistakes — each with today's real numbers.",

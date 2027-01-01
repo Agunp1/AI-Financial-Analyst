@@ -18,3 +18,4 @@ python-dotenv>=1.0
 pandas-datareader>=0.10
 
 # Notebooks (Days 1–30): pip install -r requirements-dev.txt
+openpyxl>=3.1
