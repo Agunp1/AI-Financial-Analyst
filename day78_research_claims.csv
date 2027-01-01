@@ -2,38 +2,37 @@ ticker,section,claim,source_file,field,value
 NEM,Thesis,Multi-factor rating: Overweight (IC-weighted score 79/100).,day77_current_ratings.csv,rating,Overweight
 NEM,Thesis,Strongest pillar: the machine-learning return forecast (score 88).,day77_current_ratings.csv,quant,87.8788
 NEM,Thesis,Weakest pillar: low volatility (score 6).,day77_current_ratings.csv,risk,6.0606
-NEM,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-NEM,Valuation,DCF intrinsic value $140.17 vs price $104.75 (+34%): Undervalued.,day78_valuation.csv,fair_value,140.173
-NEM,Valuation,"Cross-checks: RI $64.17, DDM $18.85.",day78_valuation.csv,models_used,"DCF, RI, DDM"
-NEM,Valuation,"Discount rates: WACC 11.1%, cost of equity 11.4% (adjusted beta 1.41, synthetic rating BBB).",day78_valuation.csv,wacc,0.1115
-NEM,Valuation,"Reverse DCF: the price implies -0.5% a year growth for five years (then fading), vs 5.0% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,-0.0053
-NEM,Bull case,Low expectations priced in: the price needs only -1% growth vs 5% recently.,day78_valuation.csv,implied_growth,-0.0053
-NEM,Bull case,DCF value is 34% above the price.,day78_valuation.csv,upside,0.3382
-NEM,Risks and limits,The valuation models disagree widely (spread 87% of the DCF value): treat the intrinsic value as low confidence.,day78_valuation.csv,model_dispersion,0.8655
+NEM,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+NEM,Valuation,DCF intrinsic value $140.82 vs price $105.93 (+33%): Undervalued.,day78_valuation.csv,fair_value,140.8242
+NEM,Valuation,"Cross-checks: RI $64.30, DDM $18.95.",day78_valuation.csv,models_used,"DCF, RI, DDM"
+NEM,Valuation,"Discount rates: WACC 11.1%, cost of equity 11.4% (adjusted beta 1.41, synthetic rating BBB).",day78_valuation.csv,wacc,0.1111
+NEM,Valuation,"Reverse DCF: the price implies -0.4% a year growth for five years (then fading), vs 5.0% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,-0.004
+NEM,Bull case,Low expectations priced in: the price needs only -0% growth vs 5% recently.,day78_valuation.csv,implied_growth,-0.004
+NEM,Bull case,DCF value is 33% above the price.,day78_valuation.csv,upside,0.3294
+NEM,Risks and limits,The valuation models disagree widely (spread 87% of the DCF value): treat the intrinsic value as low confidence.,day78_valuation.csv,model_dispersion,0.8654
 NEM,Bull case,Strong fundamentals versus peers: score 79/100.,day77_current_ratings.csv,fundamental,79.2433
-NEM,Bear case,Poor price trend and momentum: score 27/100.,day77_current_ratings.csv,technical,27.2727
 NEM,Bull case,The machine-learning model ranks it near the top for the next 20 days: score 88/100.,day77_current_ratings.csv,quant,87.8788
 NEM,Bear case,Poorly suited to the current macro regime: score 12/100.,day77_current_ratings.csv,economic,12.1212
 NEM,Bear case,More volatile than most peers: risk score 6/100.,day77_current_ratings.csv,risk,6.0606
 NEM,Bull case,Revenue growing 24% a year (TTM).,day76_fundamental_metrics.csv,revenue_growth,0.2373
 NEM,Bull case,High return on equity: 27%.,day76_fundamental_metrics.csv,roe,0.2682
-NEM,Bull case,Free-cash-flow yield 9.3%: cash generation is high relative to price.,day76_fundamental_metrics.csv,fcf_yield,0.0925
-NEM,Bull case,Cheap on earnings: P/E 12x.,day76_fundamental_metrics.csv,pe_ratio,11.7809
-NEM,Bear case,Volatile: 49% annualized volatility over the past year.,day77_current_ratings.csv,volatility_1y,0.4902
+NEM,Bull case,Free-cash-flow yield 9.2%: cash generation is high relative to price.,day76_fundamental_metrics.csv,fcf_yield,0.0915
+NEM,Bull case,Cheap on earnings: P/E 12x.,day76_fundamental_metrics.csv,pe_ratio,11.9136
+NEM,Bear case,Volatile: 49% annualized volatility over the past year.,day77_current_ratings.csv,volatility_1y,0.4903
 NEM,Risks and limits,Interest coverage unavailable: BBB credit spread assumed.,day78_valuation.csv,notes,interest coverage unavailable: BBB credit spread assumed
 NEM,Risks and limits,"Cyclical sector: growth capped at 5%, because recent growth mostly reflects commodity prices (professionals value cyclicals on mid-cycle earnings).",day78_valuation.csv,notes,"cyclical sector: growth capped at 5%, because recent growth mostly reflects commodity prices (professionals value cyclicals on mid-cycle earnings)"
 NEM,Risks and limits,"Residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies.",day78_valuation.csv,notes,"residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies"
-NEM,Risks and limits,Market sensitivity: beta 1.62 — a 10% market fall has historically meant about 16% for this stock.,day77_current_ratings.csv,beta,1.6222
+NEM,Risks and limits,Market sensitivity: beta 1.61 — a 10% market fall has historically meant about 16% for this stock.,day77_current_ratings.csv,beta,1.6114
 NEM,Risks and limits,Fundamentals as of the filing dated 2026-10-22; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-10-22
 NEM,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
 NVDA,Thesis,Multi-factor rating: Overweight (IC-weighted score 76/100).,day77_current_ratings.csv,rating,Overweight
 NVDA,Thesis,Strongest pillar: the machine-learning return forecast (score 82).,day77_current_ratings.csv,quant,81.8182
 NVDA,Thesis,Weakest pillar: price trend and momentum (score 3).,day77_current_ratings.csv,technical,3.0303
-NVDA,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-NVDA,Valuation,DCF intrinsic value $148.29 vs price $136.57 (+9%): Fairly valued.,day78_valuation.csv,fair_value,148.2944
-NVDA,Valuation,"Cross-checks: RI $45.68, DDM $7.46.",day78_valuation.csv,models_used,"DCF, RI, DDM"
-NVDA,Valuation,"Discount rates: WACC 13.3%, cost of equity 13.4% (adjusted beta 1.84, synthetic rating AAA).",day78_valuation.csv,wacc,0.1326
-NVDA,Valuation,"Reverse DCF: the price implies 18.4% a year growth for five years (then fading), vs 20.0% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.1836
+NVDA,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+NVDA,Valuation,DCF intrinsic value $148.65 vs price $134.78 (+10%): Fairly valued.,day78_valuation.csv,fair_value,148.6539
+NVDA,Valuation,"Cross-checks: RI $45.72, DDM $7.47.",day78_valuation.csv,models_used,"DCF, RI, DDM"
+NVDA,Valuation,"Discount rates: WACC 13.2%, cost of equity 13.3% (adjusted beta 1.84, synthetic rating AAA).",day78_valuation.csv,wacc,0.1324
+NVDA,Valuation,"Reverse DCF: the price implies 18.0% a year growth for five years (then fading), vs 20.0% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.1805
 NVDA,Risks and limits,The valuation models disagree widely (spread 95% of the DCF value): treat the intrinsic value as low confidence.,day78_valuation.csv,model_dispersion,0.9497
 NVDA,Bull case,Strong fundamentals versus peers: score 82/100.,day77_current_ratings.csv,fundamental,81.6151
 NVDA,Bear case,Poor price trend and momentum: score 3/100.,day77_current_ratings.csv,technical,3.0303
@@ -45,65 +44,65 @@ NVDA,Bull case,High return on equity: 117%.,day76_fundamental_metrics.csv,roe,1.
 NVDA,Bull case,Strong operating margin: 66%.,day76_fundamental_metrics.csv,operating_margin,0.6608
 NVDA,Bull case,Very comfortable interest coverage: 298x.,day76_fundamental_metrics.csv,interest_coverage,298.4894
 NVDA,Bear case,Earnings run ahead of cash flow (accruals 25.3% of assets): an earnings-quality warning.,day76_fundamental_metrics.csv,accruals_ratio,0.2527
-NVDA,Bear case,Volatile: 55% annualized volatility over the past year.,day77_current_ratings.csv,volatility_1y,0.5494
+NVDA,Bear case,Volatile: 55% annualized volatility over the past year.,day77_current_ratings.csv,volatility_1y,0.5496
 NVDA,Risks and limits,"Residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies.",day78_valuation.csv,notes,"residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies"
-NVDA,Risks and limits,Market sensitivity: beta 2.26 — a 10% market fall has historically meant about 23% for this stock.,day77_current_ratings.csv,beta,2.2601
+NVDA,Risks and limits,Market sensitivity: beta 2.26 — a 10% market fall has historically meant about 23% for this stock.,day77_current_ratings.csv,beta,2.2567
 NVDA,Risks and limits,Fundamentals as of the filing dated 2026-12-09; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-12-09
 NVDA,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
-HON,Thesis,Multi-factor rating: Overweight (IC-weighted score 75/100).,day77_current_ratings.csv,rating,Overweight
+HON,Thesis,Multi-factor rating: Overweight (IC-weighted score 76/100).,day77_current_ratings.csv,rating,Overweight
 HON,Thesis,Strongest pillar: the machine-learning return forecast (score 100).,day77_current_ratings.csv,quant,100.0
 HON,Thesis,Weakest pillar: fit with the current macro regime (score 30).,day77_current_ratings.csv,economic,30.303
-HON,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-HON,Valuation,DCF intrinsic value $115.88 vs price $233.12 (-50%): Overvalued.,day78_valuation.csv,fair_value,115.8832
-HON,Valuation,"Cross-checks: RI $182.14, DDM $199.75.",day78_valuation.csv,models_used,"DCF, RI, DDM"
-HON,Valuation,"Discount rates: WACC 8.4%, cost of equity 9.2% (adjusted beta 0.92, synthetic rating BBB).",day78_valuation.csv,wacc,0.0844
-HON,Valuation,"Reverse DCF: the price implies 30.9% a year growth for five years (then fading), vs 20.0% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.3094
-HON,Bear case,High expectations priced in: the market needs 31% growth vs 20% recently.,day78_valuation.csv,implied_growth,0.3094
-HON,Bear case,DCF value is 50% below the price.,day78_valuation.csv,upside,-0.5029
+HON,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+HON,Valuation,DCF intrinsic value $116.06 vs price $227.26 (-49%): Overvalued.,day78_valuation.csv,fair_value,116.063
+HON,Valuation,"Cross-checks: RI $182.02, DDM $199.25.",day78_valuation.csv,models_used,"DCF, RI, DDM"
+HON,Valuation,"Discount rates: WACC 8.4%, cost of equity 9.2% (adjusted beta 0.93, synthetic rating BBB).",day78_valuation.csv,wacc,0.0843
+HON,Valuation,"Reverse DCF: the price implies 30.5% a year growth for five years (then fading), vs 20.0% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.3049
+HON,Bear case,High expectations priced in: the market needs 30% growth vs 20% recently.,day78_valuation.csv,implied_growth,0.3049
+HON,Bear case,DCF value is 49% below the price.,day78_valuation.csv,upside,-0.4893
 HON,Bull case,The machine-learning model ranks it near the top for the next 20 days: score 100/100.,day77_current_ratings.csv,quant,100.0
 HON,Bull case,Revenue growing 80% a year (TTM).,day76_fundamental_metrics.csv,revenue_growth,0.7964
 HON,Bull case,High return on equity: 36%.,day76_fundamental_metrics.csv,roe,0.3598
-HON,Bear case,Free-cash-flow yield only 1.3%.,day76_fundamental_metrics.csv,fcf_yield,0.0131
+HON,Bear case,Free-cash-flow yield only 1.3%.,day76_fundamental_metrics.csv,fcf_yield,0.0134
 HON,Bear case,Earnings run ahead of cash flow (accruals 7.6% of assets): an earnings-quality warning.,day76_fundamental_metrics.csv,accruals_ratio,0.0762
-HON,Bull case,Cheap on earnings: P/E 10x.,day76_fundamental_metrics.csv,pe_ratio,10.491
+HON,Bull case,Cheap on earnings: P/E 10x.,day76_fundamental_metrics.csv,pe_ratio,10.2273
 HON,Risks and limits,Interest coverage unavailable: BBB credit spread assumed.,day78_valuation.csv,notes,interest coverage unavailable: BBB credit spread assumed
-HON,Risks and limits,Market sensitivity: beta 0.88 — a 10% market fall has historically meant about 9% for this stock.,day77_current_ratings.csv,beta,0.8819
+HON,Risks and limits,Market sensitivity: beta 0.89 — a 10% market fall has historically meant about 9% for this stock.,day77_current_ratings.csv,beta,0.8902
 HON,Risks and limits,Fundamentals as of the filing dated 2026-10-22; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-10-22
 HON,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
-CAT,Thesis,Multi-factor rating: Overweight (IC-weighted score 71/100).,day77_current_ratings.csv,rating,Overweight
+CAT,Thesis,Multi-factor rating: Overweight (IC-weighted score 72/100).,day77_current_ratings.csv,rating,Overweight
 CAT,Thesis,Strongest pillar: the machine-learning return forecast (score 97).,day77_current_ratings.csv,quant,96.9697
 CAT,Thesis,Weakest pillar: fit with the current macro regime (score 6).,day77_current_ratings.csv,economic,6.0606
-CAT,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-CAT,Valuation,DCF intrinsic value $717.04 vs price $574.23 (+25%): Low confidence.,day78_valuation.csv,fair_value,717.0441
-CAT,Valuation,"Cross-checks: RI $178.48, DDM $105.36.",day78_valuation.csv,models_used,"DCF, RI, DDM"
-CAT,Valuation,"Discount rates: WACC 11.8%, cost of equity 11.8% (adjusted beta 1.50, synthetic rating BBB).",day78_valuation.csv,wacc,0.1184
-CAT,Valuation,"Reverse DCF: the price implies 15.6% a year growth for five years (then fading), vs 20.0% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.1557
-CAT,Bull case,DCF value is 25% above the price.,day78_valuation.csv,upside,0.2487
+CAT,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+CAT,Valuation,DCF intrinsic value $718.53 vs price $567.72 (+27%): Low confidence.,day78_valuation.csv,fair_value,718.5292
+CAT,Valuation,"Cross-checks: RI $178.61, DDM $105.57.",day78_valuation.csv,models_used,"DCF, RI, DDM"
+CAT,Valuation,"Discount rates: WACC 11.8%, cost of equity 11.8% (adjusted beta 1.50, synthetic rating BBB).",day78_valuation.csv,wacc,0.1182
+CAT,Valuation,"Reverse DCF: the price implies 15.3% a year growth for five years (then fading), vs 20.0% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.153
+CAT,Bull case,DCF value is 27% above the price.,day78_valuation.csv,upside,0.2656
 CAT,Risks and limits,The valuation models disagree widely (spread 85% of the DCF value): treat the intrinsic value as low confidence.,day78_valuation.csv,model_dispersion,0.8531
-CAT,Bear case,Poor price trend and momentum: score 12/100.,day77_current_ratings.csv,technical,12.1212
+CAT,Bear case,Poor price trend and momentum: score 17/100.,day77_current_ratings.csv,technical,16.6667
 CAT,Bull case,The machine-learning model ranks it near the top for the next 20 days: score 97/100.,day77_current_ratings.csv,quant,96.9697
 CAT,Bear case,Poorly suited to the current macro regime: score 6/100.,day77_current_ratings.csv,economic,6.0606
 CAT,Bear case,More volatile than most peers: risk score 12/100.,day77_current_ratings.csv,risk,12.1212
 CAT,Bull case,Revenue growing 20% a year (TTM).,day76_fundamental_metrics.csv,revenue_growth,0.2026
 CAT,Bull case,High return on equity: 56%.,day76_fundamental_metrics.csv,roe,0.5614
-CAT,Bear case,Volatile: 43% annualized volatility over the past year.,day77_current_ratings.csv,volatility_1y,0.4327
+CAT,Bear case,Volatile: 43% annualized volatility over the past year.,day77_current_ratings.csv,volatility_1y,0.4328
 CAT,Risks and limits,"Total debt not found in the filings: value assumes no debt, so it is overstated if the company borrows (common for firms with finance arms).",day78_valuation.csv,notes,"total debt not found in the filings: value assumes no debt, so it is overstated if the company borrows (common for firms with finance arms)"
 CAT,Risks and limits,Interest coverage unavailable: BBB credit spread assumed.,day78_valuation.csv,notes,interest coverage unavailable: BBB credit spread assumed
 CAT,Risks and limits,Debt unknown and the models disagree widely: no under/overvalued call is made.,day78_valuation.csv,notes,debt unknown and the models disagree widely: no under/overvalued call is made
 CAT,Risks and limits,"Residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies.",day78_valuation.csv,notes,"residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies"
-CAT,Risks and limits,Market sensitivity: beta 1.76 — a 10% market fall has historically meant about 18% for this stock.,day77_current_ratings.csv,beta,1.7562
+CAT,Risks and limits,Market sensitivity: beta 1.75 — a 10% market fall has historically meant about 18% for this stock.,day77_current_ratings.csv,beta,1.7542
 CAT,Risks and limits,Fundamentals as of the filing dated 2026-11-04; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-11-04
 CAT,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
 MSFT,Thesis,Multi-factor rating: Overweight (IC-weighted score 69/100).,day77_current_ratings.csv,rating,Overweight
 MSFT,Thesis,Strongest pillar: the machine-learning return forecast (score 76).,day77_current_ratings.csv,quant,75.7576
 MSFT,Thesis,Weakest pillar: low volatility (score 18).,day77_current_ratings.csv,risk,18.1818
-MSFT,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-MSFT,Valuation,DCF intrinsic value $293.28 vs price $461.76 (-36%): Overvalued.,day78_valuation.csv,fair_value,293.278
-MSFT,Valuation,"Cross-checks: RI $163.58, DDM $82.36.",day78_valuation.csv,models_used,"DCF, RI, DDM"
-MSFT,Valuation,"Discount rates: WACC 9.7%, cost of equity 9.7% (adjusted beta 1.03, synthetic rating AAA).",day78_valuation.csv,wacc,0.0967
-MSFT,Valuation,"Reverse DCF: the price implies 26.5% a year growth for five years (then fading), vs 17.9% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.2651
-MSFT,Bear case,High expectations priced in: the market needs 27% growth vs 18% recently.,day78_valuation.csv,implied_growth,0.2651
-MSFT,Bear case,DCF value is 36% below the price.,day78_valuation.csv,upside,-0.3649
+MSFT,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+MSFT,Valuation,DCF intrinsic value $293.71 vs price $456.99 (-36%): Overvalued.,day78_valuation.csv,fair_value,293.7107
+MSFT,Valuation,"Cross-checks: RI $163.64, DDM $82.47.",day78_valuation.csv,models_used,"DCF, RI, DDM"
+MSFT,Valuation,"Discount rates: WACC 9.7%, cost of equity 9.7% (adjusted beta 1.03, synthetic rating AAA).",day78_valuation.csv,wacc,0.0966
+MSFT,Valuation,"Reverse DCF: the price implies 26.3% a year growth for five years (then fading), vs 17.9% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.2628
+MSFT,Bear case,High expectations priced in: the market needs 26% growth vs 18% recently.,day78_valuation.csv,implied_growth,0.2628
+MSFT,Bear case,DCF value is 36% below the price.,day78_valuation.csv,upside,-0.3573
 MSFT,Bull case,The machine-learning model ranks it near the top for the next 20 days: score 76/100.,day77_current_ratings.csv,quant,75.7576
 MSFT,Bear case,Poorly suited to the current macro regime: score 27/100.,day77_current_ratings.csv,economic,27.2727
 MSFT,Bear case,More volatile than most peers: risk score 18/100.,day77_current_ratings.csv,risk,18.1818
@@ -111,38 +110,38 @@ MSFT,Bull case,Revenue growing 18% a year (TTM).,day76_fundamental_metrics.csv,r
 MSFT,Bull case,High return on equity: 34%.,day76_fundamental_metrics.csv,roe,0.3422
 MSFT,Bull case,Strong operating margin: 47%.,day76_fundamental_metrics.csv,operating_margin,0.471
 MSFT,Bull case,Very comfortable interest coverage: 51x.,day76_fundamental_metrics.csv,interest_coverage,50.6333
-MSFT,Risks and limits,Market sensitivity: beta 1.05 — a 10% market fall has historically meant about 11% for this stock.,day77_current_ratings.csv,beta,1.0512
+MSFT,Risks and limits,Market sensitivity: beta 1.05 — a 10% market fall has historically meant about 11% for this stock.,day77_current_ratings.csv,beta,1.0518
 MSFT,Risks and limits,Fundamentals as of the filing dated 2026-10-28; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-10-28
 MSFT,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
 COP,Thesis,Multi-factor rating: Overweight (IC-weighted score 67/100).,day77_current_ratings.csv,rating,Overweight
 COP,Thesis,Strongest pillar: fit with the current macro regime (score 100).,day77_current_ratings.csv,economic,100.0
 COP,Thesis,Weakest pillar: low volatility (score 33).,day77_current_ratings.csv,risk,33.3333
-COP,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-COP,Valuation,RI intrinsic value $93.52 vs price $138.38 (-32%): Overvalued.,day78_valuation.csv,fair_value,93.5236
-COP,Valuation,Cross-checks: DDM $267.17.,day78_valuation.csv,models_used,"RI, DDM"
-COP,Valuation,"Discount rates: WACC 5.1%, cost of equity 5.1% (adjusted beta 0.00, synthetic rating BBB).",day78_valuation.csv,wacc,0.0506
-COP,Bear case,RI value is 32% below the price.,day78_valuation.csv,upside,-0.3242
-COP,Risks and limits,The valuation models disagree widely (spread 186% of the RI value): treat the intrinsic value as low confidence.,day78_valuation.csv,model_dispersion,1.8567
-COP,Bull case,Positive price trend and momentum: score 91/100.,day77_current_ratings.csv,technical,90.9091
+COP,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+COP,Valuation,RI intrinsic value $93.57 vs price $139.40 (-33%): Overvalued.,day78_valuation.csv,fair_value,93.5713
+COP,Valuation,Cross-checks: DDM $268.66.,day78_valuation.csv,models_used,"RI, DDM"
+COP,Valuation,"Discount rates: WACC 5.0%, cost of equity 5.1% (adjusted beta 0.00, synthetic rating BBB).",day78_valuation.csv,wacc,0.0505
+COP,Bear case,RI value is 33% below the price.,day78_valuation.csv,upside,-0.3288
+COP,Risks and limits,The valuation models disagree widely (spread 187% of the RI value): treat the intrinsic value as low confidence.,day78_valuation.csv,model_dispersion,1.8712
+COP,Bull case,Positive price trend and momentum: score 92/100.,day77_current_ratings.csv,technical,92.4242
 COP,Bull case,Well suited to the current macro regime: score 100/100.,day77_current_ratings.csv,economic,100.0
 COP,Bull case,Revenue growing 13% a year (TTM).,day76_fundamental_metrics.csv,revenue_growth,0.1332
 COP,Risks and limits,Interest coverage unavailable: BBB credit spread assumed.,day78_valuation.csv,notes,interest coverage unavailable: BBB credit spread assumed
 COP,Risks and limits,"Cyclical sector: growth capped at 5%, because recent growth mostly reflects commodity prices (professionals value cyclicals on mid-cycle earnings).",day78_valuation.csv,notes,"cyclical sector: growth capped at 5%, because recent growth mostly reflects commodity prices (professionals value cyclicals on mid-cycle earnings)"
 COP,Risks and limits,Free cash flow not positive: DCF not meaningful.,day78_valuation.csv,notes,free cash flow not positive: DCF not meaningful
-COP,Risks and limits,Market sensitivity: beta -0.50 — a 10% market fall has historically meant about -5% for this stock.,day77_current_ratings.csv,beta,-0.4995
+COP,Risks and limits,Market sensitivity: beta -0.50 — a 10% market fall has historically meant about -5% for this stock.,day77_current_ratings.csv,beta,-0.4999
 COP,Risks and limits,Fundamentals as of the filing dated 2026-11-05; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-11-05
 COP,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
 GOOGL,Thesis,Multi-factor rating: Overweight (IC-weighted score 67/100).,day77_current_ratings.csv,rating,Overweight
 GOOGL,Thesis,Strongest pillar: the machine-learning return forecast (score 73).,day77_current_ratings.csv,quant,72.7273
 GOOGL,Thesis,Weakest pillar: price trend and momentum (score 9).,day77_current_ratings.csv,technical,9.0909
-GOOGL,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-GOOGL,Valuation,DCF intrinsic value $61.51 vs price $281.82 (-78%): Overvalued.,day78_valuation.csv,fair_value,61.5051
-GOOGL,Valuation,Cross-checks: RI $160.27.,day78_valuation.csv,models_used,"DCF, RI"
-GOOGL,Valuation,"Discount rates: WACC 10.0%, cost of equity 10.2% (adjusted beta 1.14, synthetic rating AAA).",day78_valuation.csv,wacc,0.0998
-GOOGL,Valuation,"Reverse DCF: the price implies 49.4% a year growth for five years (then fading), vs 20.0% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.4944
-GOOGL,Bear case,High expectations priced in: the market needs 49% growth vs 20% recently.,day78_valuation.csv,implied_growth,0.4944
-GOOGL,Bear case,DCF value is 78% below the price.,day78_valuation.csv,upside,-0.7818
-GOOGL,Risks and limits,The valuation models disagree widely (spread 161% of the DCF value): treat the intrinsic value as low confidence.,day78_valuation.csv,model_dispersion,1.6058
+GOOGL,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+GOOGL,Valuation,DCF intrinsic value $61.74 vs price $281.04 (-78%): Overvalued.,day78_valuation.csv,fair_value,61.7423
+GOOGL,Valuation,Cross-checks: RI $160.41.,day78_valuation.csv,models_used,"DCF, RI"
+GOOGL,Valuation,"Discount rates: WACC 10.0%, cost of equity 10.2% (adjusted beta 1.13, synthetic rating AAA).",day78_valuation.csv,wacc,0.0996
+GOOGL,Valuation,"Reverse DCF: the price implies 49.3% a year growth for five years (then fading), vs 20.0% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.493
+GOOGL,Bear case,High expectations priced in: the market needs 49% growth vs 20% recently.,day78_valuation.csv,implied_growth,0.493
+GOOGL,Bear case,DCF value is 78% below the price.,day78_valuation.csv,upside,-0.7803
+GOOGL,Risks and limits,The valuation models disagree widely (spread 160% of the DCF value): treat the intrinsic value as low confidence.,day78_valuation.csv,model_dispersion,1.5981
 GOOGL,Bull case,Strong fundamentals versus peers: score 71/100.,day77_current_ratings.csv,fundamental,70.8393
 GOOGL,Bear case,Poor price trend and momentum: score 9/100.,day77_current_ratings.csv,technical,9.0909
 GOOGL,Bull case,The machine-learning model ranks it near the top for the next 20 days: score 73/100.,day77_current_ratings.csv,quant,72.7273
@@ -154,97 +153,97 @@ GOOGL,Bull case,Strong operating margin: 33%.,day76_fundamental_metrics.csv,oper
 GOOGL,Bear case,Free-cash-flow yield only 0.6%.,day76_fundamental_metrics.csv,fcf_yield,0.0057
 GOOGL,Bull case,Very comfortable interest coverage: 51x.,day76_fundamental_metrics.csv,interest_coverage,51.0325
 GOOGL,Bear case,Earnings run ahead of cash flow (accruals 7.3% of assets): an earnings-quality warning.,day76_fundamental_metrics.csv,accruals_ratio,0.0729
-GOOGL,Risks and limits,Market sensitivity: beta 1.20 — a 10% market fall has historically meant about 12% for this stock.,day77_current_ratings.csv,beta,1.2045
+GOOGL,Risks and limits,Market sensitivity: beta 1.20 — a 10% market fall has historically meant about 12% for this stock.,day77_current_ratings.csv,beta,1.2007
 GOOGL,Risks and limits,Fundamentals as of the filing dated 2026-10-29; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-10-29
 GOOGL,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
 CVX,Thesis,Multi-factor rating: Overweight (IC-weighted score 66/100).,day77_current_ratings.csv,rating,Overweight
 CVX,Thesis,Strongest pillar: fit with the current macro regime (score 97).,day77_current_ratings.csv,economic,96.9697
 CVX,Thesis,Weakest pillar: the machine-learning return forecast (score 48).,day77_current_ratings.csv,quant,48.4848
-CVX,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-CVX,Valuation,DCF intrinsic value $861.87 vs price $213.10 (+304%): Undervalued.,day78_valuation.csv,fair_value,861.8727
-CVX,Valuation,"Cross-checks: RI $139.75, DDM $378.47.",day78_valuation.csv,models_used,"DCF, RI, DDM"
-CVX,Valuation,"Discount rates: WACC 5.4%, cost of equity 5.4% (adjusted beta 0.08, synthetic rating BBB).",day78_valuation.csv,wacc,0.0544
-CVX,Valuation,"Reverse DCF: the price implies -16.4% a year growth for five years (then fading), vs 5.0% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,-0.1644
-CVX,Bull case,Low expectations priced in: the price needs only -16% growth vs 5% recently.,day78_valuation.csv,implied_growth,-0.1644
-CVX,Bull case,DCF value is 304% above the price.,day78_valuation.csv,upside,3.0444
-CVX,Risks and limits,The valuation models disagree widely (spread 84% of the DCF value): treat the intrinsic value as low confidence.,day78_valuation.csv,model_dispersion,0.8378
-CVX,Bull case,Strong fundamentals versus peers: score 77/100.,day77_current_ratings.csv,fundamental,76.8684
-CVX,Bull case,Positive price trend and momentum: score 86/100.,day77_current_ratings.csv,technical,86.3636
+CVX,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+CVX,Valuation,DCF intrinsic value $869.32 vs price $215.73 (+303%): Undervalued.,day78_valuation.csv,fair_value,869.3182
+CVX,Valuation,"Cross-checks: RI $139.88, DDM $381.79.",day78_valuation.csv,models_used,"DCF, RI, DDM"
+CVX,Valuation,"Discount rates: WACC 5.4%, cost of equity 5.4% (adjusted beta 0.08, synthetic rating BBB).",day78_valuation.csv,wacc,0.0542
+CVX,Valuation,"Reverse DCF: the price implies -16.4% a year growth for five years (then fading), vs 5.0% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,-0.1636
+CVX,Bull case,Low expectations priced in: the price needs only -16% growth vs 5% recently.,day78_valuation.csv,implied_growth,-0.1636
+CVX,Bull case,DCF value is 303% above the price.,day78_valuation.csv,upside,3.0297
+CVX,Risks and limits,The valuation models disagree widely (spread 84% of the DCF value): treat the intrinsic value as low confidence.,day78_valuation.csv,model_dispersion,0.8391
+CVX,Bull case,Strong fundamentals versus peers: score 77/100.,day77_current_ratings.csv,fundamental,76.6452
+CVX,Bull case,Positive price trend and momentum: score 89/100.,day77_current_ratings.csv,technical,89.3939
 CVX,Bull case,Well suited to the current macro regime: score 97/100.,day77_current_ratings.csv,economic,96.9697
 CVX,Bull case,Revenue growing 20% a year (TTM).,day76_fundamental_metrics.csv,revenue_growth,0.2004
-CVX,Bull case,Free-cash-flow yield 8.1%: cash generation is high relative to price.,day76_fundamental_metrics.csv,fcf_yield,0.0814
+CVX,Bull case,Free-cash-flow yield 8.0%: cash generation is high relative to price.,day76_fundamental_metrics.csv,fcf_yield,0.0804
 CVX,Risks and limits,Interest coverage unavailable: BBB credit spread assumed.,day78_valuation.csv,notes,interest coverage unavailable: BBB credit spread assumed
 CVX,Risks and limits,"Cyclical sector: growth capped at 5%, because recent growth mostly reflects commodity prices (professionals value cyclicals on mid-cycle earnings).",day78_valuation.csv,notes,"cyclical sector: growth capped at 5%, because recent growth mostly reflects commodity prices (professionals value cyclicals on mid-cycle earnings)"
 CVX,Risks and limits,"Residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies.",day78_valuation.csv,notes,"residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies"
-CVX,Risks and limits,Market sensitivity: beta -0.38 — a 10% market fall has historically meant about -4% for this stock.,day77_current_ratings.csv,beta,-0.3755
+CVX,Risks and limits,Market sensitivity: beta -0.38 — a 10% market fall has historically meant about -4% for this stock.,day77_current_ratings.csv,beta,-0.3792
 CVX,Risks and limits,Fundamentals as of the filing dated 2026-11-05; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-11-05
 CVX,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
-GS,Thesis,Multi-factor rating: Overweight (IC-weighted score 65/100).,day77_current_ratings.csv,rating,Overweight
+GS,Thesis,Multi-factor rating: Overweight (IC-weighted score 64/100).,day77_current_ratings.csv,rating,Overweight
 GS,Thesis,Strongest pillar: the machine-learning return forecast (score 85).,day77_current_ratings.csv,quant,84.8485
 GS,Thesis,Weakest pillar: fit with the current macro regime (score 9).,day77_current_ratings.csv,economic,9.0909
-GS,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-GS,Valuation,RI intrinsic value $555.32 vs price $803.03 (-31%): Overvalued.,day78_valuation.csv,fair_value,555.325
-GS,Valuation,Cross-checks: DDM $383.43.,day78_valuation.csv,models_used,"RI, DDM"
-GS,Valuation,"Discount rates: WACC 7.2%, cost of equity 11.5% (adjusted beta 1.44, synthetic rating BBB).",day78_valuation.csv,wacc,0.0721
-GS,Bear case,RI value is 31% below the price.,day78_valuation.csv,upside,-0.3085
+GS,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+GS,Valuation,RI intrinsic value $555.77 vs price $797.05 (-30%): Overvalued.,day78_valuation.csv,fair_value,555.772
+GS,Valuation,Cross-checks: DDM $384.36.,day78_valuation.csv,models_used,"RI, DDM"
+GS,Valuation,"Discount rates: WACC 7.2%, cost of equity 11.5% (adjusted beta 1.44, synthetic rating BBB).",day78_valuation.csv,wacc,0.0719
+GS,Bear case,RI value is 30% below the price.,day78_valuation.csv,upside,-0.3027
 GS,Bear case,Poor price trend and momentum: score 12/100.,day77_current_ratings.csv,technical,12.1212
 GS,Bull case,The machine-learning model ranks it near the top for the next 20 days: score 85/100.,day77_current_ratings.csv,quant,84.8485
 GS,Bear case,Poorly suited to the current macro regime: score 9/100.,day77_current_ratings.csv,economic,9.0909
 GS,Bull case,Revenue growing 19% a year (TTM).,day76_fundamental_metrics.csv,revenue_growth,0.1874
-GS,Bull case,Cheap on earnings: P/E 10x.,day76_fundamental_metrics.csv,pe_ratio,10.448
+GS,Bull case,Cheap on earnings: P/E 10x.,day76_fundamental_metrics.csv,pe_ratio,10.3702
 GS,Risks and limits,Interest coverage unavailable: BBB credit spread assumed.,day78_valuation.csv,notes,interest coverage unavailable: BBB credit spread assumed
 GS,Risks and limits,"Financial company: DCF not used (debt is operating, not financing); residual income preferred.",day78_valuation.csv,notes,"financial company: DCF not used (debt is operating, not financing); residual income preferred"
-GS,Risks and limits,Market sensitivity: beta 1.66 — a 10% market fall has historically meant about 17% for this stock.,day77_current_ratings.csv,beta,1.6556
+GS,Risks and limits,Market sensitivity: beta 1.65 — a 10% market fall has historically meant about 17% for this stock.,day77_current_ratings.csv,beta,1.6525
 GS,Risks and limits,Fundamentals as of the filing dated 2026-11-02; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-11-02
 GS,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
 WMT,Thesis,Multi-factor rating: Overweight (IC-weighted score 64/100).,day77_current_ratings.csv,rating,Overweight
 WMT,Thesis,Strongest pillar: the machine-learning return forecast (score 94).,day77_current_ratings.csv,quant,93.9394
-WMT,Thesis,"Weakest pillar: fundamentals (value, growth, quality, balance sheet) (score 39).",day77_current_ratings.csv,fundamental,39.0927
-WMT,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-WMT,Valuation,DCF intrinsic value $56.65 vs price $123.25 (-54%): Overvalued.,day78_valuation.csv,fair_value,56.6512
-WMT,Valuation,"Cross-checks: RI $22.36, DDM $41.04.",day78_valuation.csv,models_used,"DCF, RI, DDM"
-WMT,Valuation,"Discount rates: WACC 6.6%, cost of equity 6.8% (adjusted beta 0.37, synthetic rating AAA).",day78_valuation.csv,wacc,0.0662
-WMT,Valuation,"Reverse DCF: the price implies 18.5% a year growth for five years (then fading), vs 6.0% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.1848
-WMT,Bear case,High expectations priced in: the market needs 18% growth vs 6% recently.,day78_valuation.csv,implied_growth,0.1848
-WMT,Bear case,DCF value is 54% below the price.,day78_valuation.csv,upside,-0.5404
+WMT,Thesis,"Weakest pillar: fundamentals (value, growth, quality, balance sheet) (score 39).",day77_current_ratings.csv,fundamental,38.8654
+WMT,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+WMT,Valuation,DCF intrinsic value $56.81 vs price $123.19 (-54%): Overvalued.,day78_valuation.csv,fair_value,56.8139
+WMT,Valuation,"Cross-checks: RI $22.37, DDM $41.14.",day78_valuation.csv,models_used,"DCF, RI, DDM"
+WMT,Valuation,"Discount rates: WACC 6.6%, cost of equity 6.7% (adjusted beta 0.37, synthetic rating AAA).",day78_valuation.csv,wacc,0.0661
+WMT,Valuation,"Reverse DCF: the price implies 18.4% a year growth for five years (then fading), vs 6.0% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.1842
+WMT,Bear case,High expectations priced in: the market needs 18% growth vs 6% recently.,day78_valuation.csv,implied_growth,0.1842
+WMT,Bear case,DCF value is 54% below the price.,day78_valuation.csv,upside,-0.5388
 WMT,Bull case,The machine-learning model ranks it near the top for the next 20 days: score 94/100.,day77_current_ratings.csv,quant,93.9394
 WMT,Bull case,High return on equity: 21%.,day76_fundamental_metrics.csv,roe,0.2127
 WMT,Bear case,Free-cash-flow yield only 1.3%.,day76_fundamental_metrics.csv,fcf_yield,0.0132
 WMT,Bull case,Very comfortable interest coverage: 17x.,day76_fundamental_metrics.csv,interest_coverage,17.1574
-WMT,Bear case,Expensive on earnings: P/E 47x.,day76_fundamental_metrics.csv,pe_ratio,46.7454
+WMT,Bear case,Expensive on earnings: P/E 47x.,day76_fundamental_metrics.csv,pe_ratio,46.7227
 WMT,Risks and limits,"Residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies.",day78_valuation.csv,notes,"residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies"
-WMT,Risks and limits,Market sensitivity: beta 0.06 — a 10% market fall has historically meant about 1% for this stock.,day77_current_ratings.csv,beta,0.0617
+WMT,Risks and limits,Market sensitivity: beta 0.06 — a 10% market fall has historically meant about 1% for this stock.,day77_current_ratings.csv,beta,0.0619
 WMT,Risks and limits,Fundamentals as of the filing dated 2026-11-30; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-11-30
 WMT,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
 UNH,Thesis,Multi-factor rating: Neutral (IC-weighted score 62/100).,day77_current_ratings.csv,rating,Neutral
 UNH,Thesis,Strongest pillar: the machine-learning return forecast (score 91).,day77_current_ratings.csv,quant,90.9091
 UNH,Thesis,Weakest pillar: low volatility (score 15).,day77_current_ratings.csv,risk,15.1515
-UNH,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-UNH,Valuation,DCF intrinsic value $642.33 vs price $349.50 (+84%): Undervalued.,day78_valuation.csv,fair_value,642.3331
-UNH,Valuation,"Cross-checks: RI $155.08, DDM $244.12.",day78_valuation.csv,models_used,"DCF, RI, DDM"
-UNH,Valuation,"Discount rates: WACC 7.4%, cost of equity 8.0% (adjusted beta 0.65, synthetic rating A).",day78_valuation.csv,wacc,0.0736
-UNH,Valuation,"Reverse DCF: the price implies -5.6% a year growth for five years (then fading), vs 3.3% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,-0.0563
-UNH,Bull case,Low expectations priced in: the price needs only -6% growth vs 3% recently.,day78_valuation.csv,implied_growth,-0.0563
-UNH,Bull case,DCF value is 84% above the price.,day78_valuation.csv,upside,0.8379
-UNH,Risks and limits,The valuation models disagree widely (spread 76% of the DCF value): treat the intrinsic value as low confidence.,day78_valuation.csv,model_dispersion,0.7586
-UNH,Bear case,Poor price trend and momentum: score 29/100.,day77_current_ratings.csv,technical,28.7879
+UNH,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+UNH,Valuation,DCF intrinsic value $644.68 vs price $349.89 (+84%): Undervalued.,day78_valuation.csv,fair_value,644.6847
+UNH,Valuation,"Cross-checks: RI $155.19, DDM $244.98.",day78_valuation.csv,models_used,"DCF, RI, DDM"
+UNH,Valuation,"Discount rates: WACC 7.3%, cost of equity 8.0% (adjusted beta 0.65, synthetic rating A).",day78_valuation.csv,wacc,0.0734
+UNH,Valuation,"Reverse DCF: the price implies -5.7% a year growth for five years (then fading), vs 3.3% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,-0.0566
+UNH,Bull case,Low expectations priced in: the price needs only -6% growth vs 3% recently.,day78_valuation.csv,implied_growth,-0.0566
+UNH,Bull case,DCF value is 84% above the price.,day78_valuation.csv,upside,0.8425
+UNH,Risks and limits,The valuation models disagree widely (spread 76% of the DCF value): treat the intrinsic value as low confidence.,day78_valuation.csv,model_dispersion,0.7593
+UNH,Bear case,Poor price trend and momentum: score 27/100.,day77_current_ratings.csv,technical,27.2727
 UNH,Bull case,The machine-learning model ranks it near the top for the next 20 days: score 91/100.,day77_current_ratings.csv,quant,90.9091
 UNH,Bear case,More volatile than most peers: risk score 15/100.,day77_current_ratings.csv,risk,15.1515
-UNH,Bull case,Free-cash-flow yield 7.3%: cash generation is high relative to price.,day76_fundamental_metrics.csv,fcf_yield,0.0729
+UNH,Bull case,Free-cash-flow yield 7.3%: cash generation is high relative to price.,day76_fundamental_metrics.csv,fcf_yield,0.0728
 UNH,Risks and limits,"Residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies.",day78_valuation.csv,notes,"residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies"
-UNH,Risks and limits,Market sensitivity: beta 0.48 — a 10% market fall has historically meant about 5% for this stock.,day77_current_ratings.csv,beta,0.4777
+UNH,Risks and limits,Market sensitivity: beta 0.48 — a 10% market fall has historically meant about 5% for this stock.,day77_current_ratings.csv,beta,0.4754
 UNH,Risks and limits,Fundamentals as of the filing dated 2026-11-03; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-11-03
 UNH,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
 META,Thesis,Multi-factor rating: Neutral (IC-weighted score 60/100).,day77_current_ratings.csv,rating,Neutral
 META,Thesis,"Strongest pillar: fundamentals (value, growth, quality, balance sheet) (score 63).",day77_current_ratings.csv,fundamental,63.0374
 META,Thesis,Weakest pillar: low volatility (score 9).,day77_current_ratings.csv,risk,9.0909
-META,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-META,Valuation,DCF intrinsic value $427.29 vs price $704.82 (-39%): Overvalued.,day78_valuation.csv,fair_value,427.2939
-META,Valuation,"Cross-checks: RI $263.57, DDM $44.93.",day78_valuation.csv,models_used,"DCF, RI, DDM"
-META,Valuation,"Discount rates: WACC 9.8%, cost of equity 10.1% (adjusted beta 1.11, synthetic rating AAA).",day78_valuation.csv,wacc,0.0983
-META,Valuation,"Reverse DCF: the price implies 29.2% a year growth for five years (then fading), vs 20.0% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.2918
-META,Bear case,High expectations priced in: the market needs 29% growth vs 20% recently.,day78_valuation.csv,implied_growth,0.2918
-META,Bear case,DCF value is 39% below the price.,day78_valuation.csv,upside,-0.3938
+META,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+META,Valuation,DCF intrinsic value $428.77 vs price $703.04 (-39%): Overvalued.,day78_valuation.csv,fair_value,428.7725
+META,Valuation,"Cross-checks: RI $263.81, DDM $45.06.",day78_valuation.csv,models_used,"DCF, RI, DDM"
+META,Valuation,"Discount rates: WACC 9.8%, cost of equity 10.1% (adjusted beta 1.11, synthetic rating AAA).",day78_valuation.csv,wacc,0.0981
+META,Valuation,"Reverse DCF: the price implies 29.1% a year growth for five years (then fading), vs 20.0% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.2906
+META,Bear case,High expectations priced in: the market needs 29% growth vs 20% recently.,day78_valuation.csv,implied_growth,0.2906
+META,Bear case,DCF value is 39% below the price.,day78_valuation.csv,upside,-0.3901
 META,Risks and limits,The valuation models disagree widely (spread 89% of the DCF value): treat the intrinsic value as low confidence.,day78_valuation.csv,model_dispersion,0.8949
 META,Bear case,Poorly suited to the current macro regime: score 21/100.,day77_current_ratings.csv,economic,21.2121
 META,Bear case,More volatile than most peers: risk score 9/100.,day77_current_ratings.csv,risk,9.0909
@@ -253,265 +252,265 @@ META,Bull case,High return on equity: 32%.,day76_fundamental_metrics.csv,roe,0.3
 META,Bull case,Strong operating margin: 33%.,day76_fundamental_metrics.csv,operating_margin,0.3286
 META,Bull case,Very comfortable interest coverage: 31x.,day76_fundamental_metrics.csv,interest_coverage,30.625
 META,Bear case,Volatile: 44% annualized volatility over the past year.,day77_current_ratings.csv,volatility_1y,0.4355
-META,Risks and limits,Market sensitivity: beta 1.17 — a 10% market fall has historically meant about 12% for this stock.,day77_current_ratings.csv,beta,1.1702
+META,Risks and limits,Market sensitivity: beta 1.17 — a 10% market fall has historically meant about 12% for this stock.,day77_current_ratings.csv,beta,1.167
 META,Risks and limits,Fundamentals as of the filing dated 2026-10-22; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-10-22
 META,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
 DIS,Thesis,Multi-factor rating: Neutral (IC-weighted score 59/100).,day77_current_ratings.csv,rating,Neutral
-DIS,Thesis,Strongest pillar: price trend and momentum (score 80).,day77_current_ratings.csv,technical,80.303
+DIS,Thesis,Strongest pillar: price trend and momentum (score 82).,day77_current_ratings.csv,technical,81.8182
 DIS,Thesis,Weakest pillar: fit with the current macro regime (score 42).,day77_current_ratings.csv,economic,42.4242
-DIS,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-DIS,Valuation,DCF intrinsic value $193.04 vs price $134.82 (+43%): Undervalued.,day78_valuation.csv,fair_value,193.036
-DIS,Valuation,"Cross-checks: RI $67.25, DDM $37.00.",day78_valuation.csv,models_used,"DCF, RI, DDM"
-DIS,Valuation,"Discount rates: WACC 7.6%, cost of equity 8.3% (adjusted beta 0.71, synthetic rating AAA).",day78_valuation.csv,wacc,0.0765
-DIS,Valuation,"Reverse DCF: the price implies 3.0% a year growth for five years (then fading), vs 8.4% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.0302
-DIS,Bull case,Low expectations priced in: the price needs only 3% growth vs 8% recently.,day78_valuation.csv,implied_growth,0.0302
-DIS,Bull case,DCF value is 43% above the price.,day78_valuation.csv,upside,0.4318
-DIS,Risks and limits,The valuation models disagree widely (spread 81% of the DCF value): treat the intrinsic value as low confidence.,day78_valuation.csv,model_dispersion,0.8083
-DIS,Bull case,Positive price trend and momentum: score 80/100.,day77_current_ratings.csv,technical,80.303
+DIS,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+DIS,Valuation,DCF intrinsic value $193.33 vs price $133.07 (+45%): Undervalued.,day78_valuation.csv,fair_value,193.3303
+DIS,Valuation,"Cross-checks: RI $67.24, DDM $36.98.",day78_valuation.csv,models_used,"DCF, RI, DDM"
+DIS,Valuation,"Discount rates: WACC 7.6%, cost of equity 8.3% (adjusted beta 0.72, synthetic rating AAA).",day78_valuation.csv,wacc,0.0764
+DIS,Valuation,"Reverse DCF: the price implies 2.8% a year growth for five years (then fading), vs 8.4% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.0281
+DIS,Bull case,Low expectations priced in: the price needs only 3% growth vs 8% recently.,day78_valuation.csv,implied_growth,0.0281
+DIS,Bull case,DCF value is 45% above the price.,day78_valuation.csv,upside,0.4528
+DIS,Risks and limits,The valuation models disagree widely (spread 81% of the DCF value): treat the intrinsic value as low confidence.,day78_valuation.csv,model_dispersion,0.8087
+DIS,Bull case,Positive price trend and momentum: score 82/100.,day77_current_ratings.csv,technical,81.8182
 DIS,Risks and limits,"Residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies.",day78_valuation.csv,notes,"residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies"
-DIS,Risks and limits,Market sensitivity: beta 0.57 — a 10% market fall has historically meant about 6% for this stock.,day77_current_ratings.csv,beta,0.5696
+DIS,Risks and limits,Market sensitivity: beta 0.57 — a 10% market fall has historically meant about 6% for this stock.,day77_current_ratings.csv,beta,0.5738
 DIS,Risks and limits,Fundamentals as of the filing dated 2026-11-17; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-11-17
 DIS,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
 BLK,Thesis,Multi-factor rating: Neutral (IC-weighted score 59/100).,day77_current_ratings.csv,rating,Neutral
 BLK,Thesis,"Strongest pillar: fundamentals (value, growth, quality, balance sheet) (score 66).",day77_current_ratings.csv,fundamental,65.5722
 BLK,Thesis,Weakest pillar: fit with the current macro regime (score 24).,day77_current_ratings.csv,economic,24.2424
-BLK,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-BLK,Valuation,"RI intrinsic value $409.61 vs price $1,121.68 (-63%): Overvalued.",day78_valuation.csv,fair_value,409.6056
-BLK,Valuation,"Discount rates: WACC 9.6%, cost of equity 10.0% (adjusted beta 1.09, synthetic rating BBB).",day78_valuation.csv,wacc,0.0965
-BLK,Bear case,RI value is 63% below the price.,day78_valuation.csv,upside,-0.6348
+BLK,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+BLK,Valuation,"RI intrinsic value $409.64 vs price $1,104.97 (-63%): Overvalued.",day78_valuation.csv,fair_value,409.6385
+BLK,Valuation,"Discount rates: WACC 9.6%, cost of equity 10.0% (adjusted beta 1.10, synthetic rating BBB).",day78_valuation.csv,wacc,0.0964
+BLK,Bear case,RI value is 63% below the price.,day78_valuation.csv,upside,-0.6293
 BLK,Bear case,Poorly suited to the current macro regime: score 24/100.,day77_current_ratings.csv,economic,24.2424
 BLK,Bull case,Revenue growing 25% a year (TTM).,day76_fundamental_metrics.csv,revenue_growth,0.2472
 BLK,Bull case,Strong operating margin: 32%.,day76_fundamental_metrics.csv,operating_margin,0.3246
 BLK,Risks and limits,Interest coverage unavailable: BBB credit spread assumed.,day78_valuation.csv,notes,interest coverage unavailable: BBB credit spread assumed
 BLK,Risks and limits,"Financial company: DCF not used (debt is operating, not financing); residual income preferred.",day78_valuation.csv,notes,"financial company: DCF not used (debt is operating, not financing); residual income preferred"
-BLK,Risks and limits,Market sensitivity: beta 1.14 — a 10% market fall has historically meant about 11% for this stock.,day77_current_ratings.csv,beta,1.1414
+BLK,Risks and limits,Market sensitivity: beta 1.14 — a 10% market fall has historically meant about 11% for this stock.,day77_current_ratings.csv,beta,1.1441
 BLK,Risks and limits,Fundamentals as of the filing dated 2026-11-04; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-11-04
 BLK,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
 AMZN,Thesis,Multi-factor rating: Neutral (IC-weighted score 58/100).,day77_current_ratings.csv,rating,Neutral
 AMZN,Thesis,Strongest pillar: price trend and momentum (score 64).,day77_current_ratings.csv,technical,63.6364
 AMZN,Thesis,Weakest pillar: fit with the current macro regime (score 15).,day77_current_ratings.csv,economic,15.1515
-AMZN,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-AMZN,Valuation,RI intrinsic value $103.01 vs price $271.70 (-62%): Overvalued.,day78_valuation.csv,fair_value,103.0092
-AMZN,Valuation,"Discount rates: WACC 9.9%, cost of equity 10.2% (adjusted beta 1.14, synthetic rating AAA).",day78_valuation.csv,wacc,0.0987
-AMZN,Bear case,RI value is 62% below the price.,day78_valuation.csv,upside,-0.6209
+AMZN,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+AMZN,Valuation,RI intrinsic value $103.07 vs price $269.89 (-62%): Overvalued.,day78_valuation.csv,fair_value,103.0681
+AMZN,Valuation,"Discount rates: WACC 9.9%, cost of equity 10.2% (adjusted beta 1.14, synthetic rating AAA).",day78_valuation.csv,wacc,0.0986
+AMZN,Bear case,RI value is 62% below the price.,day78_valuation.csv,upside,-0.6181
 AMZN,Bear case,Poorly suited to the current macro regime: score 15/100.,day77_current_ratings.csv,economic,15.1515
 AMZN,Bear case,More volatile than most peers: risk score 27/100.,day77_current_ratings.csv,risk,27.2727
 AMZN,Bull case,Revenue growing 15% a year (TTM).,day76_fundamental_metrics.csv,revenue_growth,0.1535
 AMZN,Bull case,High return on equity: 27%.,day76_fundamental_metrics.csv,roe,0.2742
-AMZN,Bear case,Free-cash-flow yield only -1.6%.,day76_fundamental_metrics.csv,fcf_yield,-0.016
+AMZN,Bear case,Free-cash-flow yield only -1.6%.,day76_fundamental_metrics.csv,fcf_yield,-0.0161
 AMZN,Bull case,Very comfortable interest coverage: 23x.,day76_fundamental_metrics.csv,interest_coverage,23.2752
 AMZN,Risks and limits,Free cash flow not positive: DCF not meaningful.,day78_valuation.csv,notes,free cash flow not positive: DCF not meaningful
-AMZN,Risks and limits,Market sensitivity: beta 1.21 — a 10% market fall has historically meant about 12% for this stock.,day77_current_ratings.csv,beta,1.2148
+AMZN,Risks and limits,Market sensitivity: beta 1.21 — a 10% market fall has historically meant about 12% for this stock.,day77_current_ratings.csv,beta,1.2134
 AMZN,Risks and limits,Fundamentals as of the filing dated 2026-10-30; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-10-30
 AMZN,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
-APD,Thesis,Multi-factor rating: Neutral (IC-weighted score 56/100).,day77_current_ratings.csv,rating,Neutral
-APD,Thesis,Strongest pillar: the machine-learning return forecast (score 67).,day77_current_ratings.csv,quant,66.6667
-APD,Thesis,"Weakest pillar: fundamentals (value, growth, quality, balance sheet) (score 47).",day77_current_ratings.csv,fundamental,47.3855
-APD,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-APD,Valuation,DCF intrinsic value $80.65 vs price $293.38 (-73%): Overvalued.,day78_valuation.csv,fair_value,80.6547
-APD,Valuation,"Cross-checks: RI $54.47, DDM $137.28.",day78_valuation.csv,models_used,"DCF, RI, DDM"
-APD,Valuation,"Discount rates: WACC 7.5%, cost of equity 7.5% (adjusted beta 0.54, synthetic rating CCC & below).",day78_valuation.csv,wacc,0.0752
-APD,Valuation,"Reverse DCF: the price implies 29.1% a year growth for five years (then fading), vs 5.0% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.2909
-APD,Bear case,High expectations priced in: the market needs 29% growth vs 5% recently.,day78_valuation.csv,implied_growth,0.2909
-APD,Bear case,DCF value is 73% below the price.,day78_valuation.csv,upside,-0.7251
-APD,Risks and limits,The valuation models disagree widely (spread 103% of the DCF value): treat the intrinsic value as low confidence.,day78_valuation.csv,model_dispersion,1.0267
-APD,Bear case,Low return on equity: 4%.,day76_fundamental_metrics.csv,roe,0.0363
-APD,Bear case,Free-cash-flow yield only 0.7%.,day76_fundamental_metrics.csv,fcf_yield,0.0073
-APD,Bear case,Thin interest coverage: 0.1x.,day76_fundamental_metrics.csv,interest_coverage,0.1057
-APD,Bear case,Expensive on earnings: P/E 123x.,day76_fundamental_metrics.csv,pe_ratio,122.7848
-APD,Risks and limits,"Cyclical sector: growth capped at 5%, because recent growth mostly reflects commodity prices (professionals value cyclicals on mid-cycle earnings).",day78_valuation.csv,notes,"cyclical sector: growth capped at 5%, because recent growth mostly reflects commodity prices (professionals value cyclicals on mid-cycle earnings)"
-APD,Risks and limits,Market sensitivity: beta 0.31 — a 10% market fall has historically meant about 3% for this stock.,day77_current_ratings.csv,beta,0.3137
-APD,Risks and limits,Fundamentals as of the filing dated 2026-11-19; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-11-19
-APD,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
 HD,Thesis,Multi-factor rating: Neutral (IC-weighted score 56/100).,day77_current_ratings.csv,rating,Neutral
 HD,Thesis,Strongest pillar: the machine-learning return forecast (score 79).,day77_current_ratings.csv,quant,78.7879
 HD,Thesis,Weakest pillar: price trend and momentum (score 33).,day77_current_ratings.csv,technical,33.3333
-HD,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-HD,Valuation,DCF intrinsic value $316.56 vs price $324.35 (-2%): Fairly valued.,day78_valuation.csv,fair_value,316.5582
-HD,Valuation,"Cross-checks: RI $59.19, DDM $268.11.",day78_valuation.csv,models_used,"DCF, RI, DDM"
+HD,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+HD,Valuation,DCF intrinsic value $316.95 vs price $319.67 (-1%): Fairly valued.,day78_valuation.csv,fair_value,316.9481
+HD,Valuation,"Cross-checks: RI $59.18, DDM $267.93.",day78_valuation.csv,models_used,"DCF, RI, DDM"
 HD,Valuation,"Discount rates: WACC 7.8%, cost of equity 8.3% (adjusted beta 0.73, synthetic rating AAA).",day78_valuation.csv,wacc,0.0778
-HD,Valuation,"Reverse DCF: the price implies 3.4% a year growth for five years (then fading), vs 3.0% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.0338
-HD,Risks and limits,The valuation models disagree widely (spread 81% of the DCF value): treat the intrinsic value as low confidence.,day78_valuation.csv,model_dispersion,0.813
+HD,Valuation,"Reverse DCF: the price implies 3.2% a year growth for five years (then fading), vs 3.0% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.0315
+HD,Risks and limits,The valuation models disagree widely (spread 81% of the DCF value): treat the intrinsic value as low confidence.,day78_valuation.csv,model_dispersion,0.8133
 HD,Bull case,The machine-learning model ranks it near the top for the next 20 days: score 79/100.,day77_current_ratings.csv,quant,78.7879
 HD,Bull case,High return on equity: 95%.,day76_fundamental_metrics.csv,roe,0.948
 HD,Bear case,High leverage: debt/equity 2.9x.,day76_fundamental_metrics.csv,debt_to_equity,2.8942
 HD,Risks and limits,"Residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies.",day78_valuation.csv,notes,"residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies"
-HD,Risks and limits,Market sensitivity: beta 0.59 — a 10% market fall has historically meant about 6% for this stock.,day77_current_ratings.csv,beta,0.5878
+HD,Risks and limits,Market sensitivity: beta 0.59 — a 10% market fall has historically meant about 6% for this stock.,day77_current_ratings.csv,beta,0.5923
 HD,Risks and limits,Fundamentals as of the filing dated 2026-11-20; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-11-20
 HD,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
+APD,Thesis,Multi-factor rating: Neutral (IC-weighted score 56/100).,day77_current_ratings.csv,rating,Neutral
+APD,Thesis,Strongest pillar: the machine-learning return forecast (score 67).,day77_current_ratings.csv,quant,66.6667
+APD,Thesis,"Weakest pillar: fundamentals (value, growth, quality, balance sheet) (score 47).",day77_current_ratings.csv,fundamental,47.3855
+APD,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+APD,Valuation,DCF intrinsic value $80.51 vs price $289.12 (-72%): Overvalued.,day78_valuation.csv,fair_value,80.5123
+APD,Valuation,"Cross-checks: RI $54.45, DDM $137.04.",day78_valuation.csv,models_used,"DCF, RI, DDM"
+APD,Valuation,"Discount rates: WACC 7.5%, cost of equity 7.5% (adjusted beta 0.55, synthetic rating CCC & below).",day78_valuation.csv,wacc,0.0753
+APD,Valuation,"Reverse DCF: the price implies 28.8% a year growth for five years (then fading), vs 5.0% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.2884
+APD,Bear case,High expectations priced in: the market needs 29% growth vs 5% recently.,day78_valuation.csv,implied_growth,0.2884
+APD,Bear case,DCF value is 72% below the price.,day78_valuation.csv,upside,-0.7215
+APD,Risks and limits,The valuation models disagree widely (spread 103% of the DCF value): treat the intrinsic value as low confidence.,day78_valuation.csv,model_dispersion,1.0257
+APD,Bear case,Low return on equity: 4%.,day76_fundamental_metrics.csv,roe,0.0363
+APD,Bear case,Free-cash-flow yield only 0.7%.,day76_fundamental_metrics.csv,fcf_yield,0.0074
+APD,Bear case,Thin interest coverage: 0.1x.,day76_fundamental_metrics.csv,interest_coverage,0.1057
+APD,Bear case,Expensive on earnings: P/E 121x.,day76_fundamental_metrics.csv,pe_ratio,121.004
+APD,Risks and limits,"Cyclical sector: growth capped at 5%, because recent growth mostly reflects commodity prices (professionals value cyclicals on mid-cycle earnings).",day78_valuation.csv,notes,"cyclical sector: growth capped at 5%, because recent growth mostly reflects commodity prices (professionals value cyclicals on mid-cycle earnings)"
+APD,Risks and limits,Market sensitivity: beta 0.32 — a 10% market fall has historically meant about 3% for this stock.,day77_current_ratings.csv,beta,0.3198
+APD,Risks and limits,Fundamentals as of the filing dated 2026-11-19; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-11-19
+APD,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
 AAPL,Thesis,Multi-factor rating: Neutral (IC-weighted score 50/100).,day77_current_ratings.csv,rating,Neutral
-AAPL,Thesis,Strongest pillar: price trend and momentum (score 79).,day77_current_ratings.csv,technical,78.7879
+AAPL,Thesis,Strongest pillar: price trend and momentum (score 77).,day77_current_ratings.csv,technical,77.2727
 AAPL,Thesis,Weakest pillar: fit with the current macro regime (score 36).,day77_current_ratings.csv,economic,36.3636
-AAPL,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-AAPL,Valuation,DCF intrinsic value $355.96 vs price $339.81 (+5%): Fairly valued.,day78_valuation.csv,fair_value,355.9586
-AAPL,Valuation,"Cross-checks: RI $38.12, DDM $30.89.",day78_valuation.csv,models_used,"DCF, RI, DDM"
+AAPL,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+AAPL,Valuation,DCF intrinsic value $356.33 vs price $336.84 (+6%): Fairly valued.,day78_valuation.csv,fair_value,356.3321
+AAPL,Valuation,"Cross-checks: RI $38.13, DDM $30.91.",day78_valuation.csv,models_used,"DCF, RI, DDM"
 AAPL,Valuation,"Discount rates: WACC 8.3%, cost of equity 8.4% (adjusted beta 0.74, synthetic rating BBB).",day78_valuation.csv,wacc,0.0834
-AAPL,Valuation,"Reverse DCF: the price implies 14.2% a year growth for five years (then fading), vs 15.1% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.1423
+AAPL,Valuation,"Reverse DCF: the price implies 14.1% a year growth for five years (then fading), vs 15.1% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.1406
 AAPL,Risks and limits,The valuation models disagree widely (spread 91% of the DCF value): treat the intrinsic value as low confidence.,day78_valuation.csv,model_dispersion,0.9132
-AAPL,Bull case,Positive price trend and momentum: score 79/100.,day77_current_ratings.csv,technical,78.7879
+AAPL,Bull case,Positive price trend and momentum: score 77/100.,day77_current_ratings.csv,technical,77.2727
 AAPL,Bull case,Revenue growing 15% a year (TTM).,day76_fundamental_metrics.csv,revenue_growth,0.1506
 AAPL,Bull case,High return on equity: 142%.,day76_fundamental_metrics.csv,roe,1.4226
 AAPL,Bull case,Strong operating margin: 33%.,day76_fundamental_metrics.csv,operating_margin,0.3301
 AAPL,Risks and limits,Interest coverage unavailable: BBB credit spread assumed.,day78_valuation.csv,notes,interest coverage unavailable: BBB credit spread assumed
 AAPL,Risks and limits,"Residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies.",day78_valuation.csv,notes,"residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies"
-AAPL,Risks and limits,Market sensitivity: beta 0.61 — a 10% market fall has historically meant about 6% for this stock.,day77_current_ratings.csv,beta,0.6086
+AAPL,Risks and limits,Market sensitivity: beta 0.61 — a 10% market fall has historically meant about 6% for this stock.,day77_current_ratings.csv,beta,0.6104
 AAPL,Risks and limits,Fundamentals as of the filing dated 2026-11-03; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-11-03
 AAPL,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
 DUK,Thesis,Multi-factor rating: Neutral (IC-weighted score 48/100).,day77_current_ratings.csv,rating,Neutral
 DUK,Thesis,Strongest pillar: low volatility (score 100).,day77_current_ratings.csv,risk,100.0
 DUK,Thesis,"Weakest pillar: fundamentals (value, growth, quality, balance sheet) (score 29).",day77_current_ratings.csv,fundamental,28.7462
-DUK,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
+DUK,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
 DUK,Bear case,Weak fundamentals versus peers: score 29/100.,day77_current_ratings.csv,fundamental,28.7462
 DUK,Bull case,Well suited to the current macro regime: score 91/100.,day77_current_ratings.csv,economic,90.9091
 DUK,Bull case,Steadier than most peers (low volatility): score 100/100.,day77_current_ratings.csv,risk,100.0
 DUK,Bull case,Strong operating margin: 28%.,day76_fundamental_metrics.csv,operating_margin,0.277
 DUK,Risks and limits,Price or shares missing: not valued.,day78_valuation.csv,notes,price or shares missing: not valued
-DUK,Risks and limits,Market sensitivity: beta -0.16 — a 10% market fall has historically meant about -2% for this stock.,day77_current_ratings.csv,beta,-0.1635
+DUK,Risks and limits,Market sensitivity: beta -0.16 — a 10% market fall has historically meant about -2% for this stock.,day77_current_ratings.csv,beta,-0.1593
 DUK,Risks and limits,Fundamentals as of the filing dated 2026-05-05; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-05-05
 DUK,Risks and limits,Not available from Vittantra data: intrinsic value. No view is given on these.,—,missing,intrinsic value
 DUK,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
-XOM,Thesis,Multi-factor rating: Neutral (IC-weighted score 47/100).,day77_current_ratings.csv,rating,Neutral
+XOM,Thesis,Multi-factor rating: Neutral (IC-weighted score 48/100).,day77_current_ratings.csv,rating,Neutral
 XOM,Thesis,Strongest pillar: fit with the current macro regime (score 94).,day77_current_ratings.csv,economic,93.9394
 XOM,Thesis,Weakest pillar: the machine-learning return forecast (score 42).,day77_current_ratings.csv,quant,42.4242
-XOM,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-XOM,Valuation,"Discount rates: WACC 5.4%, cost of equity 5.4% (adjusted beta 0.08, synthetic rating BBB).",day78_valuation.csv,wacc,0.0543
-XOM,Bull case,Positive price trend and momentum: score 73/100.,day77_current_ratings.csv,technical,72.7273
+XOM,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+XOM,Valuation,"Discount rates: WACC 5.4%, cost of equity 5.4% (adjusted beta 0.08, synthetic rating BBB).",day78_valuation.csv,wacc,0.0541
+XOM,Bull case,Positive price trend and momentum: score 80/100.,day77_current_ratings.csv,technical,80.303
 XOM,Bull case,Well suited to the current macro regime: score 94/100.,day77_current_ratings.csv,economic,93.9394
 XOM,Risks and limits,Interest coverage unavailable: BBB credit spread assumed.,day78_valuation.csv,notes,interest coverage unavailable: BBB credit spread assumed
 XOM,Risks and limits,Free cash flow not positive: DCF not meaningful.,day78_valuation.csv,notes,free cash flow not positive: DCF not meaningful
 XOM,Risks and limits,Book equity or ROE unavailable: residual income not used.,day78_valuation.csv,notes,book equity or ROE unavailable: residual income not used
-XOM,Risks and limits,Market sensitivity: beta -0.37 — a 10% market fall has historically meant about -4% for this stock.,day77_current_ratings.csv,beta,-0.3734
+XOM,Risks and limits,Market sensitivity: beta -0.38 — a 10% market fall has historically meant about -4% for this stock.,day77_current_ratings.csv,beta,-0.3768
 XOM,Risks and limits,Fundamentals as of the filing dated 2026-11-02; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-11-02
 XOM,Risks and limits,"Not available from Vittantra data: intrinsic value, return on equity, revenue growth. No view is given on these.",—,missing,"intrinsic value, return on equity, revenue growth"
 XOM,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
 LLY,Thesis,Multi-factor rating: Neutral (IC-weighted score 46/100).,day77_current_ratings.csv,rating,Neutral
-LLY,Thesis,Strongest pillar: price trend and momentum (score 86).,day77_current_ratings.csv,technical,86.3636
+LLY,Thesis,Strongest pillar: price trend and momentum (score 85).,day77_current_ratings.csv,technical,84.8485
 LLY,Thesis,Weakest pillar: low volatility (score 21).,day77_current_ratings.csv,risk,21.2121
-LLY,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-LLY,Valuation,"RI intrinsic value $203.69 vs price $1,339.95 (-85%): Overvalued.",day78_valuation.csv,fair_value,203.685
-LLY,Valuation,Cross-checks: DDM $222.50.,day78_valuation.csv,models_used,"RI, DDM"
+LLY,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+LLY,Valuation,"RI intrinsic value $203.68 vs price $1,326.56 (-85%): Overvalued.",day78_valuation.csv,fair_value,203.675
+LLY,Valuation,Cross-checks: DDM $222.44.,day78_valuation.csv,models_used,"RI, DDM"
 LLY,Valuation,"Discount rates: WACC 7.3%, cost of equity 7.4% (adjusted beta 0.53, synthetic rating BBB).",day78_valuation.csv,wacc,0.0735
-LLY,Bear case,RI value is 85% below the price.,day78_valuation.csv,upside,-0.848
-LLY,Bull case,Positive price trend and momentum: score 86/100.,day77_current_ratings.csv,technical,86.3636
+LLY,Bear case,RI value is 85% below the price.,day78_valuation.csv,upside,-0.8465
+LLY,Bull case,Positive price trend and momentum: score 85/100.,day77_current_ratings.csv,technical,84.8485
 LLY,Bear case,More volatile than most peers: risk score 21/100.,day77_current_ratings.csv,risk,21.2121
 LLY,Bull case,Revenue growing 46% a year (TTM).,day76_fundamental_metrics.csv,revenue_growth,0.4551
 LLY,Bull case,High return on equity: 86%.,day76_fundamental_metrics.csv,roe,0.861
-LLY,Bear case,Expensive on earnings: P/E 46x.,day76_fundamental_metrics.csv,pe_ratio,45.7053
+LLY,Bear case,Expensive on earnings: P/E 45x.,day76_fundamental_metrics.csv,pe_ratio,45.2485
 LLY,Risks and limits,Interest coverage unavailable: BBB credit spread assumed.,day78_valuation.csv,notes,interest coverage unavailable: BBB credit spread assumed
 LLY,Risks and limits,Free cash flow not positive: DCF not meaningful.,day78_valuation.csv,notes,free cash flow not positive: DCF not meaningful
-LLY,Risks and limits,Market sensitivity: beta 0.29 — a 10% market fall has historically meant about 3% for this stock.,day77_current_ratings.csv,beta,0.291
+LLY,Risks and limits,Market sensitivity: beta 0.29 — a 10% market fall has historically meant about 3% for this stock.,day77_current_ratings.csv,beta,0.2947
 LLY,Risks and limits,Fundamentals as of the filing dated 2026-10-29; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-10-29
 LLY,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
 UNP,Thesis,Multi-factor rating: Neutral (IC-weighted score 44/100).,day77_current_ratings.csv,rating,Neutral
 UNP,Thesis,Strongest pillar: price trend and momentum (score 74).,day77_current_ratings.csv,technical,74.2424
 UNP,Thesis,Weakest pillar: the machine-learning return forecast (score 33).,day77_current_ratings.csv,quant,33.3333
-UNP,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-UNP,Valuation,DCF intrinsic value $374.11 vs price $291.13 (+29%): Undervalued.,day78_valuation.csv,fair_value,374.1127
-UNP,Valuation,"Cross-checks: RI $107.62, DDM $188.83.",day78_valuation.csv,models_used,"DCF, RI, DDM"
-UNP,Valuation,"Discount rates: WACC 7.1%, cost of equity 7.6% (adjusted beta 0.56, synthetic rating AA).",day78_valuation.csv,wacc,0.0712
-UNP,Valuation,"Reverse DCF: the price implies 3.7% a year growth for five years (then fading), vs 7.4% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.0372
-UNP,Bull case,DCF value is 29% above the price.,day78_valuation.csv,upside,0.285
+UNP,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+UNP,Valuation,DCF intrinsic value $374.54 vs price $288.80 (+30%): Undervalued.,day78_valuation.csv,fair_value,374.5352
+UNP,Valuation,"Cross-checks: RI $107.63, DDM $188.88.",day78_valuation.csv,models_used,"DCF, RI, DDM"
+UNP,Valuation,"Discount rates: WACC 7.1%, cost of equity 7.6% (adjusted beta 0.56, synthetic rating AA).",day78_valuation.csv,wacc,0.0711
+UNP,Valuation,"Reverse DCF: the price implies 3.6% a year growth for five years (then fading), vs 7.4% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.0359
+UNP,Bull case,DCF value is 30% above the price.,day78_valuation.csv,upside,0.2969
 UNP,Bull case,Positive price trend and momentum: score 74/100.,day77_current_ratings.csv,technical,74.2424
 UNP,Bull case,High return on equity: 39%.,day76_fundamental_metrics.csv,roe,0.3875
 UNP,Bull case,Strong operating margin: 40%.,day76_fundamental_metrics.csv,operating_margin,0.4008
 UNP,Risks and limits,"Residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies.",day78_valuation.csv,notes,"residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies"
-UNP,Risks and limits,Market sensitivity: beta 0.33 — a 10% market fall has historically meant about 3% for this stock.,day77_current_ratings.csv,beta,0.3335
+UNP,Risks and limits,Market sensitivity: beta 0.34 — a 10% market fall has historically meant about 3% for this stock.,day77_current_ratings.csv,beta,0.3364
 UNP,Risks and limits,Fundamentals as of the filing dated 2026-10-22; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-10-22
 UNP,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
 JNJ,Thesis,Multi-factor rating: Neutral (IC-weighted score 43/100).,day77_current_ratings.csv,rating,Neutral
 JNJ,Thesis,Strongest pillar: fit with the current macro regime (score 82).,day77_current_ratings.csv,economic,81.8182
 JNJ,Thesis,Weakest pillar: the machine-learning return forecast (score 39).,day77_current_ratings.csv,quant,39.3939
-JNJ,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-JNJ,Valuation,DCF intrinsic value $347.86 vs price $257.94 (+35%): Undervalued.,day78_valuation.csv,fair_value,347.8649
-JNJ,Valuation,"Cross-checks: RI $53.89, DDM $166.90.",day78_valuation.csv,models_used,"DCF, RI, DDM"
+JNJ,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+JNJ,Valuation,DCF intrinsic value $348.33 vs price $257.00 (+36%): Undervalued.,day78_valuation.csv,fair_value,348.3302
+JNJ,Valuation,"Cross-checks: RI $53.89, DDM $167.07.",day78_valuation.csv,models_used,"DCF, RI, DDM"
 JNJ,Valuation,"Discount rates: WACC 6.4%, cost of equity 6.5% (adjusted beta 0.32, synthetic rating BBB).",day78_valuation.csv,wacc,0.064
-JNJ,Valuation,"Reverse DCF: the price implies 3.1% a year growth for five years (then fading), vs 7.8% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.0306
-JNJ,Bull case,DCF value is 35% above the price.,day78_valuation.csv,upside,0.3486
-JNJ,Risks and limits,The valuation models disagree widely (spread 85% of the DCF value): treat the intrinsic value as low confidence.,day78_valuation.csv,model_dispersion,0.8451
+JNJ,Valuation,"Reverse DCF: the price implies 3.0% a year growth for five years (then fading), vs 7.8% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.0298
+JNJ,Bull case,DCF value is 36% above the price.,day78_valuation.csv,upside,0.3554
+JNJ,Risks and limits,The valuation models disagree widely (spread 85% of the DCF value): treat the intrinsic value as low confidence.,day78_valuation.csv,model_dispersion,0.8453
 JNJ,Bull case,Well suited to the current macro regime: score 82/100.,day77_current_ratings.csv,economic,81.8182
 JNJ,Bull case,Steadier than most peers (low volatility): score 73/100.,day77_current_ratings.csv,risk,72.7273
 JNJ,Bull case,High return on equity: 20%.,day76_fundamental_metrics.csv,roe,0.2002
 JNJ,Risks and limits,Interest coverage unavailable: BBB credit spread assumed.,day78_valuation.csv,notes,interest coverage unavailable: BBB credit spread assumed
 JNJ,Risks and limits,"Residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies.",day78_valuation.csv,notes,"residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies"
-JNJ,Risks and limits,Market sensitivity: beta -0.02 — a 10% market fall has historically meant about -0% for this stock.,day77_current_ratings.csv,beta,-0.0204
+JNJ,Risks and limits,Market sensitivity: beta -0.02 — a 10% market fall has historically meant about -0% for this stock.,day77_current_ratings.csv,beta,-0.0183
 JNJ,Risks and limits,Fundamentals as of the filing dated 2026-10-21; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-10-21
 JNJ,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
 AMT,Thesis,Multi-factor rating: Neutral (IC-weighted score 38/100).,day77_current_ratings.csv,rating,Neutral
 AMT,Thesis,Strongest pillar: fit with the current macro regime (score 76).,day77_current_ratings.csv,economic,75.7576
 AMT,Thesis,"Weakest pillar: fundamentals (value, growth, quality, balance sheet) (score 36).",day77_current_ratings.csv,fundamental,35.9736
-AMT,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-AMT,Valuation,DDM intrinsic value $208.30 vs price $196.72 (+6%): Fairly valued.,day78_valuation.csv,fair_value,208.2972
-AMT,Valuation,"Cross-checks: DCF $343.50, RI $21.26.",day78_valuation.csv,models_used,"DCF, RI, DDM"
+AMT,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+AMT,Valuation,DDM intrinsic value $208.39 vs price $195.86 (+6%): Fairly valued.,day78_valuation.csv,fair_value,208.393
+AMT,Valuation,"Cross-checks: DCF $344.18, RI $21.26.",day78_valuation.csv,models_used,"DCF, RI, DDM"
 AMT,Valuation,"Discount rates: WACC 6.1%, cost of equity 6.6% (adjusted beta 0.33, synthetic rating BBB).",day78_valuation.csv,wacc,0.0609
-AMT,Valuation,"Reverse DCF: the price implies -1.6% a year growth for five years (then fading), vs 5.3% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,-0.0157
-AMT,Bull case,Low expectations priced in: the price needs only -2% growth vs 5% recently.,day78_valuation.csv,implied_growth,-0.0157
-AMT,Risks and limits,The valuation models disagree widely (spread 155% of the DDM value): treat the intrinsic value as low confidence.,day78_valuation.csv,model_dispersion,1.547
+AMT,Valuation,"Reverse DCF: the price implies -1.6% a year growth for five years (then fading), vs 5.3% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,-0.0164
+AMT,Bull case,Low expectations priced in: the price needs only -2% growth vs 5% recently.,day78_valuation.csv,implied_growth,-0.0164
+AMT,Risks and limits,The valuation models disagree widely (spread 155% of the DDM value): treat the intrinsic value as low confidence.,day78_valuation.csv,model_dispersion,1.5496
 AMT,Bull case,Well suited to the current macro regime: score 76/100.,day77_current_ratings.csv,economic,75.7576
 AMT,Bull case,High return on equity: 91%.,day76_fundamental_metrics.csv,roe,0.906
 AMT,Bull case,Strong operating margin: 45%.,day76_fundamental_metrics.csv,operating_margin,0.4485
 AMT,Bear case,High leverage: debt/equity 10.7x.,day76_fundamental_metrics.csv,debt_to_equity,10.6861
 AMT,Risks and limits,REIT: professionals value REITs on FFO/AFFO; DCF on free cash flow is an approximation.,day78_valuation.csv,notes,REIT: professionals value REITs on FFO/AFFO; DCF on free cash flow is an approximation
-AMT,Risks and limits,Market sensitivity: beta -0.00 — a 10% market fall has historically meant about -0% for this stock.,day77_current_ratings.csv,beta,-0.0045
+AMT,Risks and limits,Market sensitivity: beta -0.00 — a 10% market fall has historically meant about -0% for this stock.,day77_current_ratings.csv,beta,-0.0017
 AMT,Risks and limits,Fundamentals as of the filing dated 2026-10-27; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-10-27
 AMT,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
 MCD,Thesis,Multi-factor rating: Underweight (IC-weighted score 38/100).,day77_current_ratings.csv,rating,Underweight
 MCD,Thesis,Strongest pillar: low volatility (score 82).,day77_current_ratings.csv,risk,81.8182
 MCD,Thesis,Weakest pillar: the machine-learning return forecast (score 27).,day77_current_ratings.csv,quant,27.2727
-MCD,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-MCD,Valuation,DCF intrinsic value $405.43 vs price $288.70 (+40%): Undervalued.,day78_valuation.csv,fair_value,405.4278
-MCD,Valuation,"Discount rates: WACC 6.3%, cost of equity 6.6% (adjusted beta 0.35, synthetic rating AA).",day78_valuation.csv,wacc,0.063
-MCD,Valuation,"Reverse DCF: the price implies 1.0% a year growth for five years (then fading), vs 5.8% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.0103
-MCD,Bull case,DCF value is 40% above the price.,day78_valuation.csv,upside,0.4043
+MCD,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+MCD,Valuation,DCF intrinsic value $406.54 vs price $288.52 (+41%): Undervalued.,day78_valuation.csv,fair_value,406.5443
+MCD,Valuation,"Discount rates: WACC 6.3%, cost of equity 6.6% (adjusted beta 0.35, synthetic rating AA).",day78_valuation.csv,wacc,0.0629
+MCD,Valuation,"Reverse DCF: the price implies 1.0% a year growth for five years (then fading), vs 5.8% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.0098
+MCD,Bull case,DCF value is 41% above the price.,day78_valuation.csv,upside,0.409
 MCD,Bear case,The machine-learning model ranks it near the bottom for the next 20 days: score 27/100.,day77_current_ratings.csv,quant,27.2727
 MCD,Bull case,Well suited to the current macro regime: score 73/100.,day77_current_ratings.csv,economic,72.7273
 MCD,Bull case,Steadier than most peers (low volatility): score 82/100.,day77_current_ratings.csv,risk,81.8182
 MCD,Bull case,Strong operating margin: 47%.,day76_fundamental_metrics.csv,operating_margin,0.4695
 MCD,Risks and limits,Book equity or ROE unavailable: residual income not used.,day78_valuation.csv,notes,book equity or ROE unavailable: residual income not used
-MCD,Risks and limits,Market sensitivity: beta 0.03 — a 10% market fall has historically meant about 0% for this stock.,day77_current_ratings.csv,beta,0.025
+MCD,Risks and limits,Market sensitivity: beta 0.03 — a 10% market fall has historically meant about 0% for this stock.,day77_current_ratings.csv,beta,0.0253
 MCD,Risks and limits,Fundamentals as of the filing dated 2026-11-06; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-11-06
 MCD,Risks and limits,Not available from Vittantra data: return on equity. No view is given on these.,—,missing,return on equity
 MCD,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
 PG,Thesis,Multi-factor rating: Underweight (IC-weighted score 36/100).,day77_current_ratings.csv,rating,Underweight
 PG,Thesis,Strongest pillar: low volatility (score 85).,day77_current_ratings.csv,risk,84.8485
 PG,Thesis,Weakest pillar: the machine-learning return forecast (score 24).,day77_current_ratings.csv,quant,24.2424
-PG,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-PG,Valuation,DCF intrinsic value $193.69 vs price $173.80 (+11%): Fairly valued.,day78_valuation.csv,fair_value,193.6897
+PG,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+PG,Valuation,DCF intrinsic value $193.82 vs price $172.56 (+12%): Fairly valued.,day78_valuation.csv,fair_value,193.8233
 PG,Valuation,"Cross-checks: RI $50.55, DDM $182.06.",day78_valuation.csv,models_used,"DCF, RI, DDM"
-PG,Valuation,"Discount rates: WACC 6.6%, cost of equity 6.8% (adjusted beta 0.39, synthetic rating AAA).",day78_valuation.csv,wacc,0.0658
-PG,Valuation,"Reverse DCF: the price implies 1.9% a year growth for five years (then fading), vs 3.5% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.0186
-PG,Bull case,Positive price trend and momentum: score 82/100.,day77_current_ratings.csv,technical,81.8182
+PG,Valuation,"Discount rates: WACC 6.6%, cost of equity 6.8% (adjusted beta 0.39, synthetic rating AAA).",day78_valuation.csv,wacc,0.0657
+PG,Valuation,"Reverse DCF: the price implies 1.7% a year growth for five years (then fading), vs 3.5% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.0174
+PG,Bull case,Positive price trend and momentum: score 83/100.,day77_current_ratings.csv,technical,83.3333
 PG,Bear case,The machine-learning model ranks it near the bottom for the next 20 days: score 24/100.,day77_current_ratings.csv,quant,24.2424
 PG,Bull case,Steadier than most peers (low volatility): score 85/100.,day77_current_ratings.csv,risk,84.8485
 PG,Bull case,High return on equity: 29%.,day76_fundamental_metrics.csv,roe,0.2944
 PG,Bull case,Very comfortable interest coverage: 22x.,day76_fundamental_metrics.csv,interest_coverage,21.959
 PG,Risks and limits,"Residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies.",day78_valuation.csv,notes,"residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies"
-PG,Risks and limits,Market sensitivity: beta 0.08 — a 10% market fall has historically meant about 1% for this stock.,day77_current_ratings.csv,beta,0.0819
+PG,Risks and limits,Market sensitivity: beta 0.09 — a 10% market fall has historically meant about 1% for this stock.,day77_current_ratings.csv,beta,0.0852
 PG,Risks and limits,Fundamentals as of the filing dated 2026-10-22; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-10-22
 PG,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
 JPM,Thesis,Multi-factor rating: Underweight (IC-weighted score 34/100).,day77_current_ratings.csv,rating,Underweight
 JPM,Thesis,Strongest pillar: low volatility (score 70).,day77_current_ratings.csv,risk,69.697
 JPM,Thesis,Weakest pillar: the machine-learning return forecast (score 9).,day77_current_ratings.csv,quant,9.0909
-JPM,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-JPM,Valuation,RI intrinsic value $203.37 vs price $308.19 (-34%): Overvalued.,day78_valuation.csv,fair_value,203.3749
-JPM,Valuation,Cross-checks: DDM $170.61.,day78_valuation.csv,models_used,"RI, DDM"
-JPM,Valuation,"Discount rates: WACC 8.6%, cost of equity 8.9% (adjusted beta 0.85, synthetic rating BBB).",day78_valuation.csv,wacc,0.0859
-JPM,Bear case,RI value is 34% below the price.,day78_valuation.csv,upside,-0.3401
-JPM,Bear case,Poor price trend and momentum: score 23/100.,day77_current_ratings.csv,technical,22.7273
+JPM,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+JPM,Valuation,RI intrinsic value $203.43 vs price $305.30 (-33%): Overvalued.,day78_valuation.csv,fair_value,203.4293
+JPM,Valuation,Cross-checks: DDM $170.80.,day78_valuation.csv,models_used,"RI, DDM"
+JPM,Valuation,"Discount rates: WACC 8.6%, cost of equity 8.9% (adjusted beta 0.85, synthetic rating BBB).",day78_valuation.csv,wacc,0.0858
+JPM,Bear case,RI value is 33% below the price.,day78_valuation.csv,upside,-0.3337
+JPM,Bear case,Poor price trend and momentum: score 20/100.,day77_current_ratings.csv,technical,19.697
 JPM,Bear case,The machine-learning model ranks it near the bottom for the next 20 days: score 9/100.,day77_current_ratings.csv,quant,9.0909
 JPM,Bull case,Revenue growing 13% a year (TTM).,day76_fundamental_metrics.csv,revenue_growth,0.1323
 JPM,Risks and limits,Interest coverage unavailable: BBB credit spread assumed.,day78_valuation.csv,notes,interest coverage unavailable: BBB credit spread assumed
 JPM,Risks and limits,"Financial company: DCF not used (debt is operating, not financing); residual income preferred.",day78_valuation.csv,notes,"financial company: DCF not used (debt is operating, not financing); residual income preferred"
-JPM,Risks and limits,Market sensitivity: beta 0.78 — a 10% market fall has historically meant about 8% for this stock.,day77_current_ratings.csv,beta,0.7786
+JPM,Risks and limits,Market sensitivity: beta 0.78 — a 10% market fall has historically meant about 8% for this stock.,day77_current_ratings.csv,beta,0.7799
 JPM,Risks and limits,Fundamentals as of the filing dated 2026-11-03; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-11-03
 JPM,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
 O,Thesis,Multi-factor rating: Underweight (IC-weighted score 34/100).,day77_current_ratings.csv,rating,Underweight
 O,Thesis,Strongest pillar: low volatility (score 97).,day77_current_ratings.csv,risk,96.9697
 O,Thesis,Weakest pillar: the machine-learning return forecast (score 21).,day77_current_ratings.csv,quant,21.2121
-O,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-O,Valuation,DDM intrinsic value $77.32 vs price $58.91 (+31%): Undervalued.,day78_valuation.csv,fair_value,77.3217
-O,Valuation,Cross-checks: RI $36.72.,day78_valuation.csv,models_used,"RI, DDM"
-O,Valuation,"Discount rates: WACC 6.5%, cost of equity 6.5% (adjusted beta 0.32, synthetic rating BBB).",day78_valuation.csv,wacc,0.0648
-O,Bull case,DDM value is 31% above the price.,day78_valuation.csv,upside,0.3125
+O,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+O,Valuation,DDM intrinsic value $77.06 vs price $57.68 (+34%): Undervalued.,day78_valuation.csv,fair_value,77.0598
+O,Valuation,Cross-checks: RI $36.70.,day78_valuation.csv,models_used,"RI, DDM"
+O,Valuation,"Discount rates: WACC 6.5%, cost of equity 6.5% (adjusted beta 0.33, synthetic rating BBB).",day78_valuation.csv,wacc,0.0649
+O,Bull case,DDM value is 34% above the price.,day78_valuation.csv,upside,0.336
 O,Bear case,The machine-learning model ranks it near the bottom for the next 20 days: score 21/100.,day77_current_ratings.csv,quant,21.2121
 O,Bull case,Well suited to the current macro regime: score 79/100.,day77_current_ratings.csv,economic,78.7879
 O,Bull case,Steadier than most peers (low volatility): score 97/100.,day77_current_ratings.csv,risk,96.9697
@@ -520,84 +519,84 @@ O,Bear case,Low return on equity: 4%.,day76_fundamental_metrics.csv,roe,0.0363
 O,Risks and limits,Interest coverage unavailable: BBB credit spread assumed.,day78_valuation.csv,notes,interest coverage unavailable: BBB credit spread assumed
 O,Risks and limits,Free cash flow not positive: DCF not meaningful.,day78_valuation.csv,notes,free cash flow not positive: DCF not meaningful
 O,Risks and limits,REIT: professionals value REITs on FFO/AFFO; DCF on free cash flow is an approximation.,day78_valuation.csv,notes,REIT: professionals value REITs on FFO/AFFO; DCF on free cash flow is an approximation
-O,Risks and limits,Market sensitivity: beta -0.02 — a 10% market fall has historically meant about -0% for this stock.,day77_current_ratings.csv,beta,-0.0157
+O,Risks and limits,Market sensitivity: beta -0.01 — a 10% market fall has historically meant about -0% for this stock.,day77_current_ratings.csv,beta,-0.0083
 O,Risks and limits,Fundamentals as of the filing dated 2026-11-03; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-11-03
 O,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
 LIN,Thesis,Multi-factor rating: Underweight (IC-weighted score 31/100).,day77_current_ratings.csv,rating,Underweight
 LIN,Thesis,Strongest pillar: low volatility (score 88).,day77_current_ratings.csv,risk,87.8788
 LIN,Thesis,Weakest pillar: the machine-learning return forecast (score 12).,day77_current_ratings.csv,quant,12.1212
-LIN,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-LIN,Valuation,DCF intrinsic value $303.40 vs price $506.04 (-40%): Overvalued.,day78_valuation.csv,fair_value,303.4029
-LIN,Valuation,"Cross-checks: RI $131.97, DDM $243.33.",day78_valuation.csv,models_used,"DCF, RI, DDM"
-LIN,Valuation,"Discount rates: WACC 6.8%, cost of equity 7.1% (adjusted beta 0.44, synthetic rating AAA).",day78_valuation.csv,wacc,0.0679
-LIN,Valuation,"Reverse DCF: the price implies 12.7% a year growth for five years (then fading), vs 5.0% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.1267
-LIN,Bear case,High expectations priced in: the market needs 13% growth vs 5% recently.,day78_valuation.csv,implied_growth,0.1267
-LIN,Bear case,DCF value is 40% below the price.,day78_valuation.csv,upside,-0.4004
+LIN,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+LIN,Valuation,DCF intrinsic value $303.14 vs price $499.37 (-39%): Overvalued.,day78_valuation.csv,fair_value,303.1436
+LIN,Valuation,"Cross-checks: RI $131.93, DDM $242.85.",day78_valuation.csv,models_used,"DCF, RI, DDM"
+LIN,Valuation,"Discount rates: WACC 6.8%, cost of equity 7.1% (adjusted beta 0.45, synthetic rating AAA).",day78_valuation.csv,wacc,0.0679
+LIN,Valuation,"Reverse DCF: the price implies 12.5% a year growth for five years (then fading), vs 5.0% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,0.1248
+LIN,Bear case,High expectations priced in: the market needs 12% growth vs 5% recently.,day78_valuation.csv,implied_growth,0.1248
+LIN,Bear case,DCF value is 39% below the price.,day78_valuation.csv,upside,-0.3929
 LIN,Bear case,The machine-learning model ranks it near the bottom for the next 20 days: score 12/100.,day77_current_ratings.csv,quant,12.1212
 LIN,Bull case,Steadier than most peers (low volatility): score 88/100.,day77_current_ratings.csv,risk,87.8788
 LIN,Bull case,Strong operating margin: 25%.,day76_fundamental_metrics.csv,operating_margin,0.2528
 LIN,Bull case,Very comfortable interest coverage: 36x.,day76_fundamental_metrics.csv,interest_coverage,35.5078
 LIN,Risks and limits,"Cyclical sector: growth capped at 5%, because recent growth mostly reflects commodity prices (professionals value cyclicals on mid-cycle earnings).",day78_valuation.csv,notes,"cyclical sector: growth capped at 5%, because recent growth mostly reflects commodity prices (professionals value cyclicals on mid-cycle earnings)"
 LIN,Risks and limits,"Residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies.",day78_valuation.csv,notes,"residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies"
-LIN,Risks and limits,Market sensitivity: beta 0.17 — a 10% market fall has historically meant about 2% for this stock.,day77_current_ratings.csv,beta,0.1665
+LIN,Risks and limits,Market sensitivity: beta 0.17 — a 10% market fall has historically meant about 2% for this stock.,day77_current_ratings.csv,beta,0.1724
 LIN,Risks and limits,Fundamentals as of the filing dated 2026-10-29; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-10-29
 LIN,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
-KO,Thesis,Multi-factor rating: Underweight (IC-weighted score 30/100).,day77_current_ratings.csv,rating,Underweight
+KO,Thesis,Multi-factor rating: Underweight (IC-weighted score 29/100).,day77_current_ratings.csv,rating,Underweight
 KO,Thesis,Strongest pillar: low volatility (score 91).,day77_current_ratings.csv,risk,90.9091
 KO,Thesis,Weakest pillar: the machine-learning return forecast (score 3).,day77_current_ratings.csv,quant,3.0303
-KO,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
-KO,Valuation,DCF intrinsic value $151.97 vs price $94.07 (+62%): Undervalued.,day78_valuation.csv,fair_value,151.9684
-KO,Valuation,"Cross-checks: RI $24.39, DDM $128.54.",day78_valuation.csv,models_used,"DCF, RI, DDM"
-KO,Valuation,"Discount rates: WACC 6.0%, cost of equity 6.2% (adjusted beta 0.25, synthetic rating AAA).",day78_valuation.csv,wacc,0.0601
-KO,Valuation,"Reverse DCF: the price implies -0.2% a year growth for five years (then fading), vs 7.1% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,-0.0021
-KO,Bull case,Low expectations priced in: the price needs only -0% growth vs 7% recently.,day78_valuation.csv,implied_growth,-0.0021
-KO,Bull case,DCF value is 62% above the price.,day78_valuation.csv,upside,0.6155
-KO,Risks and limits,The valuation models disagree widely (spread 84% of the DCF value): treat the intrinsic value as low confidence.,day78_valuation.csv,model_dispersion,0.8395
-KO,Bull case,Positive price trend and momentum: score 89/100.,day77_current_ratings.csv,technical,89.3939
+KO,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
+KO,Valuation,DCF intrinsic value $151.80 vs price $93.24 (+63%): Undervalued.,day78_valuation.csv,fair_value,151.7962
+KO,Valuation,"Cross-checks: RI $24.39, DDM $128.30.",day78_valuation.csv,models_used,"DCF, RI, DDM"
+KO,Valuation,"Discount rates: WACC 6.0%, cost of equity 6.2% (adjusted beta 0.25, synthetic rating AAA).",day78_valuation.csv,wacc,0.0602
+KO,Valuation,"Reverse DCF: the price implies -0.3% a year growth for five years (then fading), vs 7.1% assumed from recent revenue growth.",day78_valuation.csv,implied_growth,-0.0033
+KO,Bull case,Low expectations priced in: the price needs only -0% growth vs 7% recently.,day78_valuation.csv,implied_growth,-0.0033
+KO,Bull case,DCF value is 63% above the price.,day78_valuation.csv,upside,0.628
+KO,Risks and limits,The valuation models disagree widely (spread 84% of the DCF value): treat the intrinsic value as low confidence.,day78_valuation.csv,model_dispersion,0.8393
+KO,Bull case,Positive price trend and momentum: score 85/100.,day77_current_ratings.csv,technical,84.8485
 KO,Bear case,The machine-learning model ranks it near the bottom for the next 20 days: score 3/100.,day77_current_ratings.csv,quant,3.0303
 KO,Bull case,Well suited to the current macro regime: score 88/100.,day77_current_ratings.csv,economic,87.8788
 KO,Bull case,Steadier than most peers (low volatility): score 91/100.,day77_current_ratings.csv,risk,90.9091
 KO,Bull case,High return on equity: 43%.,day76_fundamental_metrics.csv,roe,0.4264
 KO,Bull case,Strong operating margin: 30%.,day76_fundamental_metrics.csv,operating_margin,0.3004
 KO,Risks and limits,"Residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies.",day78_valuation.csv,notes,"residual income well below DCF: RI assumes returns above the cost of equity fade within 10 years, so it is conservative for high-ROE or buyback-heavy companies"
-KO,Risks and limits,Market sensitivity: beta -0.13 — a 10% market fall has historically meant about -1% for this stock.,day77_current_ratings.csv,beta,-0.1291
+KO,Risks and limits,Market sensitivity: beta -0.12 — a 10% market fall has historically meant about -1% for this stock.,day77_current_ratings.csv,beta,-0.1239
 KO,Risks and limits,Fundamentals as of the filing dated 2026-10-28; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-10-28
 KO,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
 NEE,Thesis,Multi-factor rating: Underweight (IC-weighted score 27/100).,day77_current_ratings.csv,rating,Underweight
 NEE,Thesis,Strongest pillar: low volatility (score 76).,day77_current_ratings.csv,risk,75.7576
 NEE,Thesis,Weakest pillar: the machine-learning return forecast (score 18).,day77_current_ratings.csv,quant,18.1818
-NEE,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
+NEE,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
 NEE,Bear case,The machine-learning model ranks it near the bottom for the next 20 days: score 18/100.,day77_current_ratings.csv,quant,18.1818
 NEE,Bull case,Steadier than most peers (low volatility): score 76/100.,day77_current_ratings.csv,risk,75.7576
 NEE,Bull case,Strong operating margin: 32%.,day76_fundamental_metrics.csv,operating_margin,0.3178
 NEE,Risks and limits,Price or shares missing: not valued.,day78_valuation.csv,notes,price or shares missing: not valued
-NEE,Risks and limits,Market sensitivity: beta 0.20 — a 10% market fall has historically meant about 2% for this stock.,day77_current_ratings.csv,beta,0.2047
+NEE,Risks and limits,Market sensitivity: beta 0.21 — a 10% market fall has historically meant about 2% for this stock.,day77_current_ratings.csv,beta,0.209
 NEE,Risks and limits,Fundamentals as of the filing dated 2026-04-23; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-04-23
 NEE,Risks and limits,Not available from Vittantra data: intrinsic value. No view is given on these.,—,missing,intrinsic value
 NEE,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
-SO,Thesis,Multi-factor rating: Underweight (IC-weighted score 22/100).,day77_current_ratings.csv,rating,Underweight
+SO,Thesis,Multi-factor rating: Underweight (IC-weighted score 23/100).,day77_current_ratings.csv,rating,Underweight
 SO,Thesis,Strongest pillar: low volatility (score 94).,day77_current_ratings.csv,risk,93.9394
 SO,Thesis,Weakest pillar: the machine-learning return forecast (score 15).,day77_current_ratings.csv,quant,15.1515
-SO,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
+SO,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
 SO,Bear case,Weak fundamentals versus peers: score 25/100.,day77_current_ratings.csv,fundamental,25.1916
 SO,Bear case,The machine-learning model ranks it near the bottom for the next 20 days: score 15/100.,day77_current_ratings.csv,quant,15.1515
 SO,Bull case,Well suited to the current macro regime: score 85/100.,day77_current_ratings.csv,economic,84.8485
 SO,Bull case,Steadier than most peers (low volatility): score 94/100.,day77_current_ratings.csv,risk,93.9394
 SO,Risks and limits,Price or shares missing: not valued.,day78_valuation.csv,notes,price or shares missing: not valued
-SO,Risks and limits,Market sensitivity: beta -0.10 — a 10% market fall has historically meant about -1% for this stock.,day77_current_ratings.csv,beta,-0.0998
+SO,Risks and limits,Market sensitivity: beta -0.10 — a 10% market fall has historically meant about -1% for this stock.,day77_current_ratings.csv,beta,-0.0961
 SO,Risks and limits,Fundamentals as of the filing dated 2026-04-30; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-04-30
 SO,Risks and limits,Not available from Vittantra data: intrinsic value. No view is given on these.,—,missing,intrinsic value
 SO,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
 PLD,Thesis,Multi-factor rating: Underweight (IC-weighted score 22/100).,day77_current_ratings.csv,rating,Underweight
 PLD,Thesis,Strongest pillar: low volatility (score 79).,day77_current_ratings.csv,risk,78.7879
 PLD,Thesis,Weakest pillar: the machine-learning return forecast (score 6).,day77_current_ratings.csv,quant,6.0606
-PLD,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1192
+PLD,Thesis,"The rating weights pillars by past predictive power; statistically meaningful so far: fundamental (IC 0.12, t 2.5), quant (IC 0.10, t 2.8).",day77_ic_summary.csv,mean_ic,0.1191
 PLD,Bear case,Poor price trend and momentum: score 23/100.,day77_current_ratings.csv,technical,22.7273
 PLD,Bear case,The machine-learning model ranks it near the bottom for the next 20 days: score 6/100.,day77_current_ratings.csv,quant,6.0606
 PLD,Bull case,Steadier than most peers (low volatility): score 79/100.,day77_current_ratings.csv,risk,78.7879
 PLD,Bull case,Strong operating margin: 52%.,day76_fundamental_metrics.csv,operating_margin,0.5242
 PLD,Risks and limits,Price or shares missing: not valued.,day78_valuation.csv,notes,price or shares missing: not valued
-PLD,Risks and limits,Market sensitivity: beta 0.48 — a 10% market fall has historically meant about 5% for this stock.,day77_current_ratings.csv,beta,0.477
+PLD,Risks and limits,Market sensitivity: beta 0.48 — a 10% market fall has historically meant about 5% for this stock.,day77_current_ratings.csv,beta,0.4812
 PLD,Risks and limits,Fundamentals as of the filing dated 2026-04-30; later news is not reflected.,day76_fundamental_metrics.csv,latest_filing_date,2026-04-30
 PLD,Risks and limits,Not available from Vittantra data: intrinsic value. No view is given on these.,—,missing,intrinsic value
 PLD,Risks and limits,Macro regime at rating time: risk-off. A regime change shifts the economic pillar.,day77_current_ratings.csv,regime,risk_off
