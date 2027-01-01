@@ -289,6 +289,41 @@ def tip(label: str) -> Optional[str]:
     return None
 
 
+# Readable headers for raw column names (snake_case or all-lowercase) shown in tables.
+_WORDS = {"pct": "%", "bp": "bp", "id": "ID", "spy": "S&P 500", "usd": "USD", "inr": "INR", "es99": "ES 99%",
+          "var99": "VaR 99%", "var95": "VaR 95%", "es95": "ES 95%", "1d": "1-day", "10d": "10-day", "yoy": "y/y",
+          "pnl": "P&L", "ic": "IC", "etf": "ETF", "gdp": "GDP", "cpi": "CPI", "fx": "FX", "ytd": "YTD", "vol": "vol",
+          "ttm": "TTM", "eps": "EPS", "pe": "P/E", "ev": "EV", "ebitda": "EBITDA", "fcf": "FCF", "irr": "IRR",
+          "moic": "MOIC", "xp": "XP", "api": "API", "sec": "SEC", "fred": "FRED", "ai": "AI"}
+_LABELS = {"beta_spy": "Beta to S&P 500", "volatility_annual": "Volatility (annual)", "scenario_pnl": "Scenario P&L",
+           "largest_risk_share": "Largest risk share", "carry_to_vol": "Carry / volatility",
+           "carry_long_pair_pct": "Carry, long the pair (%)", "year_ago": "A year ago", "as_of_date": "As of",
+           "as_of": "As of", "rates_as_of": "Rates as of", "sample_price": "Sample price", "series_id": "Series"}
+
+
+def pretty_label(column: str) -> str:
+    """'modeled_risk_contribution' → 'Modeled risk contribution'; 'var99_1d_parametric' → 'VaR 99% 1-day (parametric)'."""
+    if column in _LABELS:
+        return _LABELS[column]
+    parts = [w for w in column.split("_") if w]
+    if parts and parts[0].startswith("day") and parts[0][3:].isdigit():
+        parts = parts[1:]                                      # 'day66_risk_budget_status' → 'Risk budget status'
+    if parts and parts[-1] in ("parametric", "historical"):
+        tail = f" ({parts.pop()})"
+    else:
+        tail = ""
+    words = [_WORDS.get(w.lower(), w) for w in parts]
+    if not words:
+        return column
+    first = words[0] if words[0] != words[0].lower() else words[0].capitalize()
+    return " ".join([first] + words[1:]).replace(" %", " (%)") + tail
+
+
+def _is_raw(column) -> bool:
+    c = str(column)
+    return bool(c) and c == c.lower() and c.replace("_", "").isalnum() and any(ch.isalpha() for ch in c)
+
+
 def _column_help(data, column_config):
     columns = list(data.columns) if isinstance(data, pd.DataFrame) else \
         list(data.data.columns) if hasattr(data, "data") and isinstance(getattr(data, "data"), pd.DataFrame) else []
@@ -296,15 +331,60 @@ def _column_help(data, column_config):
         return column_config
     config = dict(column_config or {})
     for column in columns:
+        if column in config and (config[column] is None or isinstance(config[column], str)):
+            continue                                           # hidden, or the page chose its own label
         text = tip(str(column))
-        if not text:
+        label = pretty_label(str(column)) if _is_raw(column) else None
+        if not text and not label:
             continue
-        current = config.get(column)
-        if current is None:
-            config[column] = st.column_config.Column(help=text)
-        elif isinstance(current, dict) and not current.get("help"):
-            config[column] = {**current, "help": text}
+        current = dict(config.get(column) or {})
+        if text and not current.get("help"):
+            current["help"] = text
+        if label and not current.get("label"):
+            current["label"] = label
+        config[column] = current if column in config else st.column_config.Column(**{k: v for k, v in current.items()
+                                                                                     if k in ("help", "label")})
     return config
+
+
+def _pretty_figure(fig) -> None:
+    """Readable axis, legend and colour-bar titles when a chart was built straight from raw column names."""
+    layout = getattr(fig, "layout", None)
+    if layout is None:
+        return
+    for name in dir(layout):
+        if name.startswith(("xaxis", "yaxis")):
+            axis = getattr(layout, name, None)
+            text = getattr(getattr(axis, "title", None), "text", None)
+            if text and _is_raw(text):
+                axis.title.text = pretty_label(text)
+    legend_title = getattr(getattr(getattr(layout, "legend", None), "title", None), "text", None)
+    if legend_title and _is_raw(legend_title):
+        layout.legend.title.text = pretty_label(legend_title)
+    import re
+    for trace in getattr(fig, "data", []) or []:
+        ht = getattr(trace, "hovertemplate", None)
+        if isinstance(ht, str) and "=" in ht:
+            trace.hovertemplate = re.sub(r"(?<![%{\w])([a-z][a-z0-9_]*)=",
+                                         lambda m: (pretty_label(m.group(1)) if _is_raw(m.group(1)) else m.group(1))
+                                         + "=", ht)
+    coloraxis = getattr(layout, "coloraxis", None)
+    cb = getattr(getattr(getattr(coloraxis, "colorbar", None), "title", None), "text", None)
+    if cb and _is_raw(cb):
+        coloraxis.colorbar.title.text = pretty_label(cb)
+
+
+def _dash_empty_text(data):
+    """Empty cells in text columns show '—' instead of 'None' (numeric columns keep Streamlit's own blank)."""
+    if not isinstance(data, pd.DataFrame):
+        return data
+    text_cols = [c for c in data.columns
+                 if (data[c].dtype == object or pd.api.types.is_string_dtype(data[c].dtype)) and data[c].isna().any()]
+    if not text_cols:
+        return data
+    out = data.copy()
+    out[text_cols] = out[text_cols].fillna("—")
+    return out
 
 
 _installed = False
@@ -329,10 +409,28 @@ def install() -> None:
             kwargs["column_config"] = _column_help(data, kwargs.get("column_config"))
         except Exception:
             pass                       # tooltips must never break a page
+        try:
+            data = _dash_empty_text(data)
+        except Exception:
+            pass
         return original_dataframe(self, data, *args, **kwargs)
 
+    original_plotly = DeltaGenerator.plotly_chart
+
+    def plotly_chart(self, figure_or_data=None, *args, **kwargs):
+        try:
+            _pretty_figure(figure_or_data)
+        except Exception:
+            pass                       # labels must never break a chart
+        return original_plotly(self, figure_or_data, *args, **kwargs)
+
     DeltaGenerator.metric, DeltaGenerator.dataframe = metric, dataframe
+    DeltaGenerator.plotly_chart = plotly_chart
+    st.plotly_chart = lambda *a, **k: plotly_chart(main_dg(), *a, **k)
     main = st._main
+
+    def main_dg():
+        return main
     st.metric = lambda *a, **k: metric(main, *a, **k)
     st.dataframe = lambda *a, **k: dataframe(main, *a, **k)
     _installed = True

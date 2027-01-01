@@ -167,6 +167,7 @@ def css() -> str:
     .vt-lede {{ color: {vt.MUTED}; font-size: 1.02rem; max-width: 60rem; margin: 0.2rem 0 1rem 0; }}
     .vt-up {{ color: {vt.POSITIVE}; }}
     .vt-down {{ color: {vt.NEGATIVE}; }}
+    .vt-card.vt-desk-card {{ min-height: 205px; }}                 /* Home workspaces: equal heights, aligned buttons */
     /* Phones: clear the header bar, wrap the top bar, tighten the tape and large numbers. */
     @media (max-width: 640px) {{
         .block-container {{ padding-top: 3.9rem !important; padding-left: 0.9rem !important;
@@ -175,6 +176,7 @@ def css() -> str:
         .vt-topbar-time {{ margin-left: 0; flex-basis: 100%; font-size: 0.68rem; }}
         .vt-tape {{ font-size: 0.72rem; gap: 0.15rem 0.9rem; }}
         .vt-lede {{ font-size: 0.95rem; }}
+        .vt-card.vt-desk-card {{ min-height: 0; }}
         h2 {{ font-size: 1.6rem !important; }}
         h3 {{ font-size: 1.35rem !important; }}
         [data-testid="stMetricValue"] {{ font-size: 1.55rem !important; }}

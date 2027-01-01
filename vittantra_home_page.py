@@ -16,19 +16,27 @@ import streamlit as st
 BASE_DIR = Path(__file__).resolve().parent
 
 DESKS = [
-    ("Investment Analyst", "Markets",
-     "Every asset class, the economic dashboard, what moved each market and the headlines behind it."),
+    ("Agent Desk", "Agent Desk",
+     "Seven AI analysts draft the morning note, research, portfolio, risk and trade work — every number cited; "
+     "you review and decide."),
+    ("Markets & Economy", "Markets",
+     "Every asset class, US, India and world markets, the economy with recession and inflation signals, and the "
+     "headlines behind each move."),
     ("Equity Research", "Research",
      "SEC point-in-time fundamentals, five-pillar ratings, DCF / residual income / DDM valuation and "
      "evidence-linked research notes."),
+    ("Trading Desk", "Trading Desk",
+     "Rule-based setups on live prices with stops, targets and sizing, an honest backtest after costs and a paper "
+     "blotter — nothing executed."),
     ("Portfolio Management", "Portfolio Manager",
      "Signal → expected alpha → optimizer within a tracking-error budget, Brinson attribution and what-if."),
     ("Portfolio Risk", "Risk Intelligence",
      "VaR and stress tests, Euler risk budgets, governance, remediation and dual-approval workflow."),
-    ("Advisory", "Advisory",
-     "Risk questionnaire and IPS, capital market assumptions, suitability checks and Monte Carlo goal plans."),
     ("Private Equity / VC", "Academy",
      "A small fund's analyst desk: deal screening, term sheets and waterfalls, LBOs, fund math and mock interviews."),
+    ("Tools Lab", "Tools Lab",
+     "SQL, Python, Excel and financial modelling practised on real data and graded automatically — incl. IFRS vs "
+     "US GAAP."),
 ]
 
 TOUR = [
@@ -38,7 +46,8 @@ TOUR = [
     ("Research", "Open Research → Multi-factor ratings: which pillars actually predict returns (IC)."),
     ("Research", "Then Valuation & reports: pick a stock and read its evidence-linked note and reverse DCF."),
     ("Portfolio Manager", "See the ratings turned into a model portfolio, its attribution, and run a what-if crash."),
-    ("Advisory", "Fill in the client questionnaire and watch the allocation, suitability and goal odds update."),
+    ("Agent Desk", "Read the Investment Analyst agent's morning note — US and world markets, every number cited."),
+    ("Tools Lab", "Try the SQL sandbox: query 4,000+ companies and get your answer graded."),
     ("Copilot", "Ask the copilot anything — it answers only from Vittantra's data, with citations."),
     ("Academy", "Finally, do the job: the Work Desk gives you each role's daily task and a CFA Level II item set."),
 ]
@@ -78,12 +87,12 @@ def _highlights() -> list:
         items.append(("Model portfolio", f"IR {s['information_ratio']:.2f}",
                       f"{s['expected_active_return']:+.1%} expected active return at {s['tracking_error']:.1%} "
                       "tracking error"))
-    moves = _load("day76d_factor_moves.csv")
-    if not moves.empty:
-        r = moves[(moves["factor"] == "interest_rates") & (moves["window"] == "1 month")]
-        if len(r):
-            items.append(("10Y Treasury, 1 month", f"{r['move'].iloc[0] * 100:+.0f} bp",
-                          "rate move feeding every bond and equity valuation"))
+    curve = _load("day76c_yield_curve.csv")
+    if not curve.empty and "10Y" in set(curve["maturity"]):
+        r = curve.set_index("maturity").loc["10Y"]
+        items.append(("10Y Treasury", f"{r['yield_pct']:.2f}%",
+                      f"{r['change_1m_bp']:+.0f} bp over a month, {r['change_1y_bp']:+.0f} bp over a year — the rate "
+                      "feeding every bond and equity valuation"))
     return items
 
 
@@ -156,11 +165,11 @@ def render_home() -> None:
                             unsafe_allow_html=True)
 
     st.markdown('<div class="vt-section">Workspaces</div>', unsafe_allow_html=True)
-    for start in range(0, len(DESKS), 3):
-        cols = st.columns(3)
-        for col, (desk, page, text) in zip(cols, DESKS[start:start + 3]):
+    for start in range(0, len(DESKS), 4):
+        cols = st.columns(4)
+        for col, (desk, page, text) in zip(cols, DESKS[start:start + 4]):
             with col:
-                st.markdown(f'<div class="vt-card"><div class="vt-card-title">{desk}</div>'
+                st.markdown(f'<div class="vt-card vt-desk-card"><div class="vt-card-title">{desk}</div>'
                             f'<div class="vt-card-text">{text}</div></div>', unsafe_allow_html=True)
                 st.button("Open", key=f"desk-{desk}", on_click=_go, args=(page,), width="stretch")
 

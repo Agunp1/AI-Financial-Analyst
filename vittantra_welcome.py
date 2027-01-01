@@ -219,9 +219,10 @@ def render_visitor_welcome() -> None:
             st.markdown(f"## {greeting()}, welcome to Vittantra")
             st.markdown("An investment research and portfolio platform on live public data, built to practise the "
                         "real work of each desk:")
-            st.markdown("- **Markets and economy** — US and India, refreshed through the day\n"
+            st.markdown("- **Markets and economy** — US, India and the world, refreshed through the day\n"
                         "- **Research** — a valuation note on any US company in seconds\n"
                         "- **Agents** — seven AI analysts draft the work; you review and decide\n"
+                        "- **Tools** — SQL, Python, Excel and modelling practice on real data, graded\n"
                         "- **Training** — daily desk tasks and CFA Level II practice, with a record of your work")
             st.caption("Explore freely. Sign in to save your work.")
         with right:

@@ -166,12 +166,10 @@ def try_sign_in(name: str, password: str) -> Optional[str]:
 
 def sign_in_form(where: str) -> None:
     """Username + password sign-in and account creation (used in the sidebar and on the Home welcome card)."""
-    owner_hint = sorted(owner_usernames() - {"owner"})
     sign_in, create = st.tabs(["Sign in", "Create account"])
     with sign_in:
         with st.form(f"vt-sign-in-form-{where}", border=False):
-            name = st.text_input("Username", key=f"vt-username-{where}",
-                                 placeholder=owner_hint[0] if owner_hint else "your username")
+            name = st.text_input("Username", key=f"vt-username-{where}", placeholder="your username")
             password = st.text_input("Password", type="password", key=f"vt-password-{where}")
             submitted = st.form_submit_button("Sign in", type="primary", width="stretch")
         if submitted and not _too_many_attempts():
