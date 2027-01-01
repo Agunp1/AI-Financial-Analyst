@@ -267,7 +267,7 @@ def render_research() -> None:
     universe = st.radio(
         "View",
         ["Research universe (33 stocks)", "All US-listed stocks", "Multi-factor ratings", "Valuation & reports"],
-        horizontal=True,
+        horizontal=True, key="research-view",
     )
     if universe == "Multi-factor ratings":
         render_ratings()

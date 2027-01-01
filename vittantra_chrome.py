@@ -18,15 +18,14 @@ BASE_DIR = Path(__file__).resolve().parent
 
 NAV_GROUPS: List[Tuple[str, List[str]]] = [
     ("Overview", ["Home", "My Portfolio"]),
-    ("Agents", ["Agent Desk"]),
-    ("Research & Markets", ["Markets", "Economy", "Research", "Trading Desk"]),
+    ("Assistants", ["Agent Desk", "Copilot"]),
+    ("Markets & Research", ["Markets", "Economy", "Research", "Trading Desk"]),
     ("Portfolio & Risk", ["Portfolio Manager", "Command Center", "Risk Intelligence", "Portfolio", "Governance",
-                          "Remediation"]),
-    ("Clients", ["Advisory"]),
-    ("Tools", ["Copilot", "AI Analyst"]),
+                          "Remediation", "AI Analyst", "Advisory"]),
     ("Learn", ["Guide", "Money Basics", "Tools Lab", "Job Tracker", "Academy"]),
     ("System", ["System"]),
 ]
+ALWAYS_OPEN = {"Overview", "System"}         # short areas shown without folding
 
 TICKER: List[Tuple[str, str, str]] = [            # symbol, label, kind
     ("SPY", "S&P 500", "pct"), ("QQQ", "Nasdaq 100", "pct"), ("IWM", "Russell 2000", "pct"),
@@ -61,24 +60,38 @@ def close_menu_on_phone() -> None:
 
 
 def render_nav(labels: Dict[str, str]) -> str:
-    """Market switch and grouped navigation in the sidebar; returns the current page."""
+    """Search, market switch, role focus and the menu (six areas; only the current one unfolded)."""
     import vittantra_market
+    import vittantra_search
     st.session_state.setdefault("nav", "Home")
     st.markdown('<div class="vt-brand">VITTANTRA</div>', unsafe_allow_html=True)
+    vittantra_search.search_box(labels)
     vittantra_market.render_switch()
     allowed = vittantra_market.allowed_pages()
     if allowed is not None and st.session_state["nav"] not in allowed:
         st.session_state["nav"] = "Markets"
+    vittantra_search.focus_picker()
+    focus = vittantra_search.focus_pages(st.session_state.get(vittantra_search.FOCUS_KEY))
     current = st.session_state["nav"]
+    if focus is not None and current not in focus:
+        focus = focus + [current]
     for section, pages in NAV_GROUPS:
-        pages = [p for p in pages if allowed is None or p in allowed]
+        pages = [p for p in pages if (allowed is None or p in allowed) and (focus is None or p in focus)]
         if not pages:
             continue
-        st.markdown(f'<div class="vt-nav-section">{section}</div>', unsafe_allow_html=True)
-        for page in pages:
-            st.button(labels.get(page, page), key=f"nav-{page}", on_click=_go, args=(page,), width="stretch",
-                      type="primary" if page == current else "tertiary")
+        if focus is not None or section in ALWAYS_OPEN:
+            st.markdown(f'<div class="vt-nav-section">{section}</div>', unsafe_allow_html=True)
+            _nav_buttons(pages, labels, current)
+        else:
+            with st.expander(section, expanded=current in pages):
+                _nav_buttons(pages, labels, current)
     return current
+
+
+def _nav_buttons(pages, labels, current) -> None:
+    for page in pages:
+        st.button(labels.get(page, page), key=f"nav-{page}", on_click=_go, args=(page,), width="stretch",
+                  type="primary" if page == current else "tertiary")
 
 
 def _quote(row, kind: str) -> Tuple[str, str]:
@@ -167,7 +180,15 @@ def css() -> str:
     .vt-lede {{ color: {vt.MUTED}; font-size: 1.02rem; max-width: 60rem; margin: 0.2rem 0 1rem 0; }}
     .vt-up {{ color: {vt.POSITIVE}; }}
     .vt-down {{ color: {vt.NEGATIVE}; }}
-    .vt-card.vt-desk-card {{ min-height: 205px; }}                 /* Home workspaces: equal heights, aligned buttons */
+    .vt-card.vt-desk-card {{ min-height: 205px; }}
+    /* Sidebar menu areas: folded sections that look like the section labels */
+    section[data-testid="stSidebar"] [data-testid="stExpander"] details {{ border: none !important;
+        background: transparent !important; box-shadow: none !important; }}
+    section[data-testid="stSidebar"] [data-testid="stExpander"] summary {{ padding: 0.35rem 0.35rem !important; }}
+    section[data-testid="stSidebar"] [data-testid="stExpander"] summary p {{ text-transform: uppercase;
+        letter-spacing: 0.14em; font-size: 0.7rem !important; color: {vt.MUTED}; }}
+    section[data-testid="stSidebar"] [data-testid="stExpander"] [data-testid="stExpanderDetails"] {{
+        padding: 0 0 0.3rem 0 !important; }}                 /* Home workspaces: equal heights, aligned buttons */
     /* Phones: clear the header bar, wrap the top bar, tighten the tape and large numbers. */
     @media (max-width: 640px) {{
         .block-container {{ padding-top: 3.9rem !important; padding-left: 0.9rem !important;
