@@ -139,9 +139,10 @@ outputs plus a `dayNN_validation_summary.csv`. Key chain:
 - Claude must never approve risk decisions for the owner; the owner clicks Approve in the app.
 - Never ask for or handle secrets in chat; they live in Streamlit Secrets and GitHub repo secrets.
 - Career use: resume/LinkedIn wording lives in `CAREER_KIT.md` section 7; keep its numbers accurate.
-- Owner applies for **US roles** (investment/research/equity analyst, portfolio construction/management,
-  portfolio/risk analyst, trader) and keeps PE/VC (works at a small VC fund); the advisor desk is not in their plan. India is for a working grip of the Indian market. Prioritise US depth;
-  keep India lighter (markets, economy, trading) and always separate.
+- Owner applies for roles **worldwide** (investment/research/equity analyst, portfolio construction/management,
+  portfolio/risk analyst, trader) and keeps PE/VC (works at a small VC fund); the advisor desk is not in their plan.
+  Tools and skills must be globally relevant (IFRS as well as US GAAP; global markets and economies). The US and
+  India views exist and stay separate; a World view is planned. Vittantra is also for everyone (levels).
 
 ## Conventions
 
