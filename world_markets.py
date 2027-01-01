@@ -63,7 +63,7 @@ MARKETS: List[tuple] = [
     ("^NSEI", "Nifty 50", "Asia-Pacific", "India", "Index", "INR", "INDA"),
     ("^AXJO", "S&P/ASX 200", "Asia-Pacific", "Australia", "Index", "AUD", "EWA"),
     ("^STI", "Straits Times", "Asia-Pacific", "Singapore", "Index", "SGD", "EWS"),
-    ("^TASI.SR", "Tadawul All Share", "Middle East & Africa", "Saudi Arabia", "Index", "SAR", "KSA"),
+    ("KSA", "MSCI Saudi Arabia (ETF)", "Middle East & Africa", "Saudi Arabia", "Country ETF", "USD", ""),
     ("UAE", "MSCI UAE (ETF)", "Middle East & Africa", "United Arab Emirates", "Country ETF", "USD", ""),
     ("^J203.JO", "FTSE/JSE All Share", "Middle East & Africa", "South Africa", "Index", "ZAR", "EZA"),
 ]
