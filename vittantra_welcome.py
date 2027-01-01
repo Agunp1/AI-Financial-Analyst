@@ -184,7 +184,12 @@ def _checklist_panel(user: str) -> None:
                               args=(item["id"], bool(item.get("training"))), width="stretch", type="primary")
             if item["id"] == dc.MARKET_CHECK and (level == "new" or lv.simple_on()):
                 import vittantra_market
-                plain = (lv.india_lines() if vittantra_market.current() == "India" else lv.market_lines())
+                m = vittantra_market.current()
+                if m == "World":
+                    from vittantra_world_page import world_lines
+                    plain = world_lines()
+                else:
+                    plain = lv.india_lines() if m == "India" else lv.market_lines()
                 if plain:
                     st.markdown("  \n".join(f"· {line}" for line in plain))
                     st.caption("Plain-English summary of Vittantra's latest data. Prices ~15 min delayed; economic "
@@ -259,6 +264,16 @@ def render_welcome() -> None:
         training_active = False
     if not training_active:                       # while training runs its steps are in the checklist above
         vittantra_coach.home_card(st.session_state.get("vt_labels", {}))
+
+
+def render_checklist_compact() -> None:
+    """Today's checklist on the India and World Home pages, so the daily routine is there in every view."""
+    user = cloud.current_user() if cloud.cloud_mode() else ("owner" if cloud.is_owner() else None)
+    if not user:
+        return
+    with st.container(border=True):
+        st.markdown(f"**{greeting()}, {display_name(user)}**")
+        _checklist_panel(user)
 
 
 def briefing_has_portfolio(user: str) -> bool:
