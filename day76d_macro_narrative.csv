@@ -1,7 +1,7 @@
 asset_class,symbol,story
 Equity,SPY,"S&P 500 ETF -1.7% over 1 month: us dollar -1.0%, credit spreads -0.6%; unexplained -0.2% (macro factors explain 55% of daily moves)."
 Equity,EFA,"Developed ex-US ETF -1.2% over 1 month: us dollar -2.7%, equity market -1.2%, inflation expectations -0.1%; unexplained +2.7% (macro factors explain 80% of daily moves)."
-Equity,EEM,"Emerging Markets ETF -5.2% over 1 month: equity market -2.5%, us dollar -1.0%, oil +0.2%; unexplained -1.9% (macro factors explain 69% of daily moves)."
+Equity,EEM,"Emerging Markets ETF -5.2% over 1 month: equity market -2.5%, us dollar -1.0%, oil +0.1%; unexplained -1.9% (macro factors explain 68% of daily moves)."
 Fixed Income,TLT,20+Y Treasury ETF -2.2% over 1 month: us dollar +0.4%; unexplained -2.5% (macro factors explain 81% of daily moves).
 Fixed Income,IEF,7-10Y Treasury ETF -0.6% over 1 month: no large macro effect; unexplained -0.6% (macro factors explain 91% of daily moves).
 Fixed Income,TIP,TIPS ETF -0.8% over 1 month: inflation expectations +0.1%; unexplained -0.9% (macro factors explain 85% of daily moves).
@@ -9,15 +9,15 @@ Fixed Income,LQD,IG Corporate Bond ETF -0.8% over 1 month: equity market -0.1%; 
 Fixed Income,HYG,"High Yield Corporate ETF -0.3% over 1 month: us dollar -0.2%, equity market -0.2%; unexplained +0.2% (macro factors explain 76% of daily moves)."
 FX,EURUSD=X,"Euro / US dollar -2.6% over 1 month: oil +0.2%, equity market +0.1%, us dollar -0.1%; unexplained -2.9% (macro factors explain 7% of daily moves)."
 FX,USDJPY=X,US dollar / Japanese yen +1.8% over 1 month: no large macro effect; unexplained +1.9% (macro factors explain 2% of daily moves).
-Commodity,GC=F,"Gold -0.9% over 1 month: us dollar -4.3%, equity market -0.4%, credit spreads -0.3%; unexplained +4.2% (macro factors explain 22% of daily moves)."
-Commodity,CL=F,"WTI crude oil -6.2% over 1 month: us dollar +1.8%, inflation expectations +1.8%, credit spreads +1.0%; unexplained -11.1% (macro factors explain 46% of daily moves)."
-Commodity,HG=F,"Copper +9.8% over 1 month: us dollar -2.1%, equity market -1.0%, credit spreads -0.2%; unexplained +12.9% (macro factors explain 24% of daily moves)."
-Commodity,DBC,"Broad Commodity ETF -5.8% over 1 month: oil -1.7%, us dollar -1.4%, inflation expectations +0.2%; unexplained -2.9% (macro factors explain 68% of daily moves)."
-Digital Asset,BTC-USD,"Bitcoin -14.9% over 1 month: us dollar -2.5%, equity market -1.8%, inflation expectations +0.5%; unexplained -11.0% (macro factors explain 25% of daily moves)."
-Digital Asset,ETH-USD,"Ether -2.3% over 1 month: us dollar -4.5%, equity market -2.3%, inflation expectations +0.5%; unexplained +4.2% (macro factors explain 27% of daily moves)."
+Commodity,GC=F,"Gold -0.7% over 1 month: us dollar -4.3%, equity market -0.4%, credit spreads -0.3%; unexplained +4.4% (macro factors explain 22% of daily moves)."
+Commodity,CL=F,"WTI crude oil -5.9% over 1 month: us dollar +1.8%, inflation expectations +1.8%, credit spreads +1.0%; unexplained -10.8% (macro factors explain 46% of daily moves)."
+Commodity,HG=F,"Copper +9.0% over 1 month: us dollar -2.1%, equity market -1.0%, credit spreads -0.2%; unexplained +12.1% (macro factors explain 25% of daily moves)."
+Commodity,DBC,"Broad Commodity ETF -5.8% over 1 month: oil -1.6%, us dollar -1.4%, inflation expectations +0.2%; unexplained -3.0% (macro factors explain 68% of daily moves)."
+Digital Asset,BTC-USD,"Bitcoin -16.1% over 1 month: us dollar -2.5%, equity market -1.8%, inflation expectations +0.5%; unexplained -12.2% (macro factors explain 25% of daily moves)."
+Digital Asset,ETH-USD,"Ether -2.2% over 1 month: us dollar -4.5%, equity market -2.3%, inflation expectations +0.5%; unexplained +4.3% (macro factors explain 27% of daily moves)."
 Real Estate,VNQ,"US REIT ETF +0.7% over 1 month: us dollar -1.1%, equity market -0.4%, inflation expectations -0.1%; unexplained +2.3% (macro factors explain 27% of daily moves)."
 Real Estate,HST,"Host Hotels & Resorts (upscale hotels) -6.4% over 1 month: us dollar -0.8%, equity market -0.7%, oil +0.3%; unexplained -4.9% (macro factors explain 27% of daily moves)."
-Real Estate,WH,"Wyndham Hotels (Super 8, Days Inn, Microtel) -9.3% over 1 month: us dollar +0.9%, equity market -0.8%, oil +0.7%; unexplained -9.9% (macro factors explain 22% of daily moves)."
+Real Estate,WH,"Wyndham Hotels (Super 8, Days Inn, Microtel) -9.3% over 1 month: us dollar +0.9%, equity market -0.8%, oil +0.7%; unexplained -9.8% (macro factors explain 22% of daily moves)."
 Real Estate,BXP,"BXP (Boston Properties) -2.5% over 1 month: us dollar -2.3%, equity market -0.4%, credit spreads -0.2%; unexplained +0.3% (macro factors explain 23% of daily moves)."
 Real Estate,PLD,"Prologis +0.8% over 1 month: us dollar -1.8%, equity market -0.6%, oil +0.2%; unexplained +3.1% (macro factors explain 19% of daily moves)."
 Real Estate,EQIX,"Equinix (data centers) +4.1% over 1 month: equity market -0.9%, credit spreads -0.2%, us dollar -0.2%; unexplained +5.5% (macro factors explain 20% of daily moves)."
