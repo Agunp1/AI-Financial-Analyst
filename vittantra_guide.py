@@ -188,7 +188,8 @@ PAGE_HELP: Dict[str, dict] = {
                   "Excel: download the workbook, use the formula the task names, enter the answer.",
                   "Modelling: build the DCF, loan schedule or portfolio-risk calculation and enter the result.",
                   "Stuck? 'Show the method' explains the steps; 'Reveal the answer' shows the reference."],
-        "tip": "Suggested order: Excel → SQL → Python → Modelling, 20–30 minutes a day.",
+        "tip": "Level 1 builds foundations; Level 2 adds advanced Excel modelling (incl. IFRS vs US GAAP), Python "
+               "for risk and backtests, advanced SQL and data hunting at official sources.",
     },
     "Money Basics": {
         "what": "Ten short lessons for anyone new to money — budgeting, inflation, interest, loans, stocks, risk, "
