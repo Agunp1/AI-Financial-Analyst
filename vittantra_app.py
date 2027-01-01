@@ -56,6 +56,11 @@ from pathlib import Path
 
 from typing import Optional
 
+import os
+
+# The web app reads the data the scheduled refresh commits; it never downloads research prices on page load.
+os.environ.setdefault("VITTANTRA_NO_DOWNLOAD", "1")
+
 
 
 
@@ -227,7 +232,7 @@ st.set_page_config(
 
 
 
-    initial_sidebar_state="expanded",
+    initial_sidebar_state="auto",
 
 
 
@@ -1933,6 +1938,7 @@ with st.sidebar:
 
 
 vittantra_chrome.render_topbar(NAV_LABELS.get(page, page), refresh_caption_short())
+vittantra_chrome.close_menu_on_phone()
 st.session_state["vt_labels"] = NAV_LABELS
 if page != "Home":
     import vittantra_coach

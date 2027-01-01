@@ -38,6 +38,26 @@ TICKER: List[Tuple[str, str, str]] = [            # symbol, label, kind
 
 def _go(page: str) -> None:
     st.session_state["nav"] = page
+    st.session_state["vt_close_menu"] = True          # on a phone, close the menu so the page is visible
+
+
+_CLOSE_MENU_JS = """
+<script>
+  const doc = window.parent.document;
+  if (window.parent.innerWidth <= 640) {
+    const btn = doc.querySelector('[data-testid="stSidebarCollapseButton"] button')
+             || doc.querySelector('[data-testid="stSidebarCollapseButton"]');
+    const bar = doc.querySelector('section[data-testid="stSidebar"]');
+    if (btn && bar && bar.getAttribute('aria-expanded') !== 'false') { btn.click(); }
+  }
+</script>
+"""
+
+
+def close_menu_on_phone() -> None:
+    """After a page is picked from the menu, close the sidebar on small screens (no effect on desktop)."""
+    if st.session_state.pop("vt_close_menu", False):
+        st.html(_CLOSE_MENU_JS, unsafe_allow_javascript=True)
 
 
 def render_nav(labels: Dict[str, str]) -> str:
@@ -147,5 +167,27 @@ def css() -> str:
     .vt-lede {{ color: {vt.MUTED}; font-size: 1.02rem; max-width: 60rem; margin: 0.2rem 0 1rem 0; }}
     .vt-up {{ color: {vt.POSITIVE}; }}
     .vt-down {{ color: {vt.NEGATIVE}; }}
+    /* Phones: clear the header bar, wrap the top bar, tighten the tape and large numbers. */
+    @media (max-width: 640px) {{
+        .block-container {{ padding-top: 3.9rem !important; padding-left: 0.9rem !important;
+                            padding-right: 0.9rem !important; }}
+        .vt-topbar {{ flex-wrap: wrap; row-gap: 0.1rem; }}
+        .vt-topbar-time {{ margin-left: 0; flex-basis: 100%; font-size: 0.68rem; }}
+        .vt-tape {{ font-size: 0.72rem; gap: 0.15rem 0.9rem; }}
+        .vt-lede {{ font-size: 0.95rem; }}
+        h2 {{ font-size: 1.6rem !important; }}
+        h3 {{ font-size: 1.35rem !important; }}
+        [data-testid="stMetricValue"] {{ font-size: 1.55rem !important; }}
+        [data-testid="stTabs"] [role="tablist"] {{ overflow-x: auto; scrollbar-width: none; }}
+        /* rows of headline numbers: two per line instead of one */
+        [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"] [data-testid="stMetric"]) {{
+            flex-wrap: wrap !important; gap: 0.5rem !important; }}
+        [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"] [data-testid="stMetric"])
+            > [data-testid="stColumn"] {{ min-width: calc(50% - 0.25rem) !important;
+            flex: 1 1 calc(50% - 0.25rem) !important; width: calc(50% - 0.25rem) !important; }}
+        [data-testid="stMetric"] {{ padding: 0.6rem 0.75rem !important; }}
+        [data-testid="stMetricLabel"] p {{ font-size: 0.8rem !important; }}
+        .modebar-container {{ display: none !important; }}      /* chart toolbar overlaps titles on phones */
+    }}
     </style>
     """
