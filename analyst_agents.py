@@ -88,6 +88,15 @@ def _num(x) -> Optional[float]:
         return None
 
 
+def _ordinal(x) -> str:
+    v = _num(x)
+    if v is None:
+        return "n/a"
+    n = int(round(v))
+    suffix = "th" if 10 <= n % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")
+    return f"{n}{suffix}"
+
+
 def pct(x, digits: int = 1, sign: bool = True) -> str:
     v = _num(x)
     return "n/a" if v is None else (f"{v:+.{digits}%}" if sign else f"{v:.{digits}%}")
@@ -125,8 +134,45 @@ CROSS_ASSET = [("SPY", "S&P 500"), ("QQQ", "Nasdaq 100"), ("IWM", "Russell 2000"
                ("GLD", "Gold"), ("CL=F", "WTI crude"), ("DX-Y.NYB", "US dollar index"), ("BTC-USD", "Bitcoin")]
 
 
+WORLD_REGIONS = [("Asia-Pacific", [("^N225", "Nikkei"), ("^HSI", "Hang Seng"), ("000001.SS", "Shanghai"),
+                                   ("^KS11", "KOSPI"), ("^NSEI", "Nifty 50"), ("^AXJO", "ASX 200")]),
+                 ("Europe", [("^STOXX50E", "Euro Stoxx 50"), ("^GDAXI", "DAX"), ("^FTSE", "FTSE 100")]),
+                 ("Americas", [("^GSPC", "S&P 500"), ("^GSPTSE", "TSX"), ("^BVSP", "Bovespa")])]
+
+
+def _world_today(run: AgentRun, base: Path) -> None:
+    """'World today': the world benchmark, then the trading day region by region (Asia, Europe, Americas)."""
+    W = "day97_world_markets.csv"
+    world = _read(base, W)
+    if world is None or not len(world):
+        run.step("Read world markets", W, "missing")
+        return
+    w = world.set_index("symbol")
+    if "ACWI" in w.index and _num(w.at["ACWI", "return_1d"]) is not None:
+        r = w.at["ACWI", "return_1d"]
+        run.add("World today", f"World stocks (MSCI ACWI) {pct(r, 2)} on the day, {pct(w.at['ACWI', 'return_12m'])} "
+                               "over 12 months.", W, "ACWI.return_1d", round(float(r), 6))
+    for region, members in WORLD_REGIONS:
+        got = [(s, label, float(w.at[s, "return_1d"])) for s, label in members
+               if s in w.index and _num(w.at[s, "return_1d"]) is not None]
+        if got:
+            run.add("World today", f"{region}: " + ", ".join(f"{label} {pct(r, 2)}" for _, label, r in got) + ".",
+                    W, "|".join(s for s, _, _ in got) + ".return_1d", {s: round(r, 6) for s, _, r in got})
+    idx = world[world["kind"].isin(["Index", "Country ETF"]) & world["name"].notna()].dropna(subset=["return_1d"])
+    idx = idx[(idx["kind"] == "Index") | idx["name"].str.endswith("(ETF)")]
+    if len(idx) >= 2:
+        best, worst = idx.loc[idx["return_1d"].idxmax()], idx.loc[idx["return_1d"].idxmin()]
+        run.add("World today", f"Best market: {best['country']} ({best['name']}) {pct(best['return_1d'], 2)}; weakest: "
+                               f"{worst['country']} ({worst['name']}) {pct(worst['return_1d'], 2)}.", W,
+                f"{best['symbol']}|{worst['symbol']}.return_1d",
+                {best["symbol"]: round(float(best["return_1d"]), 6), worst["symbol"]: round(float(worst["return_1d"]), 6)})
+    run.step("Read world markets", W, f"{len(idx)} markets priced; as of {world['as_of'].dropna().max()}")
+    run.limits.append("World markets close at different times; each index's 'day' is its own last session, in local "
+                      "currency.")
+
+
 def investment_analyst(base: Path = BASE_DIR) -> AgentRun:
-    run = AgentRun("Investment Analyst agent", "Morning note — US markets and economy")
+    run = AgentRun("Investment Analyst agent", "Morning note — US and world markets, US economy")
     A = "day76c_asset_analytics.csv"
     assets = _read(base, A)
     if assets is not None:
@@ -155,6 +201,8 @@ def investment_analyst(base: Path = BASE_DIR) -> AgentRun:
     except Exception:
         run.step("Classify the regime", "day76c_price_history.csv", "missing")
 
+    _world_today(run, base)
+
     C = "day76c_yield_curve.csv"
     curve = _read(base, C)
     if curve is not None and len(curve):
@@ -182,7 +230,7 @@ def investment_analyst(base: Path = BASE_DIR) -> AgentRun:
             if seg in cs.index:
                 r = cs.loc[seg]
                 run.add("Credit", f"{seg} spread {num(r['spread_bp'], 0)} bp ({num(r['change_1y_bp'], 0)} bp over a "
-                                  f"year; {num(r['percentile_in_history'], 0)}th percentile of its history).", K,
+                                  f"year; {_ordinal(r['percentile_in_history'])} percentile of its history).", K,
                         f"{seg}.spread_bp", float(r["spread_bp"]))
         run.step("Read credit spreads", K, f"{len(credit)} segments")
 

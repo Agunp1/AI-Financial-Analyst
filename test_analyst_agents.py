@@ -9,6 +9,46 @@ import pandas as pd
 import analyst_agents as aa
 
 
+class WorldTodayTests(unittest.TestCase):
+
+    def _write(self, tmp):
+        pd.DataFrame([
+            {"symbol": "ACWI", "name": "MSCI All-Country World (ETF)", "country": "World", "kind": "Benchmark",
+             "return_1d": 0.004, "return_12m": 0.1, "as_of": "2026-12-31"},
+            {"symbol": "^N225", "name": "Nikkei 225", "country": "Japan", "kind": "Index", "return_1d": 0.012,
+             "return_12m": 0.2, "as_of": "2026-12-31"},
+            {"symbol": "^FTSE", "name": "FTSE 100", "country": "United Kingdom", "kind": "Index", "return_1d": -0.006,
+             "return_12m": 0.05, "as_of": "2026-12-31"},
+            {"symbol": "KSA", "name": "MSCI Saudi Arabia (ETF)", "country": "Saudi Arabia", "kind": "Country ETF",
+             "return_1d": -0.02, "return_12m": 0.0, "as_of": "2026-12-31"},
+        ]).to_csv(Path(tmp) / "day97_world_markets.csv", index=False)
+
+    def test_world_section_cites_every_value(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            self._write(tmp)
+            run = aa.investment_analyst(Path(tmp))
+            world = run.sections["World today"]
+            self.assertIn("+0.40%", world[0].text)
+            self.assertEqual(world[0].value, 0.004)
+            asia = next(f for f in world if f.text.startswith("Asia-Pacific"))
+            self.assertEqual(asia.value, {"^N225": 0.012})
+            self.assertIn("Nikkei +1.20%", asia.text)
+            best = world[-1]
+            self.assertIn("Japan", best.text)
+            self.assertIn("Saudi Arabia", best.text)              # stand-alone country fund counts as a market
+            self.assertTrue(all(f.source == "day97_world_markets.csv" for f in world))
+
+    def test_missing_world_data_is_skipped(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            run = aa.investment_analyst(Path(tmp))
+            self.assertNotIn("World today", run.sections)
+            self.assertIn("missing", [s["result"] for s in run.steps if s["action"] == "Read world markets"][0])
+
+    def test_ordinal(self):
+        self.assertEqual([aa._ordinal(v) for v in (1, 2, 3, 11, 12, 13, 21, 93)],
+                         ["1st", "2nd", "3rd", "11th", "12th", "13th", "21st", "93rd"])
+
+
 class AnalystAgentTests(unittest.TestCase):
 
     @classmethod

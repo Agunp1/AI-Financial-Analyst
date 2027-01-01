@@ -54,10 +54,11 @@ def checklist(progress: dict, day: Optional[date] = None, level: Optional[str] =
     items = [{"id": MARKET_CHECK, "title": "Market & economy check", "page": "Markets", "minutes": MARKET_MINUTES,
               "what": ("Read today's plain-English summary below: stocks, prices, jobs and interest rates."
                        if level == "new" else
-                       "Read the snapshot below (regime, stocks, rates, credit, inflation, jobs, next event)."),
+                       "Read the snapshot below (regime, US and world stocks, rates, credit, inflation, jobs, next event)."),
               "why": ("Knowing what is happening with prices and interest rates helps every money decision."
                       if level == "new" else
-                      "Every desk starts the day knowing what moved and what is coming; interviewers ask about it."),
+                      "Every desk starts the day knowing what moved overnight in Asia and Europe, in the US, and what is "
+                      "coming; interviewers anywhere ask about it."),
               "done": MARKET_CHECK in manual, "auto": False}]
     if level == "new":
         import beginner_track as bt
@@ -118,6 +119,7 @@ def yesterday_open(progress: dict, today: Optional[date] = None) -> List[str]:
 # ==============================================================
 
 SNAPSHOT_FIELDS = [("Regime", None), ("Markets", "SPY.return_1d"), ("Markets", "QQQ.return_1d"),
+                   ("World today", "ACWI.return_1d"), ("World today", "Asia-Pacific"), ("World today", "Europe"),
                    ("Rates", "10Y.yield_pct"), ("Rates", "slope_3m10y_bp"), ("Credit", "US high yield.spread_bp"),
                    ("Economy", "CPIAUCSL.latest"), ("Economy", "UNRATE.latest"), ("Economy", "FEDFUNDS.latest"),
                    ("What to watch", None)]
@@ -130,7 +132,7 @@ def market_snapshot(base: Optional[Path] = None) -> List[dict]:
     out = []
     for section, field in SNAPSHOT_FIELDS:
         for f in run.sections.get(section, []):
-            if field is None or f.field == field:
+            if field is None or f.field == field or (section == "World today" and f.text.startswith(field + ":")):
                 out.append({"section": section, "text": f.text, "source": f.source, "field": f.field})
                 break
     for f in run.sections.get("What it means", [])[:3]:

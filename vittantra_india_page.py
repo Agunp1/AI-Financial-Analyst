@@ -205,6 +205,8 @@ def render_india_home() -> None:
     st.markdown("### India")
     st.markdown('<div class="vt-lede">The Indian market at a glance. Switch to US in the sidebar for the US view; '
                 'the two are kept separate.</div>', unsafe_allow_html=True)
+    import vittantra_welcome
+    vittantra_welcome.render_checklist_compact()
     data = load()
     if data is None:
         st.info(MISSING)

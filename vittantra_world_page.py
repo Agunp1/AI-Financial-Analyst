@@ -193,6 +193,8 @@ def render_world_home() -> None:
     st.markdown("### World")
     st.markdown('<div class="vt-lede">Global markets and economies at a glance. Switch to US or India in the sidebar '
                 'for those views; the three are kept separate.</div>', unsafe_allow_html=True)
+    import vittantra_welcome
+    vittantra_welcome.render_checklist_compact()
     data = markets()
     if data is not None:
         d = data.set_index("symbol")
