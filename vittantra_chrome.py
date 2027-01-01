@@ -88,6 +88,14 @@ def render_topbar(page_label: str, refreshed: str = "") -> None:
             items.append(f'<span class="vt-tick"><span class="vt-tick-label">{label}</span> '
                          f'<span class="vt-tick-level">{level}</span> {change}</span>')
         page_label = f"India · {page_label}"
+    elif market == "World":
+        from vittantra_world_page import ticker_items as world_items
+        for label, level, move in world_items():
+            change = (f'<span class="{"vt-up" if move >= 0 else "vt-down"}">{move:+.2%}</span>'
+                      if pd.notna(move) else "")
+            items.append(f'<span class="vt-tick"><span class="vt-tick-label">{label}</span> '
+                         f'<span class="vt-tick-level">{level}</span> {change}</span>')
+        page_label = f"World · {page_label}"
     elif path.exists():
         data = pd.read_csv(path).set_index("symbol")
         for symbol, label, kind in TICKER:

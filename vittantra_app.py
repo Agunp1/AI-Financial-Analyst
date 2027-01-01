@@ -1825,6 +1825,9 @@ with st.sidebar:
         )
     elif vittantra_market.current() == "US":
         sidebar_markets()
+    elif vittantra_market.current() == "World":
+        from vittantra_world_page import sidebar_snapshot as world_snapshot
+        world_snapshot()
     else:
         from vittantra_india_page import sidebar_snapshot as india_snapshot
         india_snapshot()
@@ -1968,7 +1971,16 @@ if page != "Home":
 
 
 
-if page == "Home" and vittantra_market.current() == "India":
+if page == "Home" and vittantra_market.current() == "World":
+    from vittantra_world_page import render_world_home
+    render_world_home()
+elif page == "Markets" and vittantra_market.current() == "World":
+    from vittantra_world_page import render_world_markets
+    render_world_markets()
+elif page == "Economy" and vittantra_market.current() == "World":
+    from vittantra_world_page import render_world_economy
+    render_world_economy()
+elif page == "Home" and vittantra_market.current() == "India":
     from vittantra_india_page import render_india_home
     render_india_home()
 elif page == "Markets" and vittantra_market.current() == "India":

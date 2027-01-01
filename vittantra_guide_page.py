@@ -4,6 +4,7 @@ Guide page and the 'How to use this page' box shown at the top of every page.
 
 from __future__ import annotations
 
+import pandas as pd
 import streamlit as st
 
 import vittantra_guide as guide
@@ -203,7 +204,7 @@ def render_guide(labels: dict) -> None:
     st.caption("How to find your way, how to do each job step by step, what every asset class is, and the words "
                "you will meet. For hands-on practice, use the Academy.")
     tabs = st.tabs(["Navigation", "A day on the desk", "Playbooks", "Factors", "Asset classes",
-                    "Pages", "Glossary"])
+                    "Pages", "Glossary", "Careers worldwide"])
     with tabs[0]:
         _navigation_tab(labels)
     with tabs[1]:
@@ -218,3 +219,43 @@ def render_guide(labels: dict) -> None:
         _pages_tab(labels)
     with tabs[6]:
         _glossary_tab()
+    with tabs[7]:
+        _careers_tab()
+
+
+CAREERS = [
+    ("Global", "CFA charter (investment analysis), FRM (risk), CAIA (alternatives); CIPM (performance)",
+     "Recognised by employers in almost every market; CFA Level II tests the analyst skills Vittantra practises."),
+    ("United States", "FINRA SIE plus Series 7, 63, 65 or 66 depending on the role (regulated by the SEC and FINRA)",
+     "Usually sponsored by the employer after hiring for sales, trading and advisory roles; research analysts may "
+     "also need Series 86/87."),
+    ("United Kingdom", "Investment Management Certificate (IMC) for investment roles; CISI qualifications for wealth "
+     "and operations (FCA regulation)", "The IMC is the common entry exam for UK asset management."),
+    ("European Union", "MiFID II knowledge-and-competence requirements, met through national exams or "
+     "certifications (e.g. CFA, EFPA)", "Rules differ by country; employers guide new joiners."),
+    ("India", "NISM certifications (SEBI); e.g. Research Analyst (NISM Series XV), Investment Adviser, equity and "
+     "derivatives", "Required for specific regulated activities such as research and advice."),
+    ("Singapore", "MAS-recognised licensing exams via the IBF (formerly CMFAS) for representatives",
+     "Taken for licensed activities such as dealing, advising and fund management."),
+    ("Hong Kong", "SFC licensing exams (HKSI Licensing Examination papers)", "Needed to become a licensed "
+     "representative."),
+    ("Middle East (UAE, Saudi Arabia)", "Regulator-specific requirements: DFSA (DIFC), FSRA (ADGM), SCA (UAE), CMA "
+     "(Saudi Arabia); CFA widely valued", "Licensing depends on the free zone or mainland regulator."),
+    ("Canada", "Canadian Securities Course (CSC) and related CIRO requirements", "Common starting point for "
+     "investment roles."),
+    ("Australia", "ASIC requirements for financial advisers; CFA valued for investment roles",
+     "Adviser qualifications are formal; institutional roles value the CFA."),
+]
+
+
+def _careers_tab() -> None:
+    st.markdown("Finance skills travel; licences are local. Analysts and portfolio roles worldwide mainly value the "
+                "CFA plus practical skills (Excel, modelling, SQL/Python, writing). Client-facing and trading roles "
+                "usually add a local licence, often sponsored by the employer after hiring.")
+    st.dataframe(pd.DataFrame(CAREERS, columns=["Region", "Common exams and licences", "Notes"]), hide_index=True,
+                 width="stretch")
+    st.markdown("**How to use Vittantra for a global search:** practise on the US, India and World views; learn IFRS "
+                "as well as US GAAP (Tools Lab level 2); follow world markets each morning (Home checklist with "
+                "World selected); and build your evidence pack (Job Tracker).")
+    st.caption("General guidance only — requirements change; always check the regulator's current rules and the "
+               "employer's job description.")

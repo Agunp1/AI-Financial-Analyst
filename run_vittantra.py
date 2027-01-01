@@ -56,6 +56,7 @@ PRICE_STEPS = [
     ("Day 76d macro drivers", "macro_drivers.py"),
     ("Day 78b world & markets brief", "world_brief.py"),
     ("Day 93 India markets", "india_markets.py"),
+    ("Day 97 world markets", "world_markets.py"),
 ]
 
 # Research steps that do not feed the risk chain: a failure is reported
@@ -67,6 +68,8 @@ RESEARCH_STEPS = [
     ("Day 78b world & markets brief", "world_brief.py"),
     ("Day 93 India markets", "india_markets.py"),
     ("Day 95 economy monitor (US and India)", "economy_monitor.py"),
+    ("Day 97 world markets", "world_markets.py"),
+    ("Day 97 world economies", "world_economies.py"),
     ("Day 77 multi-factor rating", "multi_factor_rating.py"),
     ("Day 78 valuation", "valuation_engine.py"),
     ("Day 78 research reports", "research_report.py"),

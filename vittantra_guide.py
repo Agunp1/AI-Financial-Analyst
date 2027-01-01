@@ -80,7 +80,8 @@ PAGE_HELP: Dict[str, dict] = {
                   "class reacts to them (macro betas).",
                   "Use the asset-class tabs (Rates & Credit, FX, Commodities, Digital Assets, Real Estate, "
                   "Alternatives, Equity Indices) to go deeper."],
-        "tip": "Switch Market to India (sidebar) for NSE/BSE indices, sectors, Nifty 50 stocks, the rupee and the Indian "
+        "tip": "Switch Market to World for stock markets in every region (local currency and USD), currencies and "
+               "bond yields. Switch Market to India (sidebar) for NSE/BSE indices, sectors, Nifty 50 stocks, the rupee and the Indian "
                "economy — kept separate from the US view.",
     },
     "Portfolio Manager": {
@@ -169,14 +170,15 @@ PAGE_HELP: Dict[str, dict] = {
         "tip": "Practise the Trader desk in Academy for sizing and execution-cost tasks.",
     },
     "Economy": {
-        "what": "The US or Indian economy (follows the Market switch): growth, inflation, jobs, interest rates, "
+        "what": "The US, Indian or world economy (follows the Market switch; World compares 17 economies): growth, inflation, jobs, interest rates, "
                 "the currency and financial conditions, with warning signals and a plain-English line for every "
                 "indicator.",
         "steps": ["Read the Signals first: recession watch, inflation and financial conditions (✓ clear, ! watch, "
                   "✗ warning).",
                   "Check the charts: inflation against the central bank's target, jobs and rates, the yield curve.",
                   "Scan the indicator tables; 'In plain English' explains each number.",
-                  "Switch Market to India for MOSPI inflation, RBI rates and World Bank growth data."],
+                  "Switch Market to India for MOSPI inflation, RBI rates and World Bank growth data, or to World "
+                  "to compare 17 economies (growth vs inflation chart, bond yields, real yields)."],
         "tip": "Look at the As of and Status columns: some official series lag or have stopped — they are "
                "flagged, not hidden.",
     },
