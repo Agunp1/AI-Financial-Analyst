@@ -244,6 +244,9 @@ PAGE_EXPLAINERS: Dict[str, Callable[[Path], List[str]]] = {
 
 def explain_page(page: str, market: str = "US", base: Path = BASE_DIR) -> List[str]:
     """Plain-English lines for a page; empty when there is nothing reliable to say."""
+    if market == "World" and page in ("Markets", "Home", "Economy"):
+        from vittantra_world_page import world_lines
+        return world_lines()
     if market == "India" and page in ("Markets", "Home"):
         return india_lines(base)
     if page == "Economy":
