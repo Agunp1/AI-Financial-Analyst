@@ -246,6 +246,30 @@ SQL_EXERCISES: List[dict] = [
      "hint": "WHERE category = 'Inflation'",
      "sql": "SELECT country, indicator, latest FROM economy WHERE category = 'Inflation'", "ordered": False,
      "why": "Analysts pull macro data from databases every day for notes and models."},
+    # ---------------- Level 2 ----------------
+    {"id": "SQL11", "level": 2, "title": "Moving average", "skill": "AVG() OVER (ROWS BETWEEN …)",
+     "task": "From `prices`, compute SPY's 20-day moving average of close (the current day and the 19 before it). "
+             "Return the latest date and its moving average.",
+     "hint": "AVG(close) OVER (ORDER BY date ROWS BETWEEN 19 PRECEDING AND CURRENT ROW), then the newest row",
+     "sql": "WITH m AS (SELECT date, AVG(close) OVER (ORDER BY date ROWS BETWEEN 19 PRECEDING AND CURRENT ROW) AS ma20 "
+            "FROM prices WHERE symbol = 'SPY') SELECT date, ma20 FROM m ORDER BY date DESC LIMIT 1", "ordered": True,
+     "why": "Moving averages smooth noise; traders and chartists compute them constantly."},
+    {"id": "SQL12", "level": 2, "title": "Rolling return for every symbol", "skill": "LAG(n), PARTITION BY, ROW_NUMBER",
+     "task": "For every symbol in `prices`, return the symbol and its 21-trading-day return on its latest date "
+             "(close ÷ close 21 rows earlier − 1).",
+     "hint": "LAG(close, 21) OVER (PARTITION BY symbol ORDER BY date) and ROW_NUMBER() OVER (PARTITION BY symbol "
+             "ORDER BY date DESC) = 1",
+     "sql": "WITH r AS (SELECT symbol, close / LAG(close, 21) OVER (PARTITION BY symbol ORDER BY date) - 1 AS ret21, "
+            "ROW_NUMBER() OVER (PARTITION BY symbol ORDER BY date DESC) AS rn FROM prices) "
+            "SELECT symbol, ret21 FROM r WHERE rn = 1", "ordered": False,
+     "why": "One-month returns across a list is the core of a momentum screen."},
+    {"id": "SQL13", "level": 2, "title": "Missing data", "skill": "NULL handling, SUM(CASE …)",
+     "task": "For each sector in `companies`, return the sector, the number of companies and how many have a missing "
+             "pe_ratio (NULL).",
+     "hint": "COUNT(*) and SUM(CASE WHEN pe_ratio IS NULL THEN 1 ELSE 0 END), GROUP BY sector",
+     "sql": "SELECT sector, COUNT(*) AS n, SUM(CASE WHEN pe_ratio IS NULL THEN 1 ELSE 0 END) AS missing_pe "
+            "FROM companies GROUP BY sector", "ordered": False,
+     "why": "Real data has gaps; checking them before analysis is the first job of any data-heavy role."},
 ]
 
 
@@ -422,6 +446,136 @@ NUMERIC: List[dict] = [
      "code": "σ_p = √(w₁²σ₁² + w₂²σ₂² + 2w₁w₂ρσ₁σ₂)",
      "answer": lambda: _two_asset_vol(0.6, "SPY", "AGG") * 100, "unit": "%", "tol": 0.01,
      "why": "Portfolio variance shows why mixing assets lowers risk — the basis of asset allocation."},
+    # ================= Level 2 · Python =================
+    {"id": "PY7", "level": 2, "track": "Python", "title": "Backtest a trend rule", "skill": "rolling, shift, cumulative return",
+     "task": "Backtest on SPY: hold SPY only on days when yesterday's 50-day average was above yesterday's 200-day "
+             "average, otherwise hold cash (0% return). Total return of the rule over the file, in percent (2 decimals).",
+     "code": "s = df['SPY'].dropna(); r = s.pct_change()\n"
+             "sig = (s.rolling(50).mean() > s.rolling(200).mean()).shift(1, fill_value=False)\n"
+             "total = (1 + r.where(sig, 0).fillna(0)).prod() - 1\nprint(round(total * 100, 2))",
+     "answer": lambda: _trend_backtest("SPY") * 100, "unit": "%", "tol": 0.01,
+     "why": "Backtesting a rule without look-ahead (using yesterday's signal) is the core skill of quant and trading roles."},
+    {"id": "PY8", "level": 2, "track": "Python", "title": "Regression R²", "skill": "np.corrcoef / OLS",
+     "task": "Regress QQQ daily returns on SPY daily returns (common days). What share of QQQ's daily moves does SPY "
+             "explain — the R² (3 decimals)?",
+     "code": "import numpy as np\np = df[['SPY', 'QQQ']].dropna().pct_change().dropna()\n"
+             "print(round(np.corrcoef(p['SPY'], p['QQQ'])[0, 1] ** 2, 3))",
+     "answer": lambda: float(_pair("SPY", "QQQ").corr().iloc[0, 1] ** 2), "unit": "", "tol": 0.001,
+     "why": "R² tells a PM how much of a position is just market exposure — central to factor models (CFA Level II quant)."},
+    {"id": "PY9", "level": 2, "track": "Python", "title": "Rolling volatility", "skill": "rolling().std()",
+     "task": "SPY's 63-day (about 3 months) rolling volatility on the latest day, annualized, in percent (2 decimals).",
+     "code": "import numpy as np\nr = df['SPY'].dropna().pct_change().dropna()\n"
+             "print(round(r.rolling(63).std().iloc[-1] * np.sqrt(252) * 100, 2))",
+     "answer": lambda: float(_returns("SPY").rolling(63).std().iloc[-1] * math.sqrt(252) * 100), "unit": "%",
+     "tol": 0.01, "why": "Risk changes over time; risk managers watch rolling volatility to resize positions."},
+    {"id": "PY10", "level": 2, "track": "Python", "title": "Minimum-variance portfolio", "skill": "Portfolio optimisation",
+     "task": "For a portfolio of SPY and AGG (common days), what weight in SPY gives the lowest volatility? Percent, "
+             "1 decimal. w = (σ₂² − ρσ₁σ₂) / (σ₁² + σ₂² − 2ρσ₁σ₂), with 1 = SPY, 2 = AGG.",
+     "code": "p = df[['SPY', 'AGG']].dropna().pct_change().dropna()\n"
+             "s1, s2, rho = p['SPY'].std(), p['AGG'].std(), p.corr().iloc[0, 1]\n"
+             "w = (s2**2 - rho*s1*s2) / (s1**2 + s2**2 - 2*rho*s1*s2)\nprint(round(w * 100, 1))",
+     "answer": lambda: _min_var_weight("SPY", "AGG") * 100, "unit": "%", "tol": 0.05,
+     "why": "Optimisers start from exactly this trade-off; PMs must understand what they are doing."},
+    {"id": "PY11", "level": 2, "track": "Python", "title": "Historical VaR", "skill": "np.percentile",
+     "task": "A 60% SPY / 40% AGG portfolio, rebalanced daily (common days). 1-day 95% historical Value at Risk: the "
+             "5th percentile of daily returns, reported as a positive loss in percent (2 decimals).",
+     "code": "import numpy as np\np = df[['SPY', 'AGG']].dropna().pct_change().dropna()\n"
+             "port = 0.6 * p['SPY'] + 0.4 * p['AGG']\nprint(round(-np.percentile(port, 5) * 100, 2))",
+     "answer": lambda: _hist_var(0.6, "SPY", "AGG") * 100, "unit": "%", "tol": 0.01,
+     "why": "VaR is the headline number of every bank and fund risk report."},
+    {"id": "PY12", "level": 2, "track": "Python", "title": "Sharpe ratio", "skill": "Excess return ÷ volatility",
+     "task": "SPY's Sharpe ratio (2 decimals): (mean daily return × 252 − risk-free rate) ÷ (std × √252), using the "
+             "3-month Treasury rate shown below as the risk-free rate.",
+     "detail": lambda: f"Risk-free rate to use: {_rf():.4f} (3-month Treasury yield, as a decimal).",
+     "code": "import numpy as np\nr = df['SPY'].dropna().pct_change().dropna()\nrf = <rate shown>\n"
+             "print(round((r.mean() * 252 - rf) / (r.std() * np.sqrt(252)), 2))",
+     "answer": lambda: _sharpe("SPY"), "unit": "", "tol": 0.01,
+     "why": "The Sharpe ratio is how every fund's risk-adjusted performance is compared."},
+    # ================= Level 2 · Excel modelling =================
+    {"id": "XL8", "level": 2, "track": "Excel", "title": "Sensitivity table", "skill": "Data Table (What-If Analysis)",
+     "task": "Using the FM1 DCF set-up for the company on the 'Company' sheet, build a WACC × terminal-growth data table "
+             "(WACC 8–10%, growth 2–3%). What is the value per share at WACC 10% and terminal growth 2.0%? ($, 2 dp)",
+     "code": "Build the DCF on one sheet, then Data ▸ What-If Analysis ▸ Data Table\n"
+             "Row input = terminal growth cell, column input = WACC cell",
+     "answer": lambda: dcf_value_per_share({**dcf_company(), "wacc": 0.10, "terminal": 0.02}), "unit": "$",
+     "tol": 0.01, "rel": 0.005, "why": "Every valuation is shown as a range; the sensitivity table is in every pitch book."},
+    {"id": "XL9", "level": 2, "track": "Excel", "title": "Bull case scenario", "skill": "Scenario analysis",
+     "task": "Same DCF, but in a bull case free cash flow grows 8% a year for 5 years (WACC 9%, terminal 2.5%). Value "
+             "per share? ($, 2 dp)",
+     "code": "Add a scenario switch (bear 2% / base 5% / bull 8%) with CHOOSE or INDEX, feed the growth cell",
+     "answer": lambda: dcf_value_per_share({**dcf_company(), "growth": 0.08}), "unit": "$", "tol": 0.01, "rel": 0.005,
+     "why": "Bear/base/bull cases show investors what has to go right — and wrong."},
+    {"id": "XL10", "level": 2, "track": "Excel", "title": "Next-year EPS forecast", "skill": "Driver-based forecast",
+     "task": "From the 'Company' sheet: next-year revenue = revenue × (1 + revenue growth); operating income = revenue "
+             "× the current operating margin; net income = operating income × (1 − 21% tax); EPS = net income ÷ "
+             "shares. What is forecast EPS? ($, 2 dp — a simplified model that ignores interest and other income)",
+     "code": "margin = operating_income / revenue\nEPS = revenue*(1+growth)*margin*(1-0.21)/shares",
+     "answer": lambda: _eps_forecast(), "unit": "$", "tol": 0.01, "rel": 0.005,
+     "why": "Analysts' earnings forecasts are driver-based models like this, rolled into valuation."},
+    {"id": "XL11", "level": 2, "track": "Excel", "title": "Quick LBO", "skill": "Debt schedule, MOIC, IRR",
+     "task": "Sheet 'LBO' (illustrative deal): EBITDA $10m bought at 10× with 5× debt at 8% and 2% fees. EBITDA grows "
+             "5% a year for 5 years. Each year cash = 50% of EBITDA − interest × (1 − 25% tax) repays debt. Exit at "
+             "10×. Equity IRR = MOIC^(1/5) − 1. IRR in percent (2 dp).",
+     "code": "Entry equity = EV × 1.02 − debt\nYear t: EBITDA×1.05; interest = debt×8%; cash = 0.5×EBITDA − interest×0.75;"
+             " debt −= cash\nExit equity = EBITDA₅ × 10 − debt₅; MOIC = exit ÷ entry equity",
+     "answer": lambda: _lbo_irr() * 100, "unit": "%", "tol": 0.01,
+     "why": "The LBO is the standard PE interview test and a core PE analyst model."},
+    {"id": "XL12", "level": 2, "track": "Excel", "title": "Lease on the balance sheet (IFRS 16)", "skill": "PV, IFRS vs US GAAP",
+     "task": "Sheet 'Lease' (illustrative): a lease with 5 annual payments of $100m (paid at each year end), discount "
+             "rate 6%. Under IFRS 16 (and US GAAP ASC 842) the lease goes on the balance sheet at the present value of "
+             "the payments. What is the lease liability on day 1? ($m, 2 dp)",
+     "code": "=PV(6%, 5, -100)   → lease liability\nIFRS 16: rent leaves operating costs (EBITDA rises); "
+             "US GAAP operating lease: straight-line lease cost stays in operating costs",
+     "answer": lambda: 100 * (1 - 1.06 ** -5) / 0.06, "unit": "$m", "tol": 0.01,
+     "why": "Lease treatment changes EBITDA and debt ratios — analysts adjust for it when comparing IFRS and US GAAP "
+            "companies (CFA Level II FSA)."},
+    {"id": "XL13", "level": 2, "track": "Excel", "title": "FIFO vs LIFO inventory", "skill": "Inventory accounting",
+     "task": "Sheet 'Inventory' (illustrative): start with 100 units at $10, buy 100 at $12 and 100 at $14, sell 150. "
+             "How much higher is cost of goods sold under LIFO than FIFO? ($) LIFO is allowed under US GAAP but not "
+             "IFRS.",
+     "code": "FIFO COGS = 100×10 + 50×12\nLIFO COGS = 100×14 + 50×12\nDifference = LIFO − FIFO",
+     "answer": lambda: (100 * 14 + 50 * 12) - (100 * 10 + 50 * 12), "unit": "$", "tol": 0.5,
+     "why": "When prices rise LIFO lowers profit and taxes; analysts restate LIFO companies to compare with IFRS peers."},
+    # ================= Level 2 · Data hunting (free equivalents of terminal work) =================
+    {"id": "DH1", "level": 2, "track": "Data", "title": "US unemployment rate (FRED)", "skill": "Finding official data",
+     "task": "Find the latest US unemployment rate on FRED. Go to fred.stlouisfed.org → search 'UNRATE' → read the "
+             "latest observation (%, 1 decimal).",
+     "detail": lambda: f"Use the reading for {_econ_row('us', 'Unemployment rate')['as_of'][:7]}.",
+     "code": "fred.stlouisfed.org/series/UNRATE — the value and date are at the top of the page",
+     "answer": lambda: float(_econ_row("us", "Unemployment rate")["latest"]), "unit": "%", "tol": 0.05,
+     "why": "Knowing the official source of each number is how analysts check data before it goes in a note."},
+    {"id": "DH2", "level": 2, "track": "Data", "title": "10-year Treasury yield on a date (FRED)", "skill": "Historical data lookup",
+     "task": "Find the 10-year US Treasury yield (FRED series DGS10) on the date shown below (%, 2 decimals).",
+     "detail": lambda: f"Date: {_dgs10_date()}",
+     "code": "fred.stlouisfed.org/series/DGS10 → View data / Download (CSV) → find the date",
+     "answer": lambda: _dgs10_value(), "unit": "%", "tol": 0.005,
+     "why": "Pulling a historical rate for a valuation date is a routine task for analysts and auditors."},
+    {"id": "DH3", "level": 2, "track": "Data", "title": "Apple's shares outstanding (SEC EDGAR)", "skill": "Reading filings",
+     "task": "On SEC EDGAR, find Apple's shares outstanding on the cover page of its latest 10-Q or 10-K "
+             "(billions, 3 decimals). sec.gov → Search filings → 'Apple' → latest 10-Q/10-K → cover page.",
+     "code": "The cover page says: 'shares of common stock … were issued and outstanding as of <date>'",
+     "answer": lambda: _aapl_shares() / 1e9, "unit": "bn", "tol": 0.001, "rel": 0.01,
+     "why": "Share counts drive per-share values; analysts take them from the filing, not a website."},
+    {"id": "DH4", "level": 2, "track": "Data", "title": "RBI policy repo rate (RBI)", "skill": "Central bank data",
+     "task": "Find India's current policy repo rate on the Reserve Bank of India's website (rbi.org.in → Current Rates) "
+             "(%, 2 decimals).",
+     "code": "rbi.org.in home page → 'Policy Rates' card, or Current Rates → Policy Repo Rate",
+     "answer": lambda: float(_econ_row("india", "Policy repo rate")["latest"]), "unit": "%", "tol": 0.005,
+     "why": "Policy rates set borrowing costs; analysts quote them from the central bank itself."},
+    {"id": "DH5", "level": 2, "track": "Data", "title": "India GDP growth (World Bank)", "skill": "International data",
+     "task": "Find India's real GDP growth for the latest year on the World Bank data site (data.worldbank.org → "
+             "search 'GDP growth (annual %)' → India) (%, 1 decimal).",
+     "detail": lambda: f"Use the year {_econ_row('india', 'GDP growth (annual)')['as_of'][:4]}.",
+     "code": "data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=IN",
+     "answer": lambda: float(_econ_row("india", "GDP growth (annual)")["latest"]), "unit": "%", "tol": 0.05,
+     "why": "Cross-country work starts from comparable international sources such as the World Bank and IMF."},
+    {"id": "DH6", "level": 2, "track": "Data", "title": "India CPI inflation (MOSPI)", "skill": "National statistics",
+     "task": "Find India's all-India CPI inflation (Combined, General index, base 2012) for the month shown below on "
+             "MOSPI's eSankhyiki portal (esankhyiki.mospi.gov.in → CPI) (%, 2 decimals).",
+     "detail": lambda: f"Month: {pd.Timestamp(_econ_row('india', 'CPI inflation (y/y, base 2012)')['as_of']):%B %Y}",
+     "code": "eSankhyiki → Consumer Price Index → All India · Combined · General Index → inflation for the month",
+     "answer": lambda: float(_econ_row("india", "CPI inflation (y/y, base 2012)")["latest"]), "unit": "%",
+     "tol": 0.005, "why": "National statistics offices are the primary source behind every inflation headline."},
 ]
 NUMERIC_BY_ID: Dict[str, dict] = {e["id"]: e for e in NUMERIC}
 
@@ -440,6 +594,94 @@ def _two_asset_vol(w: float, a: str, b: str) -> float:
     s1, s2 = p[a].std() * math.sqrt(252), p[b].std() * math.sqrt(252)
     rho = p.corr().iloc[0, 1]
     return float(math.sqrt(w ** 2 * s1 ** 2 + (1 - w) ** 2 * s2 ** 2 + 2 * w * (1 - w) * rho * s1 * s2))
+
+
+def _trend_backtest(symbol: str) -> float:
+    s = practice_prices()[symbol].dropna()
+    r = s.pct_change()
+    sig = (s.rolling(50).mean() > s.rolling(200).mean()).shift(1, fill_value=False)
+    return float((1 + r.where(sig, 0).fillna(0)).prod() - 1)
+
+
+def _min_var_weight(a: str, b: str) -> float:
+    p = _pair(a, b)
+    s1, s2, rho = p[a].std(), p[b].std(), p.corr().iloc[0, 1]
+    return float((s2 ** 2 - rho * s1 * s2) / (s1 ** 2 + s2 ** 2 - 2 * rho * s1 * s2))
+
+
+def _hist_var(w: float, a: str, b: str) -> float:
+    p = _pair(a, b)
+    return float(-np.percentile(w * p[a] + (1 - w) * p[b], 5))
+
+
+def _rf(base: Path = BASE_DIR) -> float:
+    c = _csv("day76c_yield_curve.csv", base).set_index("maturity")
+    if "3M" not in c.index:
+        raise MissingData("No 3-month Treasury yield saved.")
+    return round(float(c.at["3M", "yield_pct"]) / 100, 4)
+
+
+def _sharpe(symbol: str) -> float:
+    r = _returns(symbol)
+    return float((r.mean() * 252 - _rf()) / (r.std() * math.sqrt(252)))
+
+
+def _company_row(base: Path = BASE_DIR) -> pd.Series:
+    m = _csv("day76_fundamental_metrics.csv", base).set_index("ticker")
+    ticker = dcf_company(base)["ticker"]
+    return m.loc[ticker]
+
+
+def _eps_forecast(base: Path = BASE_DIR) -> float:
+    r = _company_row(base)
+    margin = float(r["operating_income_ttm"]) / float(r["revenue_ttm"])
+    return float(r["revenue_ttm"]) * (1 + float(r["revenue_growth"])) * margin * (1 - 0.21) / float(r["shares_outstanding"])
+
+
+def _lbo_irr() -> float:
+    import private_markets as pm
+    return float(pm.lbo(10e6, 10.0, 5.0, 0.08, 0.05, 5, 10.0)["irr"])
+
+
+def _econ_row(country: str, indicator: str, base: Path = BASE_DIR) -> pd.Series:
+    e = _csv(f"day95_{country}_economy.csv", base).set_index("indicator")
+    if indicator not in e.index:
+        raise MissingData(f"{indicator} is not in the saved {country} economy data.")
+    return e.loc[indicator]
+
+
+def _dgs10_series(base: Path = BASE_DIR) -> pd.Series:
+    h = _csv("day76c_fred_daily_history.csv", base)
+    s = h.set_index("date")["DGS10"].dropna()
+    if len(s) < 30:
+        raise MissingData("Not enough saved 10-year yield history.")
+    return s
+
+
+def _dgs10_date() -> str:
+    return str(_dgs10_series().index[-30])
+
+
+def _dgs10_value() -> float:
+    s = _dgs10_series()
+    return float(s.iloc[-30])
+
+
+def _aapl_shares(base: Path = BASE_DIR) -> float:
+    m = _csv("day76_fundamental_metrics.csv", base).set_index("ticker")
+    if "AAPL" not in m.index:
+        raise MissingData("Apple is not in the saved SEC data.")
+    return float(m.at["AAPL", "shares_outstanding"])
+
+
+def detail(exercise: dict) -> str:
+    fn = exercise.get("detail")
+    if fn is None:
+        return ""
+    try:
+        return fn()
+    except MissingData as exc:
+        return f"({exc})"
 
 
 def reference(exercise: dict):
@@ -498,6 +740,34 @@ def workbook_bytes(base: Path = BASE_DIR) -> bytes:
     cs.append(["year", "cash flow"])
     for t, cf in enumerate(CASH_FLOWS):
         cs.append([t, cf])
+    # Level 2 sheets
+    co = wb.create_sheet("Company")
+    c, r = dcf_company(base), _company_row(base)
+    co.append(["item", "value", "note"])
+    for label, value, note in (
+            ("ticker", c["ticker"], c["name"]),
+            ("free cash flow (TTM)", c["fcf"], "operating cash flow − capex, SEC filings"),
+            ("total debt", c["debt"], ""), ("cash", c["cash"], ""), ("shares outstanding", c["shares"], ""),
+            ("price", c["price"], "latest saved"), ("revenue (TTM)", float(r["revenue_ttm"]), ""),
+            ("operating income (TTM)", float(r["operating_income_ttm"]), ""),
+            ("revenue growth (y/y)", float(r["revenue_growth"]), ""),
+            ("DCF: FCF growth years 1–5", 0.05, "bear 0.02 / base 0.05 / bull 0.08"),
+            ("DCF: terminal growth", 0.025, ""), ("DCF: WACC", 0.09, "")):
+        co.append([label, value, note])
+    lb = wb.create_sheet("LBO")
+    for row in (("item", "value"), ("entry EBITDA ($m)", 10), ("entry multiple", 10), ("debt multiple", 5),
+                ("interest rate", 0.08), ("fees (% of EV)", 0.02), ("EBITDA growth", 0.05), ("years", 5),
+                ("exit multiple", 10), ("cash conversion (of EBITDA)", 0.5), ("tax rate", 0.25),
+                ("note", "Illustrative deal for practice")):
+        lb.append(list(row))
+    le = wb.create_sheet("Lease")
+    for row in (("item", "value"), ("annual payment ($m, year end)", 100), ("years", 5), ("discount rate", 0.06),
+                ("note", "Illustrative lease")):
+        le.append(list(row))
+    inv = wb.create_sheet("Inventory")
+    for row in (("event", "units", "cost per unit ($)"), ("opening inventory", 100, 10), ("purchase 1", 100, 12),
+                ("purchase 2", 100, 14), ("units sold", 150, None), ("note", "Illustrative", None)):
+        inv.append(list(row))
     buf = io.BytesIO()
     wb.save(buf)
     return buf.getvalue()
@@ -507,7 +777,7 @@ def workbook_bytes(base: Path = BASE_DIR) -> bytes:
 # PROGRESS
 # ==============================================================
 
-TRACKS = ["SQL", "Python", "Excel", "Modelling"]
+TRACKS = ["SQL", "Python", "Excel", "Modelling", "Data"]
 
 
 def all_exercise_ids() -> List[str]:

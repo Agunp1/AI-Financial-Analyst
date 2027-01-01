@@ -86,12 +86,44 @@ class NumericExerciseTests(unittest.TestCase):
             self.assertEqual(tl.practice_tables(Path(tmp)), {})
 
 
+class LevelTwoTests(unittest.TestCase):
+
+    def test_level_two_exists_in_every_track(self):
+        self.assertTrue(any(e.get("level") == 2 for e in tl.SQL_EXERCISES))
+        for track in ("Python", "Excel", "Data"):
+            self.assertTrue(any(e["track"] == track and e.get("level") == 2 for e in tl.NUMERIC), track)
+
+    def test_textbook_values(self):
+        self.assertAlmostEqual(tl.reference(tl.NUMERIC_BY_ID["XL12"]), 421.24, places=2)     # PV annuity 5y @ 6%
+        self.assertEqual(tl.reference(tl.NUMERIC_BY_ID["XL13"]), 400)
+        import private_markets as pm
+        deal = pm.lbo(10e6, 10.0, 5.0, 0.08, 0.05, 5, 10.0)
+        self.assertAlmostEqual(tl.reference(tl.NUMERIC_BY_ID["XL11"]), deal["irr"] * 100, places=8)
+
+    def test_no_look_ahead_in_the_backtest(self):
+        import pandas as pd
+        s = tl.practice_prices()["SPY"].dropna()
+        sig = (s.rolling(50).mean() > s.rolling(200).mean()).shift(1, fill_value=False)
+        self.assertFalse(bool(sig.iloc[:200].any()))                                        # no signal before 200 days
+
+    def test_min_variance_weight_minimises(self):
+        w = tl._min_var_weight("SPY", "AGG")
+        for other in (w - 0.05, w + 0.05):
+            if 0 <= other <= 1:
+                self.assertLess(tl._two_asset_vol(w, "SPY", "AGG"), tl._two_asset_vol(other, "SPY", "AGG") + 1e-12)
+
+    def test_data_hunting_details_name_the_date(self):
+        for i in ("DH1", "DH2", "DH5", "DH6", "PY12"):
+            self.assertTrue(tl.detail(tl.NUMERIC_BY_ID[i]), i)
+
+
 class WorkbookAndProgressTests(unittest.TestCase):
 
     def test_workbook_has_the_sheets(self):
         from openpyxl import load_workbook
         wb = load_workbook(io.BytesIO(tl.workbook_bytes()))
-        self.assertEqual(wb.sheetnames, ["Tasks", "Prices", "Stocks", "Loan", "CashFlows"])
+        self.assertEqual(wb.sheetnames, ["Tasks", "Prices", "Stocks", "Loan", "CashFlows", "Company", "LBO", "Lease",
+                                         "Inventory"])
         self.assertGreater(wb["Prices"].max_row, 200)
 
     def test_progress(self):
