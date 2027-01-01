@@ -41,14 +41,42 @@ def ticked(progress: dict, day: date) -> set:
     return set((progress.get("daily_log") or {}).get(day.isoformat(), []))
 
 
-def checklist(progress: dict, day: Optional[date] = None) -> List[dict]:
-    """Today's items: id, title, what, page, minutes, why, done, auto (ticks itself)."""
+def checklist(progress: dict, day: Optional[date] = None, level: Optional[str] = None) -> List[dict]:
+    """Today's items: id, title, what, page, minutes, why, done, auto (ticks itself).
+
+    The level (New to money / Learning finance / Professional, from the work record unless given) decides the
+    rest of the list: Money Basics for beginners, lessons and CFA practice for learners, the full desk plan
+    (or the guided training) for professionals."""
+    import vittantra_levels as lv
     day = day or date.today()
+    level = level or lv.level_of(progress) or lv.DEFAULT_LEVEL
     manual = ticked(progress, day)
     items = [{"id": MARKET_CHECK, "title": "Market & economy check", "page": "Markets", "minutes": MARKET_MINUTES,
-              "what": "Read the snapshot below (regime, stocks, rates, credit, inflation, jobs, next event).",
-              "why": "Every desk starts the day knowing what moved and what is coming; interviewers ask about it.",
+              "what": ("Read today's plain-English summary below: stocks, prices, jobs and interest rates."
+                       if level == "new" else
+                       "Read the snapshot below (regime, stocks, rates, credit, inflation, jobs, next event)."),
+              "why": ("Knowing what is happening with prices and interest rates helps every money decision."
+                      if level == "new" else
+                      "Every desk starts the day knowing what moved and what is coming; interviewers ask about it."),
               "done": MARKET_CHECK in manual, "auto": False}]
+    if level == "new":
+        import beginner_track as bt
+        lesson = bt.next_lesson(progress, day)
+        items.append({"id": "basics", "title": "Money Basics lesson", "page": "Money Basics", "minutes": 10,
+                      "what": f"{lesson['id']} · {lesson['title']}", "auto": True,
+                      "why": "One idea a day, with today's real numbers — small steps build real money confidence.",
+                      "done": bool(bt.done_on(progress, day))})
+        items.append({"id": "try", "title": "Try it", "page": "Money Basics", "minutes": 5, "what": lesson["try"],
+                      "why": "Using an idea on your own money is what makes it stick.",
+                      "done": "try" in manual, "auto": False})
+        return items
+    if level == "learning":
+        plan = jt.daily_plan(progress, day)
+        for key, step in (("cfa", plan["steps"][1]), ("lesson", plan["steps"][2])):
+            items.append({"id": key, "title": step["step"], "page": "Job Tracker", "what": step["what"],
+                          "minutes": step["minutes"], "why": step.get("why", ""), "done": step["done"], "auto": True,
+                          "tracker_step": ["desk", "cfa", "lesson"].index(key)})
+        return items
     training_day = coach.day_for_today(progress, day)
     if training_day is not None:
         done = set((progress.get("training") or {}).get("done", []))

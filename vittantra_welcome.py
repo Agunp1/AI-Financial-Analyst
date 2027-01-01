@@ -148,7 +148,9 @@ def _checklist_panel(user: str) -> None:
         import daily_checklist as dc
         path = cloud.progress_path()
         progress = desk.load_progress(path) if path else {}
-        items = dc.checklist(progress)
+        import vittantra_levels as lv
+        level = lv.current_level() or lv.DEFAULT_LEVEL
+        items = dc.checklist(progress, level=level)
     except Exception:
         return
     s = dc.summary(items)
@@ -170,13 +172,26 @@ def _checklist_panel(user: str) -> None:
                     c2.button("Do it", key=f"chk-go-{item['id']}", on_click=_start_step,
                               args=(item["tracker_step"],), width="stretch", type="primary")
                     c3.caption("Ticks itself when saved")
+                elif item.get("auto"):
+                    c2.button("Do it", key=f"chk-go-{item['id']}", on_click=_go, args=(item["page"],),
+                              width="stretch", type="primary")
+                    c3.caption("Ticks itself when done")
                 else:
                     if item["id"] != dc.MARKET_CHECK:
                         c2.button("Do it", key=f"chk-go-{item['id']}", on_click=_go, args=(item["page"],),
                                   width="stretch")
                     c3.button("Done", key=f"chk-done-{item['id']}", on_click=_tick,
                               args=(item["id"], bool(item.get("training"))), width="stretch", type="primary")
-            if item["id"] == dc.MARKET_CHECK:
+            if item["id"] == dc.MARKET_CHECK and (level == "new" or lv.simple_on()):
+                import vittantra_market
+                plain = (lv.india_lines() if vittantra_market.current() == "India" else lv.market_lines())
+                if plain:
+                    st.markdown("  \n".join(f"· {line}" for line in plain))
+                    st.caption("Plain-English summary of Vittantra's latest data. Prices ~15 min delayed; economic "
+                               "data as of the last release. Education only — not financial advice.")
+                else:
+                    st.caption("Market data is not available yet; open Markets after the next refresh.")
+            elif item["id"] == dc.MARKET_CHECK:
                 if snapshot:
                     left, right = st.columns(2)
                     half = (len(snapshot) + 1) // 2
@@ -211,11 +226,19 @@ def render_visitor_welcome() -> None:
 
 def render_welcome() -> None:
     """Top of Home: a welcome and sign-in for visitors; a greeting, today's plan and training for signed-in people."""
+    import vittantra_levels as lv
     user = cloud.current_user() if cloud.cloud_mode() else ("owner" if cloud.is_owner() else None)
     if not user:
         if cloud.cloud_mode():
             render_visitor_welcome()
+            if not lv.welcome_question():
+                lv.page_box("Markets")
+                if lv.current_level() == "new":
+                    st.button("Start Money Basics", key="visitor-basics", type="primary", on_click=_go,
+                              args=("Money Basics",))
         return
+    if user != "owner":
+        lv.welcome_question()
     name = display_name(user)
     today = datetime.now()
     with st.container(border=True):
