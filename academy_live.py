@@ -596,6 +596,20 @@ def _classic_6040():
     return mp.analyse(mp.from_weights({"SPY": 0.6, "AGG": 0.4}, 100_000, table), model, table, profile=3)
 
 
+def pm_thesis_monitor() -> str:
+    import thesis_monitor as tm
+    theses = tm.examples()
+    if not theses:
+        raise MissingData("No saved ratings (day77_current_ratings.csv). Run multi_factor_rating.py.")
+    lines = []
+    for r in tm.monitor(theses):
+        broken = [f"{c['condition']} (now {c['now']})" for c in r["checks"] if c["status"] == "broken"]
+        lines.append(f"- {r['ticker']} {r['name']}: {tm.STATUS_MARK[r['overall']]}"
+                     + (f" — broken: {'; '.join(broken)}" if broken else ""))
+    return ("Three example theses (Overweight names with suggested conditions), checked against today's saved "
+            "data:\n\n" + "\n".join(lines))
+
+
 def pm_personal_portfolio() -> str:
     out = _classic_6040()
     if out.get("error"):

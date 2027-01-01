@@ -1,0 +1,5 @@
+check,passed
+example theses built,True
+every check has a status,True
+every value cites file and field,True
+missing data is never filled,True

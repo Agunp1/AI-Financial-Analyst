@@ -39,6 +39,18 @@ PAGE_HELP: Dict[str, dict] = {
                   "Search the glossary for any term you meet in the app."],
         "tip": "Every page also has a 'Page guide' box at the top.",
     },
+    "What Changed": {
+        "what": "Your investment theses checked every day: why you own or follow each position and what would make "
+                "you sell, as conditions on saved data (price, fair value, rating, scores, growth, leverage, economy). "
+                "Only what changed since your last review needs your time.",
+        "steps": ["Add a thesis: pick a ticker, write why you own it and what would make you sell.",
+                  "Accept or edit the suggested conditions (e.g. rating at least Neutral, upside at least 0%).",
+                  "Mark it reviewed to set the baseline.",
+                  "Each morning open 'Needs review': newly broken conditions (✗), material moves and new SEC filings.",
+                  "Record your decision (keep, add, trim, exit, rewrite) with a note — the Decision log is your record."],
+        "tip": "Write the sell condition before you need it: deciding in advance protects you from anchoring on the "
+               "original story.",
+    },
     "My Portfolio": {
         "what": "Build your own portfolio from 200+ securities and assets and see its value, mix, risk, checks and "
                 "stress tests — the way a portfolio manager and risk team would.",

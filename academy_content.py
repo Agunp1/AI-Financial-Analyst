@@ -937,6 +937,29 @@ LESSONS = [
                    {"question": "Why use risk contributions instead of weights?",
                     "answer": "A small but volatile holding can drive more risk than a large calm one; contributions "
                               "add up to 100% of risk and show where to act."}]},
+    {"id": "PM10", "role": "portfolio_manager", "title": "Thesis discipline: what would make you sell?",
+     "concept": "An investment thesis is a short set of testable claims — why the position should work — plus "
+                "the evidence that would prove it wrong (kill criteria), written before you need them. Reviewing "
+                "each position against its own conditions fights the behavioural biases that keep investors in "
+                "broken ideas: anchoring on the purchase price, confirmation bias and the disposition effect "
+                "(selling winners too early, holding losers too long). A dated decision log makes the process "
+                "auditable.",
+     "formulas": [("Margin of safety", "\\text{upside} = \\frac{V_{\\text{fair}}}{P} - 1"),
+                  ("Thesis health", "\\text{share holding} = \\frac{\\#\\text{conditions holding}}{\\#\\text{conditions}}")],
+     "live": "pm_thesis_monitor", "code": ["thesis_monitor.py → evaluate, monitor", "vittantra_changes_page.py"],
+     "on_the_job": "PMs and analysts keep a one-page thesis per holding with explicit 'what would make us wrong' "
+                   "triggers; the morning review covers only positions where a trigger moved, and every decision "
+                   "is logged.",
+     "exercise": "On What Changed, write a thesis for a stock you like with three conditions, including one that "
+                 "would make you sell. Load the examples: which example thesis is broken today, and would you "
+                 "trim, exit or rewrite it?",
+     "interview": [{"question": "How do you decide when to sell a stock?",
+                    "answer": "When the thesis breaks, not when the price moves: I write the conditions that would "
+                              "prove me wrong when I buy, review against them, and also sell when the price reaches "
+                              "fair value and the margin of safety is gone."},
+                   {"question": "What is the disposition effect?",
+                    "answer": "The tendency to sell winners too early and hold losers too long. Pre-set sell "
+                              "conditions and a decision log counter it."}]},
     {"id": "RA7", "role": "portfolio_analyst", "title": "Stress testing with factor scenarios",
      "concept": "A scenario applies shocks to macro factors (equity market, rates, credit spreads, the dollar, oil) "
                 "and maps them to each holding through its measured sensitivities (betas). It answers 'what if 2022 "

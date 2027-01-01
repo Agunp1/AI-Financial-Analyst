@@ -269,6 +269,8 @@ def save(user: str, holdings: List[dict], profile: int = 3, name: str = "My port
     data = {"name": name, "profile": int(profile), "holdings": clean, "watchlist": old.get("watchlist", []),
             "baseline": baseline, "updated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "note": "Hypothetical model portfolio for learning; nothing is traded."}
+    if old.get("theses"):
+        data["theses"] = old["theses"]            # What Changed theses live in the same file
     path.write_text(json.dumps(data, indent=2))
     return path
 

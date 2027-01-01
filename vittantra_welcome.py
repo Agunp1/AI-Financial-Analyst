@@ -84,6 +84,12 @@ def briefing(user: str) -> List[str]:
                           "**Portfolio** · Not set up — start from a model portfolio in My Portfolio.")
         for alert in mp.alerts(data.get("watchlist", []), table):
             points.append("**Alert** · " + alert["text"])
+        if data.get("theses"):
+            import thesis_monitor as tm
+            need = tm.attention_count(data["theses"])
+            points.append(f"**What changed** · {need} of {len(data['theses'])} thesis(es) need your review "
+                          "(What Changed)." if need else
+                          f"**What changed** · All {len(data['theses'])} thesis(es) hold; nothing material changed.")
     except Exception:
         pass
     try:
