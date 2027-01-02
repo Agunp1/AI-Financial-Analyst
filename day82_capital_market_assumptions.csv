@@ -1,11 +1,11 @@
 sleeve,ticker,group,expected_return,method,volatility,volatility_past_year,volatility_long_run
-US equity,SPY,Equity,0.09559999999999999,10Y yield + equity risk premium,0.15507021702615348,0.15014043405230695,0.16
-International developed equity,EFA,Equity,0.1006,US equity + 0.5% (lower valuations),0.16972428270920448,0.16944856541840897,0.17
-Emerging-market equity,EEM,Equity,0.11059999999999999,US equity + 1.5% (higher risk premium),0.24361086991436087,0.2672217398287217,0.22
-US Treasuries,IEF,Fixed income,0.0495,7-year Treasury yield (fund duration ≈ 7),0.057137876384355434,0.05427575276871089,0.06
-Inflation-linked Treasuries,TIP,Fixed income,0.051000000000000004,10Y real yield + breakeven inflation,0.04900427471787362,0.03800854943574724,0.06
-Investment-grade credit,LQD,Fixed income,0.058199999999999995,10Y yield + IG spread − 0.2% expected loss,0.06412024558273438,0.05824049116546876,0.07
-High-yield credit,HYG,Fixed income,0.0633,5Y yield + HY spread − default rate 3.5% × loss 60%,0.06490241663907242,0.039804833278144866,0.09
-US REITs,VNQ,Alternatives,0.0806,10Y yield + 3% real-estate premium,0.1732710361723597,0.14654207234471936,0.2
+US equity,SPY,Equity,0.09559999999999999,10Y yield + equity risk premium,0.15507025248285392,0.1501405049657078,0.16
+International developed equity,EFA,Equity,0.1006,US equity + 0.5% (lower valuations),0.16972427022376957,0.16944854044753913,0.17
+Emerging-market equity,EEM,Equity,0.11059999999999999,US equity + 1.5% (higher risk premium),0.2436108726656725,0.267221745331345,0.22
+US Treasuries,IEF,Fixed income,0.0495,7-year Treasury yield (fund duration ≈ 7),0.05713786500369174,0.054275730007383484,0.06
+Inflation-linked Treasuries,TIP,Fixed income,0.051000000000000004,10Y real yield + breakeven inflation,0.049004239537374414,0.03800847907474883,0.06
+Investment-grade credit,LQD,Fixed income,0.058199999999999995,10Y yield + IG spread − 0.2% expected loss,0.0641202835970255,0.05824056719405099,0.07
+High-yield credit,HYG,Fixed income,0.0633,5Y yield + HY spread − default rate 3.5% × loss 60%,0.06490251315963584,0.03980502631927168,0.09
+US REITs,VNQ,Alternatives,0.0806,10Y yield + 3% real-estate premium,0.17327096846098505,0.14654193692197007,0.2
 Gold,GLD,Alternatives,0.022000000000000002,keeps pace with expected inflation (no income),0.22437390611718694,0.2887478122343739,0.16
-Cash (T-bills),BIL,Cash,0.0446,3-month T-bill yield,0.0035101745560213666,0.002020349112042733,0.005
+Cash (T-bills),BIL,Cash,0.0446,3-month T-bill yield,0.003510149973943056,0.002020299947886113,0.005
