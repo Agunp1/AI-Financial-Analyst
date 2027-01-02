@@ -6,10 +6,10 @@ Growth,GDP growth (annual),7.8,7.2,0.6,%,2025-12-31,World Bank,Current,India's e
 Jobs,"Unemployment rate (annual, ILO)",4.2,4.2,0.0,%,2025-12-31,World Bank,Current,"About 4.2% of India's workforce was unemployed (ILO estimate, yearly)."
 External,Current account (% of GDP),-0.5,-0.9,0.3,%,2025-12-31,World Bank,Current,India spent 0.5% of GDP more abroad than it earned (a deficit).
 External,Forex reserves (US$ bn),700.0,643.0,57.0,US$ bn,2025-12-31,World Bank,Current,RBI held about $700 billion of foreign reserves at the end of the year.
-Rates,Policy repo rate,6.0,,,%,2027-01-01,RBI website (current rates),Current,"The RBI's policy repo rate is 6.00% — the rate banks pay to borrow from the RBI, which drives loan and deposit rates."
-Rates,Standing deposit facility rate,5.75,,,%,2027-01-01,RBI website (current rates),Current,Standing deposit facility rate: 5.75%.
-Rates,Marginal standing facility rate,6.25,,,%,2027-01-01,RBI website (current rates),Current,Marginal standing facility rate: 6.25%.
-Rates,Cash reserve ratio (CRR),3.0,,,%,2027-01-01,RBI website (current rates),Current,Cash reserve ratio (CRR): 3.00%.
-Rates,Statutory liquidity ratio (SLR),18.0,,,%,2027-01-01,RBI website (current rates),Current,Statutory liquidity ratio (SLR): 18.00%.
+Rates,Policy repo rate,6.0,,,%,2027-01-02,RBI website (current rates),Current,"The RBI's policy repo rate is 6.00% — the rate banks pay to borrow from the RBI, which drives loan and deposit rates."
+Rates,Standing deposit facility rate,5.75,,,%,2027-01-02,RBI website (current rates),Current,Standing deposit facility rate: 5.75%.
+Rates,Marginal standing facility rate,6.25,,,%,2027-01-02,RBI website (current rates),Current,Marginal standing facility rate: 6.25%.
+Rates,Cash reserve ratio (CRR),3.0,,,%,2027-01-02,RBI website (current rates),Current,Cash reserve ratio (CRR): 3.00%.
+Rates,Statutory liquidity ratio (SLR),18.0,,,%,2027-01-02,RBI website (current rates),Current,Statutory liquidity ratio (SLR): 18.00%.
 Rates,10-year government bond yield,7.28,7.39,-0.11,%,2026-11-01,FRED (OECD) INDIRLTLT01STM,Current,Lending to the Indian government for 10 years pays about 7.28% a year.
 External,Rupees per US dollar,92.84,92.85,-0.01,INR,2026-12-24,FRED (Federal Reserve) DEXINUS,Current,One US dollar costs about ₹92.84.
